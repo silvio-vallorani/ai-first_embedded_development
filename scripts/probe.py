@@ -30,10 +30,10 @@ SDK_ROOT = Path(os.environ.get("MCUXPRESSO_SDK", ROOT.parent / "mcuxpresso-sdk")
 # NXP's CM33 connect/reset script for the RT1180 (ROM trap, caches); SoC-specific, valid for every MIMXRT1189 board.
 JLINK_SCRIPT = SDK_ROOT / "mcuxsdk" / "examples" / "_boards" / "evkmimxrt1180" / "jlinkscript" / "evkmimxrt1180_cm33.jlinkscript"
 JLINK_DEVICE = os.environ.get("JLINK_DEVICE", "MIMXRT1189xxx8_M33")
-# 1 MHz: on the AM254-4 (Tag-Connect, J-Link V10) 4 MHz connects failed intermittently, 1 MHz never did.
+# 1 MHz: on the AIF254-4 (Tag-Connect, J-Link V10) 4 MHz connects failed intermittently, 1 MHz never did.
 JLINK_SPEED = os.environ.get("JLINK_SPEED", "1000")
 JLINK_ATTEMPTS = int(os.environ.get("JLINK_ATTEMPTS", "3"))
-# The EVK flash configuration also fits the AM254-4 (same W25Q128JW on FlexSPI1 port A).
+# The EVK flash configuration also fits the AIF254-4 (same W25Q128JW on FlexSPI1 port A).
 LINKSERVER_DEVICE = os.environ.get("LINKSERVER_DEVICE", "MIMXRT1189:MIMXRT1180-EVK")
 TOOLS = ("jlink", "linkserver")
 

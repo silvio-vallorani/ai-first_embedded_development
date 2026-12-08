@@ -2,7 +2,7 @@
 .SYNOPSIS
 Build the CM33 + CM7 LED-toggle application through the NXP SysBuild template.
 .PARAMETER Board
-Board under boards/: mimxrt1180_evk (default) or am254-4.
+Board under boards/: mimxrt1180_evk (default) or aif254-4.
 .PARAMETER McuBoot
 Link for the MCUboot primary slot (ADR-0014) instead of direct ROM boot.
 .PARAMETER Version

@@ -1,12 +1,12 @@
 /*
- * AM254-4 CM33 board-port hardware_init.c: NXP evkmimxrt1180 multicore hello_world/cm33 version
- * plus the TRDC setup of a direct ROM boot (see docs/boards/AM254-4.md, finding F6).
+ * AIF254-4 CM33 board-port hardware_init.c: NXP evkmimxrt1180 multicore hello_world/cm33 version
+ * plus the TRDC setup of a direct ROM boot (see docs/boards/AIF254-4.md, finding F6).
  *
  * Under MCUboot the sequence is NXP's unchanged: MCUboot has already run trdc_setup() before
  * jumping to the application. On a direct ROM boot nobody has, and Prepare_CM7() then hangs in
  * its DMA4 TCM clear on this board; the same trdc_setup() is therefore run first, and
  * Prepare_CM7() moves from SystemInitHook() to BOARD_InitHardware(). Both sequences were
- * validated on the AM254-4 (2026-11-10).
+ * validated on the AIF254-4 (2026-11-10).
  *
  * Copyright 2019-2024, 2026 NXP (hardware_init.c, trdc_setup() from ota_examples/mcuboot_opensource)
  * SPDX-License-Identifier: BSD-3-Clause

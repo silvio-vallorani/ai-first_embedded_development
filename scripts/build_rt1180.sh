@@ -2,7 +2,7 @@
 # Build the CM33 + CM7 LED-toggle application through the NXP SysBuild template.
 #
 # Usage: build_rt1180.sh [--board NAME] [--mcuboot] [--version X.Y.Z] [--toggle-period-us N] [--no-confirm]
-#   --board NAME         Board under boards/: mimxrt1180_evk (default) or am254-4.
+#   --board NAME         Board under boards/: mimxrt1180_evk (default) or aif254-4.
 #   --mcuboot            Link for the MCUboot primary slot (ADR-0014) instead of direct ROM boot.
 #   --version X.Y.Z      Version printed by the application (use the signed image version).
 #   --toggle-period-us N LED toggle period in microseconds.

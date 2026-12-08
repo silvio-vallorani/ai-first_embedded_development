@@ -1,13 +1,13 @@
-board: am254-4
-description: AM Microsystems EtherCAT load-cell converter, project AM254-4, schematic title block rev 3 (2025-11-28)
+board: aif254-4
+description: AI-FIRST Embedded Development EtherCAT load-cell converter, project AIF254-4, schematic title block rev 3 (2025-11-28)
 mcu: MIMXRT1189CVM8C (U9, LFBGA-289)
 cores: [m33, m7]
-# Hardware design files are private (hw_reference/, never committed). References below are
+# KiCad project: hw_reference/AIF254-4/. References below are
 # schematic reference designators and MCU balls.
 role: >
   Development and sacrificial target for all phase-2 security work (keys, encrypted images,
   fuses, lifecycle changes, authenticated debug). Fuse and lifecycle operations are irreversible.
-sdk_base_board: evkmimxrt1180   # SDK board files reused; differences are overridden in boards/am254-4
+sdk_base_board: evkmimxrt1180   # SDK board files reused; differences are overridden in boards/aif254-4
 external_memory:
   qspi_nor:
     part: Winbond W25Q128JWSIQ (U8, SOIC-8); U13 W25Q128JWPIQ (WSON-8) is an unpopulated alternative footprint
