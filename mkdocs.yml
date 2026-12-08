@@ -14,6 +14,8 @@ nav:
       - Wiki publishing: architecture/WIKI_PUBLISHING.md
   - Boards:
       - AIF254-4 custom board: boards/AIF254-4.md
+      - MIMXRT1180-EVK reference board: boards/MIMXRT1180-EVK.md
+      - Boards comparison: boards/BOARDS-COMPARISON.md
   - Engineering:
       - Unit testing: engineering/UNIT_TESTING.md
       - MCUboot update test: engineering/MCUBOOT_UPDATE_TEST.md
