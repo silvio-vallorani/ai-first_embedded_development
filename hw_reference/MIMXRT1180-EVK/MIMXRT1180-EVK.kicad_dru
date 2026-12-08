@@ -1,0 +1,8 @@
+(version 1)
+(rule "u369_wlcsp_escape"
+  (condition "A.memberOfFootprint('U369')")
+  (constraint clearance (min 0.08mm)))
+(rule "l3_bga_fanout"
+  (layer "In2.Cu")
+  (condition "A.Type == 'Via' && B.Type == 'Track'")
+  (constraint clearance (min 0.09mm)))

@@ -1,0 +1,267 @@
+(footprint "tp_th_063_2"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -0.28067 -1.651 270)
+		(unlocked yes)
+		(layer "B.SilkS")
+		(uuid "a37f4d06-635f-4052-9bb1-be7335e4ceec")
+		(effects
+			(font
+				(size 0.7874 0.5842)
+				(thickness 0.1524)
+			)
+			(justify left mirror)
+		)
+	)
+	(property "Value" "tp_th_063_2"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "8264d61d-7cb7-4675-b8a7-d34798b04b83")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "28bdb2a1-8020-4315-9f28-7ec220539dc8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a345e0cd-5b20-4de5-af30-4c3037e8589b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Ref Des" "${REFERENCE}"
+		(at -0.0381 0 270)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "96fbea8e-7e39-4f75-80f8-1f04eba212c3")
+		(effects
+			(font
+				(size 0.762 0.762)
+				(thickness 0.1524)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center 0 0)
+		(end 0 1.7653)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "4b4bbb64-b6dc-423c-a3ac-8cab4a8f0903")
+	)
+	(fp_poly
+		(pts
+			(arc
+				(start 0 1.1557)
+				(mid 0 -1.1557)
+				(end 0 1.1557)
+			)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "Cmts.User")
+		(uuid "78c739dd-b9a5-4b34-ae3a-a10428962c58")
+	)
+	(fp_poly
+		(pts
+			(arc
+				(start 0 1.5875)
+				(mid 0 -1.5875)
+				(end 0 1.5875)
+			)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "Cmts.User")
+		(uuid "c1adc961-7c04-4f02-8305-397ae43233e0")
+	)
+	(fp_poly
+		(pts
+			(arc
+				(start 0 5.3975)
+				(mid 0 -5.3975)
+				(end 0 5.3975)
+			)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "Cmts.User")
+		(uuid "b6229211-761d-4114-92bf-ab504698e570")
+	)
+	(fp_poly
+		(pts
+			(arc
+				(start 0 1.5875)
+				(mid 0 -1.5875)
+				(end 0 1.5875)
+			)
+		)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "ebd5f495-0b5f-41d0-92d8-e0dab48ba8c4")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 0 1.5875)
+		(stroke
+			(width 0.000254)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "afea4bcb-14c3-47e6-9a5a-61d2b0d10e66")
+	)
+	(fp_line
+		(start 0 -0.254)
+		(end 0 0.254)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "User.3")
+		(uuid "7e725965-ff30-4819-99dc-5ebeb72dd230")
+	)
+	(fp_line
+		(start 0.254 0)
+		(end -0.254 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "User.3")
+		(uuid "6f5ab8fe-0885-4a1e-8017-6c61fa8b34d8")
+	)
+	(fp_text user "GND"
+		(at -2.43967 0 270)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "c449fccf-9be7-46c4-9a9e-dc814fe66e6d")
+		(effects
+			(font
+				(size 0.7874 0.5842)
+				(thickness 0.1524)
+			)
+		)
+	)
+	(fp_text user "ALL DIMS IN MIL"
+		(at -5.3975 3.946906 0)
+		(unlocked yes)
+		(layer "User.37")
+		(uuid "3adac583-7d0c-414e-a2ca-a311c05e4456")
+		(effects
+			(font
+				(size 0.7874 0.5842)
+				(thickness 0.1524)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "PAD C091-063T"
+		(at -4.6482 2.69367 0)
+		(unlocked yes)
+		(layer "User.37")
+		(uuid "a45361d1-f7e9-46f1-b8f6-b19448ea4782")
+		(effects
+			(font
+				(size 0.7874 0.5842)
+				(thickness 0.1524)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "TP_TH_063"
+		(at -3.1877 -4.638548 0)
+		(unlocked yes)
+		(layer "User.37")
+		(uuid "92e8625c-aad8-41e8-b55b-55a800bd6df7")
+		(effects
+			(font
+				(size 0.7874 0.5842)
+				(thickness 0.1524)
+			)
+			(justify left)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 2.3114 2.3114)
+		(drill 1.6002)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(clearance 0.381)
+		(thermal_gap 0.381)
+		(uuid "f5abca91-81c3-4587-b0b8-6db4a3b9c696")
+	)
+	(zone
+		(layer "B.Cu")
+		(uuid "c172a51c-32fd-4224-9c10-3a2ced438d92")
+		(hatch none 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks allowed)
+			(vias allowed)
+			(pads allowed)
+			(copperpour allowed)
+			(footprints not_allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(arc
+					(start 0 1.1557)
+					(mid 0 -1.1557)
+					(end 0 1.1557)
+				)
+			)
+		)
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,249 @@
+(kicad_sch
+	(version 20250610)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "720cf7d2-90d2-5ca9-bff9-aa45f3eac092")
+	(paper "A3")
+	(title_block
+		(title "Cover")
+		(date "2025-02-28")
+		(rev "C4")
+		(company "NXP")
+		(comment 1 "MIMXRT1180-EVK")
+		(comment 2 "SCH-50577, PDF: SPF-50577")
+		(comment 3 "PDF page 1 of 31")
+	)
+	(lib_symbols)
+	(text "MIMXRT1180-EVK"
+		(exclude_from_sim yes)
+		(at 30 28 0)
+		(effects
+			(font
+				(size 4 4)
+			)
+			(justify left top)
+		)
+		(uuid "26084bd2-632e-56d1-8f08-4e9729041c75")
+	)
+	(text "NXP Semiconductors  -  Microcontroller Product Group, 6501 William Cannon Drive West, Austin, TX 78735-8598\nDocument: SCH-50577, PDF: SPF-50577    Rev C4    Date 2025-02-28    Designer/Drawn by/Approved: Shawn Shi"
+		(exclude_from_sim yes)
+		(at 30 38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "55cfdfe9-48ab-5ace-bf49-db7d65b85c5c")
+	)
+	(text "PAGE INDEX\n\nPage 1   Cover\nPage 2   Block Diagram\nPage 3   Main Power\nPage 4   Power Domain\nPage 5   MIMXRT1180 Part1\nPage 6   MIMXRT1180 Part2\nPage 7   MIMXRT1180 Part3\nPage 8   SD Card\nPage 9   FLEXSPI Flash\nPage 10  LPSPI Flash\nPage 11  SDRAM_opt/HyperRAM\nPage 12  DMIC\nPage 13  SAI\nPage 14  SPDIF\nPage 15  PHY0_RMII/MII_ECAT0\nPage 16  PHY1_RGMII\nPage 17  PHY2_RGMII\nPage 18  PHY3_RGMII\nPage 19  PHY4_RMII/MII_ECAT1\nPage 20  RGMII/MII/RMII DC\nPage 21  USB\nPage 22  CAN\nPage 23  M.2 SOCKET\nPage 24  Boot\nPage 25  MCU-Link\nPage 26  Interface/JTAG\nPage 27  Audio Extension\nPage 28  SINC&I3C\nPage 29  Serial to USB\nPage 30  MISC\nPage 31  USE CASE DESCRIPTION"
+		(exclude_from_sim yes)
+		(at 30 55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "33f623ee-2d9c-599e-80cd-0858dca72a31")
+	)
+	(text "NOTES\n\n1. Unless otherwise specified:\n   All resistors are in ohms, 1/16 Watt, 0402\n   All capacitors are in uF, 0402\n   All voltages are DC\n   All polarized capacitors are aluminum electrolytic\n2. Interrupted lines coded with the same letter or letter combinations are electrically connected.\n3. Device type number is for reference only. The number varies with the manufacturer.\n4. Special signal usage:\n   _B denotes Active-Low signal\n   <> or [] denotes vectored signals\n5. Interpret diagram in accordance with American National Standards Institute specifications,\n   current revision, with the exception of logic block symbology.\n\nThis document contains information proprietary to NXP and shall not be used for engineering design,\nprocurement or manufacture in whole or in part without the express written permission of NXP Semiconductors."
+		(exclude_from_sim yes)
+		(at 100 55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "34cf4f11-818a-5ae1-a480-079933309065")
+	)
+	(text "REVISION HISTORY  (Rev | Date | By Shawn Shi | Description; row order and C3/C2 split best-effort from the PDF)"
+		(exclude_from_sim yes)
+		(at 30 134 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "04fa00b0-0beb-50d0-8d62-e5ccfd61fb95")
+	)
+	(text "X1\n2021-07-06"
+		(exclude_from_sim yes)
+		(at 30 140 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "c03237a5-0447-5516-878c-a4a1472e2ece")
+	)
+	(text "Draft version"
+		(exclude_from_sim yes)
+		(at 55 140 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "8ca11a18-e9d6-56e8-9c22-895aec570168")
+	)
+	(text "A\n2021-11-15"
+		(exclude_from_sim yes)
+		(at 30 144.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "86ea59c1-2db1-5b9e-83f3-7b5bc4f913a4")
+	)
+	(text "Initial Release"
+		(exclude_from_sim yes)
+		(at 55 144.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "6e6f0d6c-8312-5a44-b6ce-de674144b9c5")
+	)
+	(text "B\n2022-03-18"
+		(exclude_from_sim yes)
+		(at 30 149.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "02ef41d9-664b-57c8-acab-01fa02b1c789")
+	)
+	(text "1. Add one more GPIO interrupt button.\n2. Re-assign CANx_TX/CANx_RX to IOMUX without Boot mode config function.\n3. Consolidate MDC/MDIO of all 5 ethernet PHY using the same pinout.\n4. Add dedicated buffer for all system reset logic control.\n5. Replace audio codec chip WM8960 (to be EOL) with WM8962.\n6. Replace OCT Flash from MX25UM51345GXDI00 to MT35XU512ABA2G12-0AAT."
+		(exclude_from_sim yes)
+		(at 55 149.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "b21f3b0e-474c-5182-9371-b08abbcfd9bb")
+	)
+	(text "C\n2023-03-17"
+		(exclude_from_sim yes)
+		(at 30 164.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "3a05fc76-8f0f-59bb-ba9a-179480a60be8")
+	)
+	(text "1. Changed HyperRAM from S27KL0642DPBHB020 to W957A8MFYA5K.\n2. Changed ADC VREF external option to VDD_1V8.\n3. Remove route of MCULINK TRG_RST to MCU JTAG_nTRST.\n4. Change ENET2&ENET3 signals to be enabled, so 5 ENET are available as default.\n5. Change HyperRAM to be enabled and disable SDRAM by default.\n6. Change ENET1_INT_B, ENET1_RST_B to 1V8 pullup.\n7. Enable the ISP Automatic Control using jumper setting instead of 0ohm resistors.\n8. Add jumper J105 for WIFI_WAKE_B_3V3 signal, default open.\n9. Populate R782, R783 and R778."
+		(exclude_from_sim yes)
+		(at 55 164.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "f27e92ab-783d-5686-8f58-565a7d0eddfc")
+	)
+	(text "C1\n2023-05-05"
+		(exclude_from_sim yes)
+		(at 30 185.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "990ad1a5-dce4-5886-af30-f4926040536f")
+	)
+	(text "1. Reserve 1pc RGMII/RMII connector for PHY daughter card extension.\n2. Reserve LPSPI option to enable new radio features/functionality.\n3. Replace EEprom with 24LC32A."
+		(exclude_from_sim yes)
+		(at 55 185.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "6b1caade-eb36-501a-aa4c-0074edab5790")
+	)
+	(text "C2\n2023-06-20"
+		(exclude_from_sim yes)
+		(at 30 194.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "8438dd11-eb7b-5dba-a222-7c030ad96990")
+	)
+	(text "1. Add level shifter for ENET1_INT_B/ENET3_INT_B, ENET1_RST_B/ENET3_RST_B.\n2. Correct PN from MIMXRT1189CVM8A to MIMXRT1189CVM8B.\n3. Assign SD1_VSELECT to GPIO_AD_34.\n4. Change DECAP over VDDA_1P8_IN to 1uF."
+		(exclude_from_sim yes)
+		(at 55 194.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "4234b220-4836-536e-9d6a-42647712bdb9")
+	)
+	(text "C3\n2023-10-11"
+		(exclude_from_sim yes)
+		(at 30 205.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "c4039bff-725f-58aa-ada4-3ea5a2f4cfb2")
+	)
+	(text "No layout change\n1. Replace HyperRAM with W956A8MBYA5K.\n2. Replace SINC ADC with AMC1106M05DWV.\n3. DNP R142 for ECAT_LINK.\n4. Change JP7 default setting to OPEN."
+		(exclude_from_sim yes)
+		(at 55 205.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "7602bc74-0cd4-5991-8703-f239c18ffa34")
+	)
+	(text "C4\n2025-02-28"
+		(exclude_from_sim yes)
+		(at 30 218.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "534d1a33-627f-54ad-a34a-77ee379c7785")
+	)
+	(text "1. Change RT1180 silicon from MIMXRT1189CVM8B to MIMXRT1189CVM8C.\n2. Add notes on Page15 & Page19, No POE function supported."
+		(exclude_from_sim yes)
+		(at 55 218.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "3a03c663-cf84-5406-b360-a6bc3d1be272")
+	)
+	(embedded_fonts no)
+)

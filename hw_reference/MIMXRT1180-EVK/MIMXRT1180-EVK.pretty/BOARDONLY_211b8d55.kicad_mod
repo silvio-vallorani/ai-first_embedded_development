@@ -1,0 +1,745 @@
+(footprint "BOARDONLY_211b8d55"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "2dff4d91-c3c9-4780-97df-abb80e9d03d5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "BOARDONLY_211b8d55"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "3867c4e4-33a2-46ee-80ef-4b8c6696b76e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3a11077e-6967-4fc3-8e50-3a4c4d93cf80")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2dcf5315-91f7-45d2-aec2-efae92c5b7bd")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -11.8618 345.6686)
+		(end -1.8796 345.6686)
+		(stroke
+			(width 0.2032)
+			(type default)
+		)
+		(layer "User.4")
+		(uuid "f454649c-fa60-4ac3-9fc6-952fc30cb1f0")
+	)
+	(fp_line
+		(start -11.1252 258.7117)
+		(end -1.143 258.7117)
+		(stroke
+			(width 0.2032)
+			(type default)
+		)
+		(layer "User.4")
+		(uuid "4ac88434-6e72-4a50-b8f3-0606836d1762")
+	)
+	(fp_line
+		(start -10.9601 223.012)
+		(end -0.9779 223.012)
+		(stroke
+			(width 0.2032)
+			(type default)
+		)
+		(layer "User.4")
+		(uuid "8fc449d5-0413-44b1-88a6-267dc4a9699c")
+	)
+	(fp_line
+		(start -6.858 337.5406)
+		(end -11.8618 345.6686)
+		(stroke
+			(width 0.2032)
+			(type default)
+		)
+		(layer "User.4")
+		(uuid "21800f7a-e2ac-4c16-9845-6589f3c84c7c")
+	)
+	(fp_line
+		(start -6.1214 250.5837)
+		(end -11.1252 258.7117)
+		(stroke
+			(width 0.2032)
+			(type default)
+		)
+		(layer "User.4")
+		(uuid "7abe4e11-f9b8-42af-a103-948667ebefcc")
+	)
+	(fp_line
+		(start -5.9563 214.884)
+		(end -10.9601 223.012)
+		(stroke
+			(width 0.2032)
+			(type default)
+		)
+		(layer "User.4")
+		(uuid "68a478a2-8b3f-440b-9e21-bc370e0f8f2e")
+	)
+	(fp_line
+		(start -1.8796 345.6686)
+		(end -6.8326 337.5406)
+		(stroke
+			(width 0.2032)
+			(type default)
+		)
+		(layer "User.4")
+		(uuid "023786c5-1c6e-4b12-9e1e-edffd693a4d4")
+	)
+	(fp_line
+		(start -1.143 258.7117)
+		(end -6.096 250.5837)
+		(stroke
+			(width 0.2032)
+			(type default)
+		)
+		(layer "User.4")
+		(uuid "785bafd1-61a8-4740-8095-e479e91e1d74")
+	)
+	(fp_line
+		(start -0.9779 223.012)
+		(end -5.9309 214.884)
+		(stroke
+			(width 0.2032)
+			(type default)
+		)
+		(layer "User.4")
+		(uuid "4567f44f-3139-4376-a4ce-15ce22e92c4e")
+	)
+	(fp_line
+		(start 137.9093 238.6076)
+		(end 143.0401 233.6546)
+		(stroke
+			(width 0.2032)
+			(type default)
+		)
+		(layer "User.4")
+		(uuid "8f82a53d-d337-488d-89c7-5eb9427f2cc9")
+	)
+	(fp_line
+		(start 182.8927 248.412)
+		(end 194.0687 248.412)
+		(stroke
+			(width 0.2032)
+			(type default)
+		)
+		(layer "User.4")
+		(uuid "70ac113d-ee6e-42e7-a83b-cb2fef801fa3")
+	)
+	(fp_line
+		(start 194.0433 244.0178)
+		(end 182.9181 244.0178)
+		(stroke
+			(width 0.2032)
+			(type default)
+		)
+		(layer "User.4")
+		(uuid "a5f35320-a023-4d89-bdb5-c1dc5c62e0fa")
+	)
+	(fp_arc
+		(start 182.9181 248.4628)
+		(mid 181.564343 246.2276)
+		(end 182.9181 243.9924)
+		(stroke
+			(width 0.2032)
+			(type default)
+		)
+		(layer "User.4")
+		(uuid "169fd73f-923d-4b10-a127-e6a80bdfe80d")
+	)
+	(fp_arc
+		(start 194.0687 243.9924)
+		(mid 195.400812 246.2149)
+		(end 194.0687 248.4374)
+		(stroke
+			(width 0.2032)
+			(type default)
+		)
+		(layer "User.4")
+		(uuid "1c3237ea-288a-4c08-abc9-feef9546d849")
+	)
+	(fp_circle
+		(center 140.462 236.0422)
+		(end 144.2085 236.0422)
+		(stroke
+			(width 0.2032)
+			(type default)
+		)
+		(fill no)
+		(layer "User.4")
+		(uuid "a4afcf46-d9e3-4442-a734-d4cca0964f53")
+	)
+	(fp_circle
+		(center 190.8429 245.3894)
+		(end 191.4779 245.3894)
+		(stroke
+			(width 0.2032)
+			(type default)
+		)
+		(fill no)
+		(layer "User.4")
+		(uuid "a01bb96a-7635-4110-9724-2235419c1aa2")
+	)
+	(fp_text user "    22. THIS BOARD USES VIA-IN-PAD: SEE FAB_VIAFILL.ART"
+		(at -18.7325 343.38768 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "f6df7806-21cc-4f1a-89e5-cb2399c7ebc7")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "    21. THE MANUFACTURE HAS THE OPTION TO ADD COPPER THIEVING ON OUTER AND INNER LAYERS,"
+		(at -18.3261 326.15378 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "19df52c7-51e6-46a0-a129-316c258b6373")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user " 9. SOLDERMASK - TO MEET THE REQUIREMENTS OF IPC-SM-840E (OR LATEST REVISION)."
+		(at -9.1567 105.60812 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "7530914a-a111-4151-aa15-09d9e3d7046d")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "                 GREEN COLOR, BOTH SIDES. MODIFICATION OF SOLDERMASK IS NOT ALLOWED WITHOUT WRITTEN PERMISSION FROM NXP."
+		(at -9.1567 110.68812 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "637c16f7-4e3b-4b62-97b7-f450fcbf080c")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user " 6. MINIMUM CONDUCTIVE WIDTH/SPACING TO BE .0032\"/.004\""
+		(at -9.144 78.03388 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "b7f894be-ae58-4749-9fe7-42372dccf946")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user " 7. PLATING FINISH: A. BOTH SIDES ENIG: TO MEET THE REQUIREMENTS OF IPC-4552 (LATEST REVISION)."
+		(at -9.144 86.9442 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "1152aeed-08c0-432c-8778-0260a2bf96a5")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user " 1. THIS DRAWING SPECIFIES THE REQUIREMENTS FOR A PRINTED WIRING BOARD IN ACCORDANCE."
+		(at -8.9916 10.35558 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "d74c7c7b-a402-484e-8793-0d818af6040b")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "    WITH SPECIFICATION IPC-6012 CLASS 2 (LATEST REVISION)."
+		(at -8.9916 15.51178 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "2959fc02-8d90-4035-a1c2-245cd00c7ad2")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user " 2. THE PWB MUST BE LEAD FREE ASSEMBLY PROCESS COMPATIBLE AND MUST BE ABLE TO HANDLE"
+		(at -8.9916 25.59558 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "6869d197-d6e5-4494-a7e3-28099b196119")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "    A MINIMUM OF 5 CYCLES AT 260 DEGREES CELSIUS FOR 10 SECONDS."
+		(at -8.9916 30.75178 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "3f05fc5c-49f9-4d87-a9f8-49b1b047ed37")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user " 3. BASE MATERIAL - LAMINATE AND PREPREG SHALL MEET IPC-4101D-26, 83 or 98"
+		(at -8.9916 40.83558 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "d672db71-d05d-4802-8e06-2431119c7080")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user " 4. COPPER FOIL WEIGHT - SEE STACKUP DETAIL 'A'"
+		(at -8.9916 61.07938 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "07bda0da-7285-4644-b268-e813934f02ab")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user " 5. CHARACTERISTIC IMPEDANCE - SEE DETAIL 'B'"
+		(at -8.9916 69.89318 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "984ef1e0-9248-4221-baad-e74f016ccaba")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user " 8. FAB VENDOR IS NOT ALLOWED TO USE ODB FOR FABRICATION. CAN BE USED ONLY FOR REFERENCE."
+		(at -8.9916 95.17888 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "e293124a-4e27-4c81-8ba1-97fcee5caa54")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "10. SILKSCREEN - WHITE EPOXY OR ACRYLIC INK, BOTH SIDES. NO SILKSCREEN ON ANY EXPOSED COPPER FEATURE."
+		(at -8.9916 153.81478 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "fb40a6be-9dd9-4c43-ad78-19b849a2bbb0")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "11. ELECTRICAL TEST - 100% IPCD356. PCB FABRICATOR TO PERFORM A NET COMPARE AGAINST THE IPCD356 NETLIST PROVIDED BY NXP."
+		(at -8.9916 163.89858 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "5ed28a03-13c2-4e8b-9134-d10009981425")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "12. PRINTED WIRING BOARD IS TO BE INDIVIDUALLY BAGGED."
+		(at -8.9916 173.98238 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "8aa4210e-315d-4365-b4d9-8b78b28f2d55")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "13. DFM CHECK MUST BE RUN ON BOARD DATA BEFORE BUILDING BOARDS,"
+		(at -8.9916 184.06618 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "3de605c7-cb7f-4306-b250-a09cbc838f23")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "    UNLESS PRIOR APPROVAL IS GIVEN IN WRITING BY NXP."
+		(at -8.9916 189.22238 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "41cb389a-8465-4fc4-851e-ab4f4cb04224")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "14. TEARDROPS MAY BE ADDED AT THE FAB HOUSE TO ALL SIGNAL LAYERS."
+		(at -8.9916 199.30618 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "a5b710d8-1448-4df8-8854-1bb809196b4b")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "15. TWO SOLDER SAMPLES TO BE PROVIDED."
+		(at -8.9916 209.38998 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "edab005f-7bf8-4470-aa2e-3e5b52058e37")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "16. SUPPLIER MARKINGS - ON SECONDARY SIDE ONLY, WHERE SHOWN."
+		(at -8.6487 220.81998 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "70961fd9-e24d-4b09-8bf4-e9a15314df2b")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "17. THE PWB WILL BE MARKED AS LEAD FREE BY USE OF AN INK STAMP Pb"
+		(at -8.6487 236.05998 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "b3e35a9b-6b22-45ee-b385-60413546c6b3")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "18. THE PWB WILL BE MARKED AS LEAD FREE PROCESS COMPATIBLE BY USE OF AN INK STAMP 260 C"
+		(at -8.6487 246.14378 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "4e375daf-b116-459c-b5fa-ab66fd1425d0")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "20. FINISHED PCB MUST BE PANELIZED FOR ASSEMBLY ACCORDING TO CONTRACT MANUFACTURERS REQUIREMENTS."
+		(at -8.6487 304.48758 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "83901367-1537-4775-81eb-4d6bd7b607a3")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user " A. ALL VIAS USING 8.1 DRILL SIZES ARE TO BE FILLED WITH NON-CONDUCTIVE VIA FILL."
+		(at -2.3749 348.54388 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "39b45e9a-9e09-43dd-b330-df3cd089852f")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user " B. OVERPLATE THE FILLED VIA AND APPLY FINISH METAL TREATMENT."
+		(at -2.3749 358.85628 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "9c3ad832-5092-45f8-a4b3-c5c1baf720bb")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user " KEEP A MINIMUM DISTANCE OF .100\" FROM ANY BOARD FEATURES."
+		(at -1.92024 331.30998 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "83c3ae76-4f75-4355-8580-c57d1d73c2ee")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "C. DIMPLE ON VIA-IN-PADS MUST BE NO GREATER THAN .003\" AND PROTRUSION NO GREATER THAN .002\""
+		(at -0.5207 364.11408 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "3d3b03f2-9686-4938-85e5-ca4057095ba1")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "THE ADDITION OF RAILS AND .125\" NON-PLATED TOOLING HOLES ARE AT THE DISCRETION OF"
+		(at 0.6985 309.64378 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "b27d2f33-b4fc-42d9-82f8-54fb319d99f6")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "CONTRACT MANUFACTURER. PANELIZATION MUST BE APPROVED BY CONTRACT MANUFACTURER."
+		(at 0.6985 314.79998 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "ffa99b36-a716-4ccc-a78b-049b7fabd265")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "LACKWERKE-PETERS PP2795 OR EQUIVALENT AND MADE PLANAR TO THE PADS."
+		(at 6.9723 353.70008 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "5c977d37-80de-486e-b177-183daa3ee214")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "TYPE: LPI OR EQUIVALENT."
+		(at 30.55874 115.92306 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "0603fbfb-2653-4455-8fb6-fa1ab61f7196")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "UNLESS OTHERWISE SPECIFIED."
+		(at 31.3817 266.64158 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "a60978d4-c9f0-4f42-af3d-a584de4a9bfb")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+		)
+	)
+	(fp_text user "Tg - MUST BE GREATER THAN OR EQUAL TO 150 DEGREES CELSIUS."
+		(at 37.7444 45.91558 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "f00c8738-d3a2-4a05-a705-96071aabbd2b")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "Td - MUST BE GREATER THAN OR EQUAL TO 330 DEGREES CELSIUS."
+		(at 37.7444 50.99558 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "bc44c3d6-e535-4944-91f1-d89f1ee6e1dc")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "- MUST BE UL RECOGNIZED AND MUST HAVE AN ID THAT CONFORMS TO UL94V-0"
+		(at 42.7609 225.87458 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "eb1546c1-11b8-4ff3-b450-bf1b372c66f8")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "A. LOCATION = +/-.002\" OF PLATED PADS."
+		(at 44.323 121.29008 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "49f18765-57f8-4f47-93a4-6cac55fe98dd")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "B. DIAMETER OR SIZE = +/-.002 OF ORIGINAL DATA"
+		(at 44.45 126.49708 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "fc7833fe-0881-4c6f-ae43-92d7cd97ebd8")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "19. ALL PLATED AND NON-PLATED THROUGH HOLES ARE TO BE DRILLED AT PRIMARY DRILL STEP."
+		(at 89.1921 256.22758 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "cbb6528c-d61b-40a2-85d3-5586b112dee7")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+		)
+	)
+	(fp_text user "ALL HOLE LOCATION TOLERANCES ARE TO BE +/-.002 IN REFERENCE TO THE PRIMARY DATUM"
+		(at 93.9292 261.40918 0)
+		(unlocked yes)
+		(layer "User.4")
+		(uuid "6d626535-47f6-44f7-8040-7b25d05048e3")
+		(effects
+			(font
+				(size 2.3876 1.7526)
+				(thickness 0.29845)
+			)
+		)
+	)
+	(embedded_fonts no)
+)

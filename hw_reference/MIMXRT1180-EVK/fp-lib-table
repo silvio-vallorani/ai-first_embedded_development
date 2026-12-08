@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "MIMXRT1180-EVK")(type "KiCad")(uri "${KIPRJMOD}/MIMXRT1180-EVK.pretty")(options "")(descr "MIMXRT1180-EVK Rev C4 board footprints"))
+)

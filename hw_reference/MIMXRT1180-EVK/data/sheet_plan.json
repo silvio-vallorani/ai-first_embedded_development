@@ -1,0 +1,14038 @@
+{
+ "generated_by": "tools/a3_sheet_plan.py",
+ "source_pdf": "MIMXRT1180-EVK-DESIGNFILE-RevC4/Schematic/SPF-50577_c4.pdf",
+ "page_mapping": "PDF page N == OrCAD pageN (P_PATH in pstxprt.dat); verified: every refdes text found on the PDF page its P_PATH names.",
+ "coordinates": "blocks[].approx_region and refdes_pos are normalized [0..1] on the landscape PDF page, origin top-left, x right, y down. refdes_pos = centre of the refdes text (near the symbol body); multi-unit instances are keyed refdes+unit letter (U6A..U6K).",
+ "hierarchy": {
+  "root": "MIMXRT1180-EVK.kicad_sch (coordinator-owned), flat: one hierarchical sheet symbol per entry in sheets[], no sheet pins (all inter-sheet connectivity is global labels / power symbols).",
+  "grid": "6 columns x 6 rows, in pdf_page order, left-to-right then top-to-bottom; symbol 40 x 20 mm, pitch 50 x 30 mm, origin (25.4, 38.1) mm on an A3 root page.",
+  "sheet_symbol_fields": "Sheetname = sheets[].name, Sheetfile = sheets[].file",
+  "page_numbers": "root = \"1\", Cover (pdf_page 1) = \"C\", every other sub-sheet = str(pdf_page) (coordinator decision)."
+ },
+ "builders": {
+  "A5": {
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "parts": 578
+  },
+  "A6": {
+   "pages": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "parts": 627
+  },
+  "A7": {
+   "pages": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+   ],
+   "parts": 536
+  }
+ },
+ "connection_rules": {
+  "source_of_truth": "design.json nets. Connectivity is by net name only; no wires are required.",
+  "net_name": "Use the KiCad-safe name: design.json net_name_map[name] if present, else the name as is.",
+  "power_symbols": {
+   "rule": "A pin on a net listed in power_nets gets a KiCad power symbol (global) whose Value = net name, placed at the pin end. Never also put a label on that pin.",
+   "symbol": "Generic power-flag style symbol from the project library or power:VCC/power:GND renamed via Value. In KiCad 10 the power symbol Value defines the net name. Use a GND (down-pointing) shape for names containing GND, a VCC (up-pointing) shape otherwise.",
+   "power_nets": [
+    "5V_SDA_PSW",
+    "5V_SYS",
+    "5V_USB_OTG1",
+    "5V_USB_OTG2",
+    "ADC_1V8_IN",
+    "CODEC_1V8",
+    "DBUG_5V",
+    "DCDC_1V8_OUT",
+    "DCDC_3V3",
+    "DC_5V_IN",
+    "FLASH_VCC",
+    "GND",
+    "GND_RJ45_SHELL0",
+    "GND_RJ45_SHELL1",
+    "GND_RJ45_SHELL2",
+    "GND_RJ45_SHELL3",
+    "GND_RJ45_SHELL4",
+    "MCU_DCDC_IN",
+    "MICVDD",
+    "NVCC_BBSM",
+    "NVCC_SD",
+    "P3V3_SDA",
+    "P5V_SDA",
+    "PHY0_3V3",
+    "PHY0_AVDD33",
+    "PHY0_VDD33",
+    "PHY1_AVDD10",
+    "PHY1_AVDD33",
+    "PHY1_DVDD10",
+    "PHY1_DVDD33",
+    "PHY1_DVDDRG",
+    "PHY2_AVDD10",
+    "PHY2_AVDD33",
+    "PHY2_DVDD10",
+    "PHY2_DVDD33",
+    "PHY2_DVDDRG",
+    "PHY3_AVDD10",
+    "PHY3_AVDD33",
+    "PHY3_DVDD10",
+    "PHY3_DVDD33",
+    "PHY3_DVDDRG",
+    "PHY4_3V3",
+    "PHY4_AVDD33",
+    "PHY4_VDD33",
+    "P_ENET4_VDDIO",
+    "SDRAM_3V3",
+    "SENSOR_3V3",
+    "SINC_AGND",
+    "SINC_VDDA_5V",
+    "SPDIF_GND_PRI",
+    "SPDIF_VCC",
+    "VCC_I3C",
+    "VDDA_1P0",
+    "VDDA_ADC_3P3",
+    "VDD_1V8",
+    "VDD_AON_3V3",
+    "VDD_AON_ANA",
+    "VDD_AON_DIG",
+    "VDD_AON_IN",
+    "VDD_BBSM_3V3",
+    "VDD_BBSM_ANA",
+    "VDD_BBSM_IN",
+    "VDD_COIN_3V",
+    "VDD_SOC_IN",
+    "VDD_USB_1P8",
+    "VDD_USB_3P3",
+    "VDD_VREFH",
+    "VLDO_3V3",
+    "VREF",
+    "VSD_3V3",
+    "V_TGTMCU",
+    "WL_3V3"
+   ]
+  },
+  "global_labels": {
+   "rule": "Named nets (not in power_nets) present on more than one sheet: a global label with the net name at every pin of that net. Shape: bidirectional (KiCad \"bidirectional\"); enable intersheet references (default on).",
+   "count": 374,
+   "list": [
+    "AUD_INT",
+    "BT_DEV_WAKE",
+    "BT_PCM_BCLK",
+    "BT_PCM_RXD",
+    "BT_PCM_SYNC",
+    "BT_PCM_TXD",
+    "BT_RST#",
+    "BT_UART10_CTS",
+    "BT_UART10_RTS",
+    "BT_UART10_RXD",
+    "BT_UART10_TXD",
+    "BT_WAKE_B_3V3",
+    "CAN1_RX",
+    "CAN1_TX",
+    "CAN3_RX",
+    "CAN3_TX",
+    "CAN_STBY",
+    "CCM_CLKO1_25M",
+    "CCM_ENET_REF_CLK_25M",
+    "DBGIF_ISP1_CTRL",
+    "DBGIF_ISP2_CTRL",
+    "DBGIF_ISP3_CTRL",
+    "DCDC_3V3_PG",
+    "DC_GPIO1",
+    "DC_GPIO2",
+    "DC_I2S1_MCLK",
+    "DC_I2S1_RX_BCLK",
+    "DC_I2S1_RX_D0",
+    "DC_I2S1_RX_SYNC",
+    "DC_I2S1_TX_BCLK",
+    "DC_I2S1_TX_D0",
+    "DC_I2S1_TX_D1",
+    "DC_I2S1_TX_SYNC",
+    "DC_I2S4_MCLK",
+    "DC_I2S4_RX_BCLK",
+    "DC_I2S4_RX_D0",
+    "DC_I2S4_RX_SYNC",
+    "DC_I2S4_TX_BCLK",
+    "DC_I2S4_TX_D0",
+    "DC_I2S4_TX_SYNC",
+    "DC_INT",
+    "DC_RESET",
+    "DMIC_CLK",
+    "DMIC_DATA0",
+    "DMIC_DATA1",
+    "DMIC_DATA2",
+    "DMIC_DATA3",
+    "ECAT0_RST_B",
+    "ECAT0_RXCLK",
+    "ECAT0_RXD0",
+    "ECAT0_RXD1",
+    "ECAT0_RXD2",
+    "ECAT0_RXD3",
+    "ECAT0_RXER",
+    "ECAT0_RX_DV",
+    "ECAT0_TXD0",
+    "ECAT0_TXD1",
+    "ECAT0_TXD2",
+    "ECAT0_TXD3",
+    "ECAT0_TXEN",
+    "ECAT0_TX_REF_CLK",
+    "ECAT1_RST_B",
+    "ECAT1_RXCLK",
+    "ECAT1_RXD0",
+    "ECAT1_RXD1",
+    "ECAT1_RXD2",
+    "ECAT1_RXD3",
+    "ECAT1_RXER",
+    "ECAT1_RX_DV",
+    "ECAT1_TXD0",
+    "ECAT1_TXD1",
+    "ECAT1_TXD2",
+    "ECAT1_TXD3",
+    "ECAT1_TXEN",
+    "ECAT1_TX_REF_CLK",
+    "ECAT_ACT0",
+    "ECAT_ACT1",
+    "ECAT_LINK0",
+    "ECAT_LINK1",
+    "ECAT_SYNC0",
+    "ECAT_SYNC1",
+    "ENET0_CRS_DV",
+    "ENET0_INT_B",
+    "ENET0_RST_B",
+    "ENET0_RXD0",
+    "ENET0_RXD1",
+    "ENET0_RXER",
+    "ENET0_TXD0",
+    "ENET0_TXD1",
+    "ENET0_TXEN",
+    "ENET0_TX_REF_CLK",
+    "ENET1_INT_B",
+    "ENET1_RGMII_RXC",
+    "ENET1_RGMII_RXD0",
+    "ENET1_RGMII_RXD1",
+    "ENET1_RGMII_RXD2",
+    "ENET1_RGMII_RXD3",
+    "ENET1_RGMII_RX_EN",
+    "ENET1_RGMII_TXC",
+    "ENET1_RGMII_TXD0",
+    "ENET1_RGMII_TXD1",
+    "ENET1_RGMII_TXD2",
+    "ENET1_RGMII_TXD3",
+    "ENET1_RGMII_TX_EN",
+    "ENET1_RST_B",
+    "ENET2_INT_B",
+    "ENET2_MII_COL",
+    "ENET2_MII_CRS",
+    "ENET2_RGMII_RXC",
+    "ENET2_RGMII_RXD0",
+    "ENET2_RGMII_RXD1",
+    "ENET2_RGMII_RXD2",
+    "ENET2_RGMII_RXD3",
+    "ENET2_RGMII_RX_EN",
+    "ENET2_RGMII_TXD2",
+    "ENET2_RGMII_TXD3",
+    "ENET2_RST_B",
+    "ENET3_INT_B_3V3",
+    "ENET3_MII_COL",
+    "ENET3_MII_CRS",
+    "ENET3_RST_B_3V3",
+    "ENET4_CARD_DET_B",
+    "ENET4_CRS_DV",
+    "ENET4_GPIO",
+    "ENET4_INT_B",
+    "ENET4_RGMII_RXC",
+    "ENET4_RGMII_RXD0",
+    "ENET4_RGMII_RXD1",
+    "ENET4_RGMII_RXD2",
+    "ENET4_RGMII_RXD3",
+    "ENET4_RGMII_RX_EN",
+    "ENET4_RGMII_TXC",
+    "ENET4_RGMII_TXD0",
+    "ENET4_RGMII_TXD1",
+    "ENET4_RGMII_TXD2",
+    "ENET4_RGMII_TXD3",
+    "ENET4_RGMII_TX_EN",
+    "ENET4_RST_B",
+    "ENET4_RXD0",
+    "ENET4_RXD1",
+    "ENET4_RXER",
+    "ENET4_RXER_DC",
+    "ENET4_TXD0",
+    "ENET4_TXD1",
+    "ENET4_TXEN",
+    "ENET4_TXER",
+    "ENET4_TX_REF_CLK",
+    "EWM_OUT_B",
+    "FLASH_RST",
+    "FLEXSPI1_A_CLK",
+    "FLEXSPI1_A_D0",
+    "FLEXSPI1_A_D1",
+    "FLEXSPI1_A_D2",
+    "FLEXSPI1_A_D3",
+    "FLEXSPI1_A_D4",
+    "FLEXSPI1_A_D5",
+    "FLEXSPI1_A_D6",
+    "FLEXSPI1_A_D7",
+    "FLEXSPI1_A_DQS",
+    "FLEXSPI1_A_SS0",
+    "FLEXSPI1_B_CLK",
+    "FLEXSPI1_B_D0",
+    "FLEXSPI1_B_D1",
+    "FLEXSPI1_B_D2",
+    "FLEXSPI1_B_D3",
+    "FLEXSPI1_B_D4",
+    "FLEXSPI1_B_D5",
+    "FLEXSPI1_B_D6",
+    "FLEXSPI1_B_D7",
+    "FLEXSPI1_B_DQS",
+    "FLEXSPI1_B_SS0",
+    "GPIO_AD_00",
+    "GPIO_AD_01",
+    "GPIO_AD_02",
+    "GPIO_AD_03",
+    "GPIO_AD_04",
+    "GPIO_AD_05",
+    "GPIO_AD_06",
+    "GPIO_AD_07",
+    "GPIO_AD_08",
+    "GPIO_AD_09",
+    "GPIO_AD_10",
+    "GPIO_AD_11",
+    "GPIO_AD_12",
+    "GPIO_AD_13",
+    "GPIO_AD_14",
+    "GPIO_AD_15",
+    "GPIO_AD_16",
+    "GPIO_AD_17",
+    "GPIO_AD_18",
+    "GPIO_AD_19",
+    "GPIO_AD_21",
+    "GPIO_AD_22",
+    "GPIO_AD_30",
+    "GPIO_AD_33",
+    "GPIO_AD_34",
+    "GPIO_AD_35",
+    "GPIO_AON_00",
+    "GPIO_AON_01",
+    "GPIO_AON_02",
+    "GPIO_AON_08",
+    "GPIO_AON_09",
+    "GPIO_AON_15",
+    "GPIO_AON_16",
+    "GPIO_BUTTON",
+    "GPIO_EMC_B1_00_P",
+    "GPIO_EMC_B1_01_P",
+    "GPIO_EMC_B1_02_P",
+    "GPIO_EMC_B1_03_P",
+    "GPIO_EMC_B1_04_P",
+    "GPIO_EMC_B1_05_P",
+    "GPIO_EMC_B1_06_P",
+    "GPIO_EMC_B1_07_P",
+    "GPIO_EMC_B1_08_P",
+    "GPIO_EMC_B1_09_P",
+    "GPIO_EMC_B1_10_P",
+    "GPIO_EMC_B1_11_P",
+    "GPIO_EMC_B1_26_P",
+    "GPIO_EMC_B1_27_P",
+    "GPIO_EMC_B1_28_P",
+    "GPIO_EMC_B1_29_P",
+    "GPIO_EMC_B1_30_P",
+    "GPIO_EMC_B1_31_P",
+    "GPIO_EMC_B1_32_P",
+    "GPIO_EMC_B1_33_P",
+    "GPIO_EMC_B1_34_P",
+    "GPIO_EMC_B1_35_P",
+    "GPIO_EMC_B1_36_P",
+    "GPIO_EMC_B1_37_P",
+    "GPIO_EMC_B1_38_P",
+    "GPIO_EMC_B1_39_P",
+    "GPIO_EMC_B1_40_P",
+    "GPIO_EMC_B1_41_P",
+    "GPIO_SD_B1_00",
+    "GPIO_SD_B1_01",
+    "GPIO_SD_B1_02",
+    "GPIO_SD_B1_03",
+    "GPIO_SD_B1_04",
+    "GPIO_SD_B1_05",
+    "HP_DET_B",
+    "I3C2_PUR",
+    "I3C2_SCL",
+    "I3C2_SDA",
+    "INT1_COMBO",
+    "INT2_COMBO",
+    "JTAG_NTRST",
+    "JTAG_TCK",
+    "JTAG_TDI",
+    "JTAG_TDO",
+    "JTAG_TMS",
+    "LPI2C2_SCL",
+    "LPI2C2_SDA",
+    "LPSPI1_PCS0",
+    "LPSPI1_SCK",
+    "LPSPI1_SDI",
+    "LPSPI1_SDO",
+    "LPSPI6_CLK",
+    "LPSPI6_CS",
+    "LPSPI6_SDI",
+    "LPSPI6_SDO",
+    "LPUART12_RXD",
+    "LPUART12_TXD",
+    "LPUART1_RXD",
+    "LPUART1_TXD",
+    "NETC_ECAT_MDC",
+    "NETC_ECAT_MDIO",
+    "OCT_FLASH_RST_B",
+    "ONOFF",
+    "OSC_25MHZ",
+    "OTG1_DN",
+    "OTG1_DP",
+    "OTG2_DN",
+    "OTG2_DP",
+    "PMIC_ON_REQ",
+    "POR_CTL",
+    "POR_PIN_RST_B",
+    "RST_TGTMCU_B",
+    "SAI1_MCLK",
+    "SAI1_RXD[0]",
+    "SAI1_RX_BCLK",
+    "SAI1_RX_SYNC",
+    "SAI1_TXD[0]",
+    "SAI1_TX_BCLK",
+    "SAI1_TX_SYNC",
+    "SD1_CD_B",
+    "SD1_VSELECT",
+    "SD_PWREN_B",
+    "SEMC_A0",
+    "SEMC_A1",
+    "SEMC_A10",
+    "SEMC_A11",
+    "SEMC_A12",
+    "SEMC_A2",
+    "SEMC_A3",
+    "SEMC_A4",
+    "SEMC_A5",
+    "SEMC_A6",
+    "SEMC_A7",
+    "SEMC_A8",
+    "SEMC_A9",
+    "SEMC_BA0",
+    "SEMC_BA1",
+    "SEMC_CAS",
+    "SEMC_CKE",
+    "SEMC_CLK",
+    "SEMC_CS0",
+    "SEMC_CSX0",
+    "SEMC_D0",
+    "SEMC_D1",
+    "SEMC_D10",
+    "SEMC_D11",
+    "SEMC_D12",
+    "SEMC_D13",
+    "SEMC_D14",
+    "SEMC_D15",
+    "SEMC_D16",
+    "SEMC_D17",
+    "SEMC_D18",
+    "SEMC_D19",
+    "SEMC_D2",
+    "SEMC_D20",
+    "SEMC_D21",
+    "SEMC_D22",
+    "SEMC_D23",
+    "SEMC_D24",
+    "SEMC_D25",
+    "SEMC_D26",
+    "SEMC_D27",
+    "SEMC_D28",
+    "SEMC_D29",
+    "SEMC_D3",
+    "SEMC_D30",
+    "SEMC_D31",
+    "SEMC_D4",
+    "SEMC_D5",
+    "SEMC_D6",
+    "SEMC_D7",
+    "SEMC_D8",
+    "SEMC_D9",
+    "SEMC_DM0",
+    "SEMC_DM1",
+    "SEMC_DM2",
+    "SEMC_DM3",
+    "SEMC_RAS",
+    "SEMC_RDY",
+    "SEMC_WE",
+    "SINC2_EMBIT",
+    "SINC2_EMCLK",
+    "SINC2_MOD_CLK",
+    "SPDIF_EXT_CLK",
+    "SPDIF_IN",
+    "SPDIF_LOCK",
+    "SPDIF_OUT",
+    "SPDIF_SR_CLK",
+    "TRG_RST",
+    "USB_OTG1_ID",
+    "USB_OTG1_OC",
+    "USB_OTG1_PWR",
+    "USB_OTG2_ID",
+    "USB_OTG2_OC",
+    "USB_OTG2_PWR",
+    "USER_LED_CTL1",
+    "USER_LED_CTL2",
+    "WAKEUP",
+    "WIFI_RST_B",
+    "WIFI_SDIO_CLK",
+    "WIFI_SDIO_CMD",
+    "WIFI_SDIO_D0",
+    "WIFI_SDIO_D1",
+    "WIFI_SDIO_D2",
+    "WIFI_SDIO_D3",
+    "WIFI_WAKE_B_3V3",
+    "WL_DEV_WAKE",
+    "WL_RST#"
+   ]
+  },
+  "local_labels": "Every other net (single-sheet named nets and OrCAD auto names N########): a local label with the exact net name at every pin. Auto-named nets keep their N######## name so A8 can compare 1:1 (no auto-naming by KiCad).",
+  "single_pin_nets": "Still get their label (keeps the name; ERC warning accepted).",
+  "unconnected_pins": "No-connect flag at the pin end for (a) every (ref, pin) in design.json no_connect_pins (the former OrCAD \"NC\" net, an export artefact: each is its own single-pad net on the PCB) and (b) every chip pin that is in no design.json net.",
+  "hierarchical_labels": "Not used.",
+  "self_check": "A builder must assert per sheet: set of (ref,pin,net) it emitted == the design.json nodes whose ref section lies on that sheet."
+ },
+ "layout_rules": {
+  "page_numbers": "Root sheet = \"1\", Cover (pdf_page 1) = \"C\", every other sub-sheet = str(pdf_page).",
+  "paper": "Per sheet \"paper\" field: A3 landscape, A2 landscape for sheets with >= 90 parts. PDF is A4 landscape (OrCAD size C); KiCad symbols need more room.",
+  "grid": "All symbol origins, pin ends, labels and no-connects on the 1.27 mm (50 mil) grid.",
+  "placement": "Map refdes_pos (fallback: centre of the block approx_region) to sheet coordinates: x_mm = 15 + x * (W - 30), y_mm = 15 + y * (H - 45) (keeps clear of frame and title block), snap to grid. Then resolve overlaps by shifting right/down inside the block region, keeping at least 2.54 mm clearance between bodies including labels. Parts with no_pdf_position: place in free space of their block.",
+  "blocks": "Optionally draw a graphic rectangle + text heading per block (best-effort likeness). Blocks never affect connectivity.",
+  "labels": "Label/power-symbol anchor exactly on the pin end point, oriented away from the symbol body (pin pointing left -> label justified to extend left, etc.). Text size 1.27 mm. No wires needed.",
+  "title_block": {
+   "title": "<sheets[].title>",
+   "company": "NXP",
+   "rev": "C4",
+   "date": "2025-02-28",
+   "comment1": "MIMXRT1180-EVK",
+   "comment2": "SCH-50577, PDF: SPF-50577",
+   "comment3": "PDF page <pdf_page> of 31"
+  },
+  "fields": "Reference = refdes; Value = parts[ref].properties.bom.value if present else parts[ref].value; Footprint from symbol_map.json (A4); hide all fields except Reference and Value.",
+  "dnp": "Parts with assy_opt == \"DNP\" are placed normally and get the KiCad DNP attribute (symbol \"(dnp yes)\"); they stay in BOM and board netlist.",
+  "multi_unit": "Each unit (section n -> KiCad unit n, label A=1, B=2 ...) is placed on the sheet of its pdf page (multi_unit field). Current cases: U6 A-E p5, F-I p6, J-K p7; U361 A-F p24; U55 A-C p25; D28 A-B p28. Power pins that pstchip repeats in several sections (U361 pins 7/14) follow A4 symbol: label every occurrence that exists in the symbol.",
+  "text_only": "text_only sheets carry only title block and text notes (notes field)."
+ },
+ "sheets": [
+  {
+   "index": 1,
+   "pdf_page": 1,
+   "name": "01_Cover",
+   "file": "sheets/01_Cover.kicad_sch",
+   "title": "Cover",
+   "builder": "A5",
+   "paper": "A3",
+   "text_only": true,
+   "part_count": 0,
+   "refdes": [],
+   "multi_unit": {},
+   "blocks": [],
+   "refdes_pos": {},
+   "no_pdf_position": [],
+   "local_net_count": 0,
+   "global_nets": [],
+   "power_nets": [],
+   "notes": "Cover page: page index, general notes (resistor/capacitor units, _B = active low, etc.) and revision history. Reproduce as text only (no parts)."
+  },
+  {
+   "index": 2,
+   "pdf_page": 2,
+   "name": "02_Block_Diagram",
+   "file": "sheets/02_Block_Diagram.kicad_sch",
+   "title": "Block Diagram",
+   "builder": "A5",
+   "paper": "A3",
+   "text_only": true,
+   "part_count": 0,
+   "refdes": [],
+   "multi_unit": {},
+   "blocks": [],
+   "refdes_pos": {},
+   "no_pdf_position": [],
+   "local_net_count": 0,
+   "global_nets": [],
+   "power_nets": [],
+   "notes": "Block diagram. Reproduce as a text note listing the blocks/interfaces (no parts, no nets)."
+  },
+  {
+   "index": 3,
+   "pdf_page": 3,
+   "name": "03_Main_Power",
+   "file": "sheets/03_Main_Power.kicad_sch",
+   "title": "Main Power",
+   "builder": "A5",
+   "paper": "A3",
+   "text_only": false,
+   "part_count": 68,
+   "refdes": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9",
+    "C10",
+    "C11",
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D41",
+    "D42",
+    "D43",
+    "F1",
+    "H1",
+    "H2",
+    "H3",
+    "H4",
+    "H5",
+    "H6",
+    "J1",
+    "J2",
+    "J3",
+    "JP1",
+    "L1",
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7",
+    "R8",
+    "R9",
+    "R10",
+    "R11",
+    "R12",
+    "R13",
+    "R14",
+    "R15",
+    "R16",
+    "R17",
+    "R18",
+    "R19",
+    "SW1",
+    "TP1",
+    "TP2",
+    "TP3",
+    "TP4",
+    "TP5",
+    "TP6",
+    "TVS1",
+    "U1",
+    "U2"
+   ],
+   "multi_unit": {},
+   "blocks": [
+    {
+     "name": "Input protection: barrel jack, reverse/over-voltage, 5V switch",
+     "refdes": [
+      "C1",
+      "C2",
+      "C3",
+      "D1",
+      "D2",
+      "D3",
+      "D41",
+      "D42",
+      "D43",
+      "F1",
+      "J1",
+      "J2",
+      "JP1",
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4",
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5",
+      "R6",
+      "R7",
+      "R8",
+      "R9",
+      "R10",
+      "R11",
+      "SW1",
+      "TVS1"
+     ],
+     "approx_region": [
+      0.1,
+      0.07,
+      0.88,
+      0.43
+     ]
+    },
+    {
+     "name": "5V to 3.3V DCDC for whole system",
+     "refdes": [
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "D4",
+      "D5",
+      "J3",
+      "L1",
+      "R12",
+      "R13",
+      "R14",
+      "R15",
+      "R16",
+      "R17",
+      "R18",
+      "R19",
+      "TP1",
+      "TP2",
+      "U1",
+      "U2"
+     ],
+     "approx_region": [
+      0.1,
+      0.44,
+      0.88,
+      0.75
+     ]
+    },
+    {
+     "name": "Board mounting holes",
+     "refdes": [
+      "H1",
+      "H2",
+      "H3",
+      "H4",
+      "H5",
+      "H6"
+     ],
+     "approx_region": [
+      0.1,
+      0.76,
+      0.5,
+      0.93
+     ]
+    },
+    {
+     "name": "Ground TPs",
+     "refdes": [
+      "C4",
+      "TP3",
+      "TP4",
+      "TP5",
+      "TP6"
+     ],
+     "approx_region": [
+      0.5,
+      0.76,
+      0.75,
+      0.93
+     ]
+    }
+   ],
+   "refdes_pos": {
+    "C1": [
+     0.632,
+     0.164
+    ],
+    "C2": [
+     0.653,
+     0.163
+    ],
+    "C3": [
+     0.192,
+     0.193
+    ],
+    "C4": [
+     0.9,
+     0.916
+    ],
+    "C5": [
+     0.376,
+     0.501
+    ],
+    "C6": [
+     0.406,
+     0.501
+    ],
+    "C7": [
+     0.427,
+     0.501
+    ],
+    "C8": [
+     0.624,
+     0.502
+    ],
+    "C9": [
+     0.64,
+     0.501
+    ],
+    "C10": [
+     0.382,
+     0.555
+    ],
+    "C11": [
+     0.491,
+     0.608
+    ],
+    "C12": [
+     0.52,
+     0.608
+    ],
+    "C13": [
+     0.352,
+     0.638
+    ],
+    "C14": [
+     0.474,
+     0.65
+    ],
+    "C15": [
+     0.331,
+     0.679
+    ],
+    "D1": [
+     0.322,
+     0.24
+    ],
+    "D2": [
+     0.447,
+     0.229
+    ],
+    "D3": [
+     0.633,
+     0.31
+    ],
+    "D4": [
+     0.379,
+     0.613
+    ],
+    "D5": [
+     0.381,
+     0.67
+    ],
+    "D41": [
+     0.709,
+     0.158
+    ],
+    "D42": [
+     0.709,
+     0.169
+    ],
+    "D43": [
+     0.709,
+     0.181
+    ],
+    "F1": [
+     0.211,
+     0.169
+    ],
+    "H1": [
+     0.272,
+     0.828
+    ],
+    "H2": [
+     0.297,
+     0.828
+    ],
+    "H3": [
+     0.322,
+     0.828
+    ],
+    "H4": [
+     0.351,
+     0.828
+    ],
+    "H5": [
+     0.389,
+     0.828
+    ],
+    "H6": [
+     0.418,
+     0.828
+    ],
+    "J1": [
+     0.795,
+     0.137
+    ],
+    "J2": [
+     0.146,
+     0.169
+    ],
+    "J3": [
+     0.665,
+     0.517
+    ],
+    "JP1": [
+     0.532,
+     0.122
+    ],
+    "L1": [
+     0.548,
+     0.484
+    ],
+    "Q1": [
+     0.293,
+     0.163
+    ],
+    "Q2": [
+     0.502,
+     0.163
+    ],
+    "Q3": [
+     0.439,
+     0.211
+    ],
+    "Q4": [
+     0.599,
+     0.329
+    ],
+    "R1": [
+     0.271,
+     0.127
+    ],
+    "R2": [
+     0.271,
+     0.139
+    ],
+    "R3": [
+     0.32,
+     0.193
+    ],
+    "R4": [
+     0.498,
+     0.205
+    ],
+    "R5": [
+     0.359,
+     0.212
+    ],
+    "R6": [
+     0.612,
+     0.257
+    ],
+    "R7": [
+     0.625,
+     0.257
+    ],
+    "R8": [
+     0.536,
+     0.255
+    ],
+    "R9": [
+     0.536,
+     0.288
+    ],
+    "R10": [
+     0.548,
+     0.348
+    ],
+    "R11": [
+     0.57,
+     0.371
+    ],
+    "R12": [
+     0.281,
+     0.489
+    ],
+    "R13": [
+     0.461,
+     0.507
+    ],
+    "R14": [
+     0.586,
+     0.507
+    ],
+    "R15": [
+     0.34,
+     0.543
+    ],
+    "R16": [
+     0.586,
+     0.561
+    ],
+    "R17": [
+     0.407,
+     0.584
+    ],
+    "R18": [
+     0.334,
+     0.622
+    ],
+    "R19": [
+     0.361,
+     0.697
+    ],
+    "SW1": [
+     0.491,
+     0.276
+    ],
+    "TP1": [
+     0.633,
+     0.476
+    ],
+    "TP2": [
+     0.512,
+     0.583
+    ],
+    "TP3": [
+     0.537,
+     0.844
+    ],
+    "TP4": [
+     0.574,
+     0.844
+    ],
+    "TP5": [
+     0.612,
+     0.844
+    ],
+    "TP6": [
+     0.65,
+     0.844
+    ],
+    "TVS1": [
+     0.592,
+     0.169
+    ],
+    "U1": [
+     0.488,
+     0.481
+    ],
+    "U2": [
+     0.418,
+     0.608
+    ]
+   },
+   "no_pdf_position": [],
+   "local_net_count": 25,
+   "global_nets": [
+    "DCDC_3V3_PG",
+    "EWM_OUT_B",
+    "PMIC_ON_REQ",
+    "POR_CTL"
+   ],
+   "power_nets": [
+    "5V_SDA_PSW",
+    "5V_SYS",
+    "5V_USB_OTG1",
+    "5V_USB_OTG2",
+    "DCDC_3V3",
+    "DC_5V_IN",
+    "GND",
+    "SENSOR_3V3",
+    "VDD_BBSM_3V3"
+   ],
+   "notes": ""
+  },
+  {
+   "index": 4,
+   "pdf_page": 4,
+   "name": "04_Power_Domain",
+   "file": "sheets/04_Power_Domain.kicad_sch",
+   "title": "Power Domain",
+   "builder": "A5",
+   "paper": "A3",
+   "text_only": false,
+   "part_count": 63,
+   "refdes": [
+    "C17",
+    "C18",
+    "C19",
+    "C20",
+    "C21",
+    "C22",
+    "C23",
+    "C24",
+    "C25",
+    "C26",
+    "C27",
+    "C28",
+    "C29",
+    "C30",
+    "C31",
+    "C32",
+    "C33",
+    "C399",
+    "C466",
+    "C604",
+    "D6",
+    "D7",
+    "J4",
+    "J5",
+    "J135",
+    "L2",
+    "Q5",
+    "Q6",
+    "Q7",
+    "Q8",
+    "R20",
+    "R21",
+    "R22",
+    "R23",
+    "R24",
+    "R25",
+    "R26",
+    "R27",
+    "R28",
+    "R29",
+    "R30",
+    "R31",
+    "R32",
+    "R33",
+    "R34",
+    "R35",
+    "R36",
+    "R37",
+    "R38",
+    "R39",
+    "R805",
+    "R806",
+    "R1041",
+    "R2154",
+    "SW2",
+    "SW3",
+    "SW4",
+    "SW7",
+    "SW8",
+    "TP7",
+    "U3",
+    "U4",
+    "U5"
+   ],
+   "multi_unit": {},
+   "blocks": [
+    {
+     "name": "3V3 LDO for BBSM",
+     "refdes": [
+      "C17",
+      "C18",
+      "C19",
+      "C20",
+      "R21",
+      "R23",
+      "U3"
+     ],
+     "approx_region": [
+      0.1,
+      0.08,
+      0.42,
+      0.27
+     ]
+    },
+    {
+     "name": "1V8 LDO and Flash VCC option",
+     "refdes": [
+      "C21",
+      "C22",
+      "C23",
+      "C24",
+      "C399",
+      "J4",
+      "L2",
+      "R20",
+      "R22",
+      "U4"
+     ],
+     "approx_region": [
+      0.42,
+      0.06,
+      0.95,
+      0.27
+     ]
+    },
+    {
+     "name": "NVCC_SD (SD3.0) LDO",
+     "refdes": [
+      "C25",
+      "C26",
+      "C27",
+      "C28",
+      "J5",
+      "J135",
+      "Q5",
+      "R24",
+      "R25",
+      "R27",
+      "R28",
+      "TP7",
+      "U5"
+     ],
+     "approx_region": [
+      0.1,
+      0.29,
+      0.55,
+      0.51
+     ]
+    },
+    {
+     "name": "SD card power switch",
+     "refdes": [
+      "C29",
+      "C30",
+      "Q6",
+      "R26",
+      "R29",
+      "R30",
+      "R805",
+      "R806"
+     ],
+     "approx_region": [
+      0.55,
+      0.29,
+      0.95,
+      0.51
+     ]
+    },
+    {
+     "name": "Buttons",
+     "refdes": [
+      "C31",
+      "C32",
+      "C33",
+      "C466",
+      "C604",
+      "R31",
+      "R34",
+      "R37",
+      "R1041",
+      "R2154",
+      "SW2",
+      "SW3",
+      "SW4",
+      "SW7",
+      "SW8"
+     ],
+     "approx_region": [
+      0.1,
+      0.52,
+      0.45,
+      0.95
+     ]
+    },
+    {
+     "name": "User LED1",
+     "refdes": [
+      "D6",
+      "Q7",
+      "R32",
+      "R35",
+      "R38"
+     ],
+     "approx_region": [
+      0.45,
+      0.55,
+      0.66,
+      0.8
+     ]
+    },
+    {
+     "name": "User LED2",
+     "refdes": [
+      "D7",
+      "Q8",
+      "R33",
+      "R36",
+      "R39"
+     ],
+     "approx_region": [
+      0.66,
+      0.55,
+      0.9,
+      0.8
+     ]
+    }
+   ],
+   "refdes_pos": {
+    "C17": [
+     0.172,
+     0.187
+    ],
+    "C18": [
+     0.193,
+     0.187
+    ],
+    "C19": [
+     0.318,
+     0.181
+    ],
+    "C20": [
+     0.34,
+     0.181
+    ],
+    "C21": [
+     0.516,
+     0.193
+    ],
+    "C22": [
+     0.541,
+     0.193
+    ],
+    "C23": [
+     0.658,
+     0.193
+    ],
+    "C24": [
+     0.675,
+     0.193
+    ],
+    "C25": [
+     0.164,
+     0.401
+    ],
+    "C26": [
+     0.185,
+     0.401
+    ],
+    "C27": [
+     0.423,
+     0.401
+    ],
+    "C28": [
+     0.445,
+     0.401
+    ],
+    "C29": [
+     0.625,
+     0.407
+    ],
+    "C30": [
+     0.771,
+     0.419
+    ],
+    "C31": [
+     0.306,
+     0.59
+    ],
+    "C32": [
+     0.306,
+     0.662
+    ],
+    "C33": [
+     0.31,
+     0.875
+    ],
+    "C399": [
+     0.793,
+     0.128
+    ],
+    "C466": [
+     0.307,
+     0.733
+    ],
+    "C604": [
+     0.307,
+     0.804
+    ],
+    "D6": [
+     0.561,
+     0.664
+    ],
+    "D7": [
+     0.727,
+     0.667
+    ],
+    "J4": [
+     0.703,
+     0.199
+    ],
+    "J5": [
+     0.343,
+     0.389
+    ],
+    "J135": [
+     0.386,
+     0.442
+    ],
+    "L2": [
+     0.749,
+     0.129
+    ],
+    "Q5": [
+     0.339,
+     0.436
+    ],
+    "Q6": [
+     0.733,
+     0.412
+    ],
+    "Q7": [
+     0.573,
+     0.709
+    ],
+    "Q8": [
+     0.724,
+     0.709
+    ],
+    "R20": [
+     0.742,
+     0.104
+    ],
+    "R21": [
+     0.294,
+     0.181
+    ],
+    "R22": [
+     0.474,
+     0.175
+    ],
+    "R23": [
+     0.294,
+     0.217
+    ],
+    "R24": [
+     0.28,
+     0.389
+    ],
+    "R25": [
+     0.356,
+     0.389
+    ],
+    "R26": [
+     0.712,
+     0.367
+    ],
+    "R27": [
+     0.28,
+     0.448
+    ],
+    "R28": [
+     0.336,
+     0.466
+    ],
+    "R29": [
+     0.662,
+     0.448
+    ],
+    "R30": [
+     0.692,
+     0.466
+    ],
+    "R31": [
+     0.273,
+     0.567
+    ],
+    "R32": [
+     0.577,
+     0.638
+    ],
+    "R33": [
+     0.728,
+     0.638
+    ],
+    "R34": [
+     0.273,
+     0.638
+    ],
+    "R35": [
+     0.516,
+     0.705
+    ],
+    "R36": [
+     0.667,
+     0.705
+    ],
+    "R37": [
+     0.18,
+     0.857
+    ],
+    "R38": [
+     0.549,
+     0.721
+    ],
+    "R39": [
+     0.7,
+     0.721
+    ],
+    "R805": [
+     0.797,
+     0.418
+    ],
+    "R806": [
+     0.818,
+     0.418
+    ],
+    "R1041": [
+     0.275,
+     0.709
+    ],
+    "R2154": [
+     0.275,
+     0.78
+    ],
+    "SW2": [
+     0.224,
+     0.57
+    ],
+    "SW3": [
+     0.223,
+     0.641
+    ],
+    "SW4": [
+     0.227,
+     0.855
+    ],
+    "SW7": [
+     0.223,
+     0.712
+    ],
+    "SW8": [
+     0.223,
+     0.784
+    ],
+    "TP7": [
+     0.436,
+     0.358
+    ],
+    "U3": [
+     0.209,
+     0.151
+    ],
+    "U4": [
+     0.578,
+     0.163
+    ],
+    "U5": [
+     0.221,
+     0.359
+    ]
+   },
+   "no_pdf_position": [],
+   "local_net_count": 14,
+   "global_nets": [
+    "DCDC_3V3_PG",
+    "GPIO_BUTTON",
+    "ONOFF",
+    "POR_CTL",
+    "RST_TGTMCU_B",
+    "SD1_VSELECT",
+    "SD_PWREN_B",
+    "USER_LED_CTL1",
+    "USER_LED_CTL2",
+    "WAKEUP"
+   ],
+   "power_nets": [
+    "5V_SYS",
+    "FLASH_VCC",
+    "GND",
+    "NVCC_BBSM",
+    "NVCC_SD",
+    "SENSOR_3V3",
+    "VDD_1V8",
+    "VDD_BBSM_3V3",
+    "VLDO_3V3",
+    "VSD_3V3"
+   ],
+   "notes": ""
+  },
+  {
+   "index": 5,
+   "pdf_page": 5,
+   "name": "05_RT1180_Part1",
+   "file": "sheets/05_RT1180_Part1.kicad_sch",
+   "title": "MIMXRT1180 Part1",
+   "builder": "A5",
+   "paper": "A2",
+   "text_only": false,
+   "part_count": 93,
+   "refdes": [
+    "C34",
+    "C35",
+    "C36",
+    "C37",
+    "C38",
+    "C39",
+    "C42",
+    "C43",
+    "C44",
+    "C45",
+    "C46",
+    "C47",
+    "C48",
+    "C49",
+    "C51",
+    "C53",
+    "C54",
+    "C55",
+    "C56",
+    "C57",
+    "C58",
+    "C59",
+    "C60",
+    "C61",
+    "C62",
+    "C63",
+    "C64",
+    "C65",
+    "C66",
+    "C68",
+    "C69",
+    "C70",
+    "C71",
+    "C72",
+    "C73",
+    "C74",
+    "C75",
+    "C529",
+    "C530",
+    "D8",
+    "D9",
+    "D10",
+    "D11",
+    "D12",
+    "D13",
+    "D14",
+    "D15",
+    "D16",
+    "D17",
+    "D18",
+    "D19",
+    "D20",
+    "J6",
+    "J7",
+    "J8",
+    "J9",
+    "J10",
+    "J11",
+    "J12",
+    "J14",
+    "J77",
+    "L3",
+    "L4",
+    "L5",
+    "R40",
+    "R41",
+    "R42",
+    "R43",
+    "R44",
+    "R45",
+    "R47",
+    "R51",
+    "R52",
+    "R53",
+    "R54",
+    "R55",
+    "R56",
+    "R57",
+    "R58",
+    "R59",
+    "R62",
+    "R1338",
+    "R1339",
+    "R1340",
+    "R2161",
+    "TP8",
+    "TP9",
+    "TP10",
+    "TP11",
+    "U6",
+    "U312",
+    "Y1",
+    "Y2"
+   ],
+   "multi_unit": {
+    "U6": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "blocks": [
+    {
+     "name": "RT1180 BBSM/SNVS supply, RTC crystal, 1.8V I/O ESD",
+     "refdes": [
+      "C34",
+      "C35",
+      "C36",
+      "C37",
+      "C38",
+      "C39",
+      "D8",
+      "D9",
+      "D10",
+      "D11",
+      "D13",
+      "D14",
+      "D15",
+      "D16",
+      "D17",
+      "D18",
+      "D19",
+      "J6",
+      "J7",
+      "R40",
+      "R41",
+      "R42",
+      "R43",
+      "R44",
+      "R45",
+      "R47",
+      "TP8",
+      "U6A",
+      "Y1"
+     ],
+     "approx_region": [
+      0.0,
+      0.0,
+      1.0,
+      0.34
+     ]
+    },
+    {
+     "name": "RT1180 AON/ADC/VREF analog supplies",
+     "refdes": [
+      "C42",
+      "C43",
+      "C44",
+      "C45",
+      "C46",
+      "C47",
+      "C48",
+      "C49",
+      "C51",
+      "C53",
+      "C54",
+      "C55",
+      "C56",
+      "C57",
+      "C58",
+      "C529",
+      "C530",
+      "J8",
+      "J9",
+      "J10",
+      "J11",
+      "J14",
+      "L3",
+      "L4",
+      "R51",
+      "R52",
+      "R1338",
+      "R1339",
+      "R1340",
+      "U6B",
+      "U312"
+     ],
+     "approx_region": [
+      0.0,
+      0.34,
+      1.0,
+      0.58
+     ]
+    },
+    {
+     "name": "RT1180 DCDC / SoC supply",
+     "refdes": [
+      "C59",
+      "C60",
+      "C61",
+      "C62",
+      "C63",
+      "C64",
+      "C65",
+      "C66",
+      "C68",
+      "C69",
+      "C70",
+      "C71",
+      "C72",
+      "J12",
+      "J77",
+      "L5",
+      "R53",
+      "R54",
+      "R55",
+      "R56",
+      "R57",
+      "R58",
+      "R59",
+      "R2161",
+      "U6C"
+     ],
+     "approx_region": [
+      0.0,
+      0.58,
+      1.0,
+      0.77
+     ]
+    },
+    {
+     "name": "RT1180 ground pins and 24MHz crystal",
+     "refdes": [
+      "C73",
+      "C74",
+      "C75",
+      "D12",
+      "D20",
+      "R62",
+      "TP9",
+      "TP10",
+      "TP11",
+      "U6D",
+      "U6E",
+      "Y2"
+     ],
+     "approx_region": [
+      0.0,
+      0.77,
+      1.0,
+      1.0
+     ]
+    }
+   ],
+   "refdes_pos": {
+    "C34": [
+     0.323,
+     0.117
+    ],
+    "C35": [
+     0.352,
+     0.134
+    ],
+    "C36": [
+     0.629,
+     0.146
+    ],
+    "C37": [
+     0.369,
+     0.181
+    ],
+    "C38": [
+     0.415,
+     0.181
+    ],
+    "C39": [
+     0.428,
+     0.217
+    ],
+    "C42": [
+     0.302,
+     0.436
+    ],
+    "C43": [
+     0.264,
+     0.418
+    ],
+    "C44": [
+     0.599,
+     0.389
+    ],
+    "C45": [
+     0.629,
+     0.389
+    ],
+    "C46": [
+     0.646,
+     0.436
+    ],
+    "C47": [
+     0.369,
+     0.454
+    ],
+    "C48": [
+     0.599,
+     0.455
+    ],
+    "C49": [
+     0.57,
+     0.472
+    ],
+    "C51": [
+     0.314,
+     0.489
+    ],
+    "C53": [
+     0.331,
+     0.49
+    ],
+    "C54": [
+     0.348,
+     0.49
+    ],
+    "C55": [
+     0.364,
+     0.489
+    ],
+    "C56": [
+     0.381,
+     0.489
+    ],
+    "C57": [
+     0.545,
+     0.489
+    ],
+    "C58": [
+     0.863,
+     0.389
+    ],
+    "C59": [
+     0.625,
+     0.608
+    ],
+    "C60": [
+     0.302,
+     0.638
+    ],
+    "C61": [
+     0.336,
+     0.638
+    ],
+    "C62": [
+     0.356,
+     0.638
+    ],
+    "C63": [
+     0.545,
+     0.638
+    ],
+    "C64": [
+     0.62,
+     0.65
+    ],
+    "C65": [
+     0.541,
+     0.715
+    ],
+    "C66": [
+     0.583,
+     0.715
+    ],
+    "C68": [
+     0.29,
+     0.709
+    ],
+    "C69": [
+     0.31,
+     0.71
+    ],
+    "C70": [
+     0.331,
+     0.709
+    ],
+    "C71": [
+     0.348,
+     0.709
+    ],
+    "C72": [
+     0.608,
+     0.715
+    ],
+    "C73": [
+     0.616,
+     0.833
+    ],
+    "C74": [
+     0.415,
+     0.871
+    ],
+    "C75": [
+     0.474,
+     0.871
+    ],
+    "C529": [
+     0.835,
+     0.478
+    ],
+    "C530": [
+     0.743,
+     0.555
+    ],
+    "D8": [
+     0.219,
+     0.104
+    ],
+    "D9": [
+     0.219,
+     0.146
+    ],
+    "D10": [
+     0.596,
+     0.284
+    ],
+    "D11": [
+     0.609,
+     0.284
+    ],
+    "D12": [
+     0.213,
+     0.809
+    ],
+    "D13": [
+     0.634,
+     0.284
+    ],
+    "D14": [
+     0.647,
+     0.284
+    ],
+    "D15": [
+     0.659,
+     0.284
+    ],
+    "D16": [
+     0.672,
+     0.284
+    ],
+    "D17": [
+     0.684,
+     0.284
+    ],
+    "D18": [
+     0.697,
+     0.284
+    ],
+    "D19": [
+     0.71,
+     0.284
+    ],
+    "D20": [
+     0.634,
+     0.823
+    ],
+    "J6": [
+     0.281,
+     0.077
+    ],
+    "J7": [
+     0.183,
+     0.16
+    ],
+    "J8": [
+     0.306,
+     0.507
+    ],
+    "J9": [
+     0.407,
+     0.495
+    ],
+    "J10": [
+     0.374,
+     0.507
+    ],
+    "J11": [
+     0.804,
+     0.424
+    ],
+    "J12": [
+     0.265,
+     0.605
+    ],
+    "J14": [
+     0.584,
+     0.395
+    ],
+    "J77": [
+     0.646,
+     0.682
+    ],
+    "L3": [
+     0.64,
+     0.365
+    ],
+    "L4": [
+     0.82,
+     0.377
+    ],
+    "L5": [
+     0.364,
+     0.701
+    ],
+    "R40": [
+     0.166,
+     0.11
+    ],
+    "R41": [
+     0.281,
+     0.104
+    ],
+    "R42": [
+     0.629,
+     0.11
+    ],
+    "R43": [
+     0.166,
+     0.128
+    ],
+    "R44": [
+     0.671,
+     0.163
+    ],
+    "R45": [
+     0.208,
+     0.169
+    ],
+    "R47": [
+     0.386,
+     0.229
+    ],
+    "R51": [
+     0.16,
+     0.412
+    ],
+    "R52": [
+     0.231,
+     0.406
+    ],
+    "R53": [
+     0.578,
+     0.626
+    ],
+    "R54": [
+     0.264,
+     0.626
+    ],
+    "R55": [
+     0.557,
+     0.638
+    ],
+    "R56": [
+     0.636,
+     0.644
+    ],
+    "R57": [
+     0.59,
+     0.655
+    ],
+    "R58": [
+     0.646,
+     0.703
+    ],
+    "R59": [
+     0.264,
+     0.697
+    ],
+    "R62": [
+     0.433,
+     0.82
+    ],
+    "R1338": [
+     0.786,
+     0.489
+    ],
+    "R1339": [
+     0.744,
+     0.525
+    ],
+    "R1340": [
+     0.79,
+     0.469
+    ],
+    "R2161": [
+     0.532,
+     0.602
+    ],
+    "TP8": [
+     0.574,
+     0.158
+    ],
+    "TP9": [
+     0.654,
+     0.821
+    ],
+    "TP10": [
+     0.613,
+     0.869
+    ],
+    "TP11": [
+     0.613,
+     0.875
+    ],
+    "U6A": [
+     0.452,
+     0.102
+    ],
+    "U6B": [
+     0.418,
+     0.404
+    ],
+    "U6C": [
+     0.406,
+     0.629
+    ],
+    "U6D": [
+     0.226,
+     0.778
+    ],
+    "U6E": [
+     0.519,
+     0.79
+    ],
+    "U312": [
+     0.818,
+     0.561
+    ],
+    "Y1": [
+     0.393,
+     0.167
+    ],
+    "Y2": [
+     0.446,
+     0.842
+    ]
+   },
+   "no_pdf_position": [],
+   "local_net_count": 42,
+   "global_nets": [
+    "ONOFF",
+    "PMIC_ON_REQ",
+    "POR_PIN_RST_B",
+    "WAKEUP"
+   ],
+   "power_nets": [
+    "ADC_1V8_IN",
+    "DCDC_1V8_OUT",
+    "GND",
+    "MCU_DCDC_IN",
+    "NVCC_BBSM",
+    "SENSOR_3V3",
+    "VDDA_1P0",
+    "VDDA_ADC_3P3",
+    "VDD_1V8",
+    "VDD_AON_3V3",
+    "VDD_AON_ANA",
+    "VDD_AON_DIG",
+    "VDD_AON_IN",
+    "VDD_BBSM_3V3",
+    "VDD_BBSM_ANA",
+    "VDD_BBSM_IN",
+    "VDD_COIN_3V",
+    "VDD_SOC_IN",
+    "VDD_VREFH",
+    "VLDO_3V3"
+   ],
+   "notes": ""
+  },
+  {
+   "index": 6,
+   "pdf_page": 6,
+   "name": "06_RT1180_Part2",
+   "file": "sheets/06_RT1180_Part2.kicad_sch",
+   "title": "MIMXRT1180 Part2",
+   "builder": "A5",
+   "paper": "A2",
+   "text_only": false,
+   "part_count": 130,
+   "refdes": [
+    "C76",
+    "C77",
+    "C78",
+    "C79",
+    "C80",
+    "C81",
+    "C82",
+    "C909",
+    "C910",
+    "R64",
+    "R65",
+    "R71",
+    "R74",
+    "R76",
+    "R79",
+    "R80",
+    "R81",
+    "R82",
+    "R83",
+    "R84",
+    "R85",
+    "R86",
+    "R87",
+    "R88",
+    "R89",
+    "R92",
+    "R93",
+    "R94",
+    "R95",
+    "R96",
+    "R97",
+    "R98",
+    "R99",
+    "R100",
+    "R101",
+    "R102",
+    "R103",
+    "R104",
+    "R105",
+    "R106",
+    "R107",
+    "R108",
+    "R109",
+    "R110",
+    "R111",
+    "R112",
+    "R113",
+    "R114",
+    "R115",
+    "R116",
+    "R117",
+    "R118",
+    "R119",
+    "R120",
+    "R121",
+    "R122",
+    "R123",
+    "R124",
+    "R125",
+    "R126",
+    "R127",
+    "R128",
+    "R129",
+    "R130",
+    "R131",
+    "R132",
+    "R133",
+    "R134",
+    "R135",
+    "R136",
+    "R137",
+    "R138",
+    "R139",
+    "R140",
+    "R141",
+    "R142",
+    "R143",
+    "R144",
+    "R146",
+    "R148",
+    "R149",
+    "R867",
+    "R868",
+    "R958",
+    "R1018",
+    "R1042",
+    "R1052",
+    "R1053",
+    "R1079",
+    "R1080",
+    "R1081",
+    "R1083",
+    "R1084",
+    "R1085",
+    "R1086",
+    "R1087",
+    "R1089",
+    "R1090",
+    "R1328",
+    "R1342",
+    "R1343",
+    "R1344",
+    "R2152",
+    "R2153",
+    "R2155",
+    "R2157",
+    "R2158",
+    "R2159",
+    "R2160",
+    "R2639",
+    "R2640",
+    "R2641",
+    "R2642",
+    "R2643",
+    "R2644",
+    "R2695",
+    "R2696",
+    "R2697",
+    "TP12",
+    "TP94",
+    "TP95",
+    "TP96",
+    "TP97",
+    "TP98",
+    "TP99",
+    "TP100",
+    "TP101",
+    "U6",
+    "U417",
+    "U418"
+   ],
+   "multi_unit": {
+    "U6": [
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "blocks": [
+    {
+     "name": "U6F GPIO_AON bank",
+     "refdes": [
+      "C76",
+      "R74",
+      "R76",
+      "R79",
+      "R80",
+      "R81",
+      "R82",
+      "R83",
+      "R84",
+      "R85",
+      "R86",
+      "R87",
+      "R88",
+      "R89",
+      "R92",
+      "R93",
+      "R94",
+      "R95",
+      "R96",
+      "R97",
+      "R98",
+      "R99",
+      "R1079",
+      "R1080",
+      "R1081",
+      "R1083",
+      "R1084",
+      "R1085",
+      "R1086",
+      "R1087",
+      "R1342",
+      "R1343",
+      "R1344",
+      "R2152",
+      "R2153",
+      "R2155",
+      "TP96",
+      "TP97",
+      "TP98",
+      "TP99",
+      "TP100",
+      "TP101",
+      "U6F"
+     ],
+     "approx_region": [
+      0.0,
+      0.0,
+      0.47,
+      0.44
+     ]
+    },
+    {
+     "name": "U6G GPIO_SD_B1 / FlexSPI bank",
+     "refdes": [
+      "C77",
+      "C78",
+      "R64",
+      "R65",
+      "R71",
+      "R2157",
+      "TP12",
+      "TP94",
+      "TP95",
+      "U6G"
+     ],
+     "approx_region": [
+      0.47,
+      0.0,
+      1.0,
+      0.45
+     ]
+    },
+    {
+     "name": "U6H GPIO_AD bank",
+     "refdes": [
+      "C80",
+      "C81",
+      "R100",
+      "R101",
+      "R102",
+      "R103",
+      "R104",
+      "R105",
+      "R106",
+      "R107",
+      "R108",
+      "R109",
+      "R110",
+      "R112",
+      "R113",
+      "R116",
+      "R118",
+      "R120",
+      "R122",
+      "R124",
+      "R126",
+      "R128",
+      "R130",
+      "R135",
+      "R136",
+      "R137",
+      "R138",
+      "R139",
+      "R140",
+      "R141",
+      "R142",
+      "R143",
+      "R144",
+      "R146",
+      "R148",
+      "R149",
+      "R867",
+      "R868",
+      "R1018",
+      "R1042",
+      "R1052",
+      "R1053",
+      "R1089",
+      "R1090",
+      "R2158",
+      "R2159",
+      "R2160",
+      "U6H"
+     ],
+     "approx_region": [
+      0.0,
+      0.44,
+      0.47,
+      1.0
+     ]
+    },
+    {
+     "name": "U6I GPIO_B1/B2 banks",
+     "refdes": [
+      "C79",
+      "C82",
+      "R111",
+      "R114",
+      "R115",
+      "R117",
+      "R119",
+      "R121",
+      "R123",
+      "R2643",
+      "R2644",
+      "U6I"
+     ],
+     "approx_region": [
+      0.47,
+      0.45,
+      1.0,
+      0.7
+     ]
+    },
+    {
+     "name": "Level shifters and option resistors",
+     "refdes": [
+      "C909",
+      "C910",
+      "R125",
+      "R127",
+      "R129",
+      "R131",
+      "R132",
+      "R133",
+      "R134",
+      "R958",
+      "R1328",
+      "R2639",
+      "R2640",
+      "R2641",
+      "R2642",
+      "R2695",
+      "R2696",
+      "R2697",
+      "U417",
+      "U418"
+     ],
+     "approx_region": [
+      0.47,
+      0.7,
+      1.0,
+      1.0
+     ]
+    }
+   ],
+   "refdes_pos": {
+    "C76": [
+     0.155,
+     0.092
+    ],
+    "C77": [
+     0.558,
+     0.181
+    ],
+    "C78": [
+     0.558,
+     0.235
+    ],
+    "C79": [
+     0.549,
+     0.495
+    ],
+    "C80": [
+     0.13,
+     0.472
+    ],
+    "C81": [
+     0.151,
+     0.472
+    ],
+    "C82": [
+     0.549,
+     0.584
+    ],
+    "C909": [
+     0.575,
+     0.762
+    ],
+    "C910": [
+     0.575,
+     0.845
+    ],
+    "R64": [
+     0.684,
+     0.147
+    ],
+    "R65": [
+     0.697,
+     0.147
+    ],
+    "R71": [
+     0.507,
+     0.175
+    ],
+    "R74": [
+     0.319,
+     0.134
+    ],
+    "R76": [
+     0.319,
+     0.14
+    ],
+    "R79": [
+     0.319,
+     0.187
+    ],
+    "R80": [
+     0.319,
+     0.193
+    ],
+    "R81": [
+     0.319,
+     0.211
+    ],
+    "R82": [
+     0.319,
+     0.217
+    ],
+    "R83": [
+     0.319,
+     0.235
+    ],
+    "R84": [
+     0.319,
+     0.24
+    ],
+    "R85": [
+     0.319,
+     0.246
+    ],
+    "R86": [
+     0.319,
+     0.252
+    ],
+    "R87": [
+     0.319,
+     0.258
+    ],
+    "R88": [
+     0.319,
+     0.264
+    ],
+    "R89": [
+     0.319,
+     0.27
+    ],
+    "R92": [
+     0.319,
+     0.383
+    ],
+    "R93": [
+     0.319,
+     0.389
+    ],
+    "R94": [
+     0.319,
+     0.395
+    ],
+    "R95": [
+     0.319,
+     0.401
+    ],
+    "R96": [
+     0.319,
+     0.406
+    ],
+    "R97": [
+     0.319,
+     0.412
+    ],
+    "R98": [
+     0.319,
+     0.418
+    ],
+    "R99": [
+     0.319,
+     0.424
+    ],
+    "R100": [
+     0.32,
+     0.478
+    ],
+    "R101": [
+     0.32,
+     0.484
+    ],
+    "R102": [
+     0.32,
+     0.489
+    ],
+    "R103": [
+     0.32,
+     0.495
+    ],
+    "R104": [
+     0.32,
+     0.501
+    ],
+    "R105": [
+     0.32,
+     0.507
+    ],
+    "R106": [
+     0.32,
+     0.513
+    ],
+    "R107": [
+     0.32,
+     0.519
+    ],
+    "R108": [
+     0.32,
+     0.531
+    ],
+    "R109": [
+     0.32,
+     0.543
+    ],
+    "R110": [
+     0.32,
+     0.549
+    ],
+    "R111": [
+     0.722,
+     0.578
+    ],
+    "R112": [
+     0.32,
+     0.555
+    ],
+    "R113": [
+     0.32,
+     0.561
+    ],
+    "R114": [
+     0.722,
+     0.584
+    ],
+    "R115": [
+     0.722,
+     0.59
+    ],
+    "R116": [
+     0.32,
+     0.567
+    ],
+    "R117": [
+     0.722,
+     0.596
+    ],
+    "R118": [
+     0.32,
+     0.573
+    ],
+    "R119": [
+     0.722,
+     0.602
+    ],
+    "R120": [
+     0.32,
+     0.578
+    ],
+    "R121": [
+     0.722,
+     0.608
+    ],
+    "R122": [
+     0.32,
+     0.584
+    ],
+    "R123": [
+     0.722,
+     0.614
+    ],
+    "R124": [
+     0.32,
+     0.673
+    ],
+    "R125": [
+     0.722,
+     0.721
+    ],
+    "R126": [
+     0.32,
+     0.679
+    ],
+    "R127": [
+     0.722,
+     0.744
+    ],
+    "R128": [
+     0.324,
+     0.833
+    ],
+    "R129": [
+     0.722,
+     0.756
+    ],
+    "R130": [
+     0.32,
+     0.691
+    ],
+    "R131": [
+     0.722,
+     0.774
+    ],
+    "R132": [
+     0.722,
+     0.78
+    ],
+    "R133": [
+     0.722,
+     0.786
+    ],
+    "R134": [
+     0.722,
+     0.792
+    ],
+    "R135": [
+     0.324,
+     0.75
+    ],
+    "R136": [
+     0.324,
+     0.756
+    ],
+    "R137": [
+     0.324,
+     0.762
+    ],
+    "R138": [
+     0.324,
+     0.768
+    ],
+    "R139": [
+     0.324,
+     0.774
+    ],
+    "R140": [
+     0.324,
+     0.78
+    ],
+    "R141": [
+     0.324,
+     0.792
+    ],
+    "R142": [
+     0.324,
+     0.804
+    ],
+    "R143": [
+     0.324,
+     0.816
+    ],
+    "R144": [
+     0.324,
+     0.828
+    ],
+    "R146": [
+     0.324,
+     0.839
+    ],
+    "R148": [
+     0.32,
+     0.685
+    ],
+    "R149": [
+     0.324,
+     0.851
+    ],
+    "R867": [
+     0.32,
+     0.466
+    ],
+    "R868": [
+     0.32,
+     0.472
+    ],
+    "R958": [
+     0.722,
+     0.739
+    ],
+    "R1018": [
+     0.325,
+     0.821
+    ],
+    "R1042": [
+     0.325,
+     0.845
+    ],
+    "R1052": [
+     0.321,
+     0.662
+    ],
+    "R1053": [
+     0.321,
+     0.537
+    ],
+    "R1079": [
+     0.321,
+     0.199
+    ],
+    "R1080": [
+     0.321,
+     0.205
+    ],
+    "R1081": [
+     0.321,
+     0.371
+    ],
+    "R1083": [
+     0.321,
+     0.377
+    ],
+    "R1084": [
+     0.321,
+     0.359
+    ],
+    "R1085": [
+     0.321,
+     0.347
+    ],
+    "R1086": [
+     0.321,
+     0.341
+    ],
+    "R1087": [
+     0.321,
+     0.365
+    ],
+    "R1089": [
+     0.321,
+     0.602
+    ],
+    "R1090": [
+     0.321,
+     0.608
+    ],
+    "R1328": [
+     0.723,
+     0.762
+    ],
+    "R1342": [
+     0.321,
+     0.329
+    ],
+    "R1343": [
+     0.321,
+     0.335
+    ],
+    "R1344": [
+     0.321,
+     0.353
+    ],
+    "R2152": [
+     0.321,
+     0.312
+    ],
+    "R2153": [
+     0.321,
+     0.324
+    ],
+    "R2155": [
+     0.321,
+     0.317
+    ],
+    "R2157": [
+     0.736,
+     0.258
+    ],
+    "R2158": [
+     0.325,
+     0.786
+    ],
+    "R2159": [
+     0.325,
+     0.798
+    ],
+    "R2160": [
+     0.325,
+     0.81
+    ],
+    "R2639": [
+     0.723,
+     0.709
+    ],
+    "R2640": [
+     0.723,
+     0.715
+    ],
+    "R2641": [
+     0.723,
+     0.727
+    ],
+    "R2642": [
+     0.723,
+     0.733
+    ],
+    "R2643": [
+     0.723,
+     0.549
+    ],
+    "R2644": [
+     0.723,
+     0.555
+    ],
+    "R2695": [
+     0.597,
+     0.762
+    ],
+    "R2696": [
+     0.509,
+     0.768
+    ],
+    "R2697": [
+     0.597,
+     0.845
+    ],
+    "TP12": [
+     0.873,
+     0.252
+    ],
+    "TP94": [
+     0.718,
+     0.15
+    ],
+    "TP95": [
+     0.747,
+     0.15
+    ],
+    "TP96": [
+     0.45,
+     0.317
+    ],
+    "TP97": [
+     0.45,
+     0.335
+    ],
+    "TP98": [
+     0.45,
+     0.353
+    ],
+    "TP99": [
+     0.45,
+     0.371
+    ],
+    "TP100": [
+     0.451,
+     0.389
+    ],
+    "TP101": [
+     0.451,
+     0.406
+    ],
+    "U6F": [
+     0.2,
+     0.072
+    ],
+    "U6G": [
+     0.599,
+     0.167
+    ],
+    "U6H": [
+     0.209,
+     0.457
+    ],
+    "U6I": [
+     0.598,
+     0.469
+    ],
+    "U417": [
+     0.525,
+     0.771
+    ],
+    "U418": [
+     0.525,
+     0.854
+    ]
+   },
+   "no_pdf_position": [],
+   "local_net_count": 26,
+   "global_nets": [
+    "AUD_INT",
+    "BT_DEV_WAKE",
+    "BT_PCM_BCLK",
+    "BT_PCM_RXD",
+    "BT_PCM_SYNC",
+    "BT_PCM_TXD",
+    "BT_RST#",
+    "BT_UART10_CTS",
+    "BT_UART10_RTS",
+    "BT_UART10_RXD",
+    "BT_UART10_TXD",
+    "BT_WAKE_B_3V3",
+    "CAN1_RX",
+    "CAN1_TX",
+    "CAN3_RX",
+    "CAN3_TX",
+    "CAN_STBY",
+    "CCM_ENET_REF_CLK_25M",
+    "DC_GPIO1",
+    "DC_GPIO2",
+    "DC_I2S1_MCLK",
+    "DC_I2S1_RX_BCLK",
+    "DC_I2S1_RX_D0",
+    "DC_I2S1_RX_SYNC",
+    "DC_I2S1_TX_BCLK",
+    "DC_I2S1_TX_D0",
+    "DC_I2S1_TX_D1",
+    "DC_I2S1_TX_SYNC",
+    "DC_I2S4_MCLK",
+    "DC_I2S4_RX_BCLK",
+    "DC_I2S4_RX_D0",
+    "DC_I2S4_RX_SYNC",
+    "DC_I2S4_TX_BCLK",
+    "DC_I2S4_TX_D0",
+    "DC_I2S4_TX_SYNC",
+    "DC_INT",
+    "DC_RESET",
+    "DMIC_CLK",
+    "DMIC_DATA0",
+    "DMIC_DATA1",
+    "DMIC_DATA2",
+    "DMIC_DATA3",
+    "ECAT0_RST_B",
+    "ECAT1_RST_B",
+    "ECAT_LINK0",
+    "ECAT_LINK1",
+    "ENET0_INT_B",
+    "ENET0_RST_B",
+    "ENET1_INT_B",
+    "ENET1_RGMII_RXC",
+    "ENET1_RGMII_RXD0",
+    "ENET1_RGMII_RXD1",
+    "ENET1_RGMII_RXD2",
+    "ENET1_RGMII_RXD3",
+    "ENET1_RGMII_RX_EN",
+    "ENET1_RGMII_TXC",
+    "ENET1_RGMII_TXD0",
+    "ENET1_RGMII_TXD1",
+    "ENET1_RGMII_TXD2",
+    "ENET1_RGMII_TXD3",
+    "ENET1_RGMII_TX_EN",
+    "ENET1_RST_B",
+    "ENET2_INT_B",
+    "ENET2_RST_B",
+    "ENET3_INT_B_3V3",
+    "ENET3_RST_B_3V3",
+    "ENET4_INT_B",
+    "ENET4_RST_B",
+    "EWM_OUT_B",
+    "FLASH_RST",
+    "FLEXSPI1_A_CLK",
+    "FLEXSPI1_A_D0",
+    "FLEXSPI1_A_D1",
+    "FLEXSPI1_A_D2",
+    "FLEXSPI1_A_D3",
+    "FLEXSPI1_A_D4",
+    "FLEXSPI1_A_D5",
+    "FLEXSPI1_A_D6",
+    "FLEXSPI1_A_D7",
+    "FLEXSPI1_A_DQS",
+    "FLEXSPI1_A_SS0",
+    "FLEXSPI1_B_CLK",
+    "FLEXSPI1_B_D0",
+    "FLEXSPI1_B_D1",
+    "FLEXSPI1_B_D2",
+    "FLEXSPI1_B_D3",
+    "FLEXSPI1_B_D4",
+    "FLEXSPI1_B_D5",
+    "FLEXSPI1_B_D6",
+    "FLEXSPI1_B_D7",
+    "FLEXSPI1_B_DQS",
+    "FLEXSPI1_B_SS0",
+    "GPIO_AD_00",
+    "GPIO_AD_01",
+    "GPIO_AD_02",
+    "GPIO_AD_03",
+    "GPIO_AD_04",
+    "GPIO_AD_05",
+    "GPIO_AD_06",
+    "GPIO_AD_07",
+    "GPIO_AD_08",
+    "GPIO_AD_09",
+    "GPIO_AD_10",
+    "GPIO_AD_11",
+    "GPIO_AD_12",
+    "GPIO_AD_13",
+    "GPIO_AD_14",
+    "GPIO_AD_15",
+    "GPIO_AD_16",
+    "GPIO_AD_17",
+    "GPIO_AD_18",
+    "GPIO_AD_19",
+    "GPIO_AD_21",
+    "GPIO_AD_22",
+    "GPIO_AD_30",
+    "GPIO_AD_33",
+    "GPIO_AD_34",
+    "GPIO_AD_35",
+    "GPIO_AON_00",
+    "GPIO_AON_01",
+    "GPIO_AON_02",
+    "GPIO_AON_08",
+    "GPIO_AON_09",
+    "GPIO_AON_15",
+    "GPIO_AON_16",
+    "GPIO_BUTTON",
+    "GPIO_SD_B1_00",
+    "GPIO_SD_B1_01",
+    "GPIO_SD_B1_02",
+    "GPIO_SD_B1_03",
+    "GPIO_SD_B1_04",
+    "GPIO_SD_B1_05",
+    "HP_DET_B",
+    "I3C2_PUR",
+    "I3C2_SCL",
+    "I3C2_SDA",
+    "INT1_COMBO",
+    "INT2_COMBO",
+    "JTAG_NTRST",
+    "JTAG_TCK",
+    "JTAG_TDI",
+    "JTAG_TDO",
+    "JTAG_TMS",
+    "LPI2C2_SCL",
+    "LPI2C2_SDA",
+    "LPSPI1_PCS0",
+    "LPSPI1_SCK",
+    "LPSPI1_SDI",
+    "LPSPI1_SDO",
+    "LPSPI6_CLK",
+    "LPSPI6_CS",
+    "LPSPI6_SDI",
+    "LPSPI6_SDO",
+    "LPUART12_RXD",
+    "LPUART12_TXD",
+    "LPUART1_RXD",
+    "LPUART1_TXD",
+    "NETC_ECAT_MDC",
+    "NETC_ECAT_MDIO",
+    "SAI1_MCLK",
+    "SAI1_RXD[0]",
+    "SAI1_RX_BCLK",
+    "SAI1_RX_SYNC",
+    "SAI1_TXD[0]",
+    "SAI1_TX_BCLK",
+    "SAI1_TX_SYNC",
+    "SD1_CD_B",
+    "SD1_VSELECT",
+    "SD_PWREN_B",
+    "SINC2_EMBIT",
+    "SINC2_EMCLK",
+    "SINC2_MOD_CLK",
+    "SPDIF_EXT_CLK",
+    "SPDIF_IN",
+    "SPDIF_LOCK",
+    "SPDIF_OUT",
+    "SPDIF_SR_CLK",
+    "USB_OTG1_ID",
+    "USB_OTG1_OC",
+    "USB_OTG1_PWR",
+    "USB_OTG2_ID",
+    "USB_OTG2_OC",
+    "USB_OTG2_PWR",
+    "USER_LED_CTL1",
+    "USER_LED_CTL2",
+    "WIFI_RST_B",
+    "WIFI_WAKE_B_3V3",
+    "WL_DEV_WAKE",
+    "WL_RST#"
+   ],
+   "power_nets": [
+    "FLASH_VCC",
+    "GND",
+    "NVCC_SD",
+    "SENSOR_3V3",
+    "VDD_1V8"
+   ],
+   "notes": ""
+  },
+  {
+   "index": 7,
+   "pdf_page": 7,
+   "name": "07_RT1180_Part3",
+   "file": "sheets/07_RT1180_Part3.kicad_sch",
+   "title": "MIMXRT1180 Part3",
+   "builder": "A5",
+   "paper": "A2",
+   "text_only": false,
+   "part_count": 131,
+   "refdes": [
+    "C83",
+    "C84",
+    "C85",
+    "C86",
+    "C87",
+    "C88",
+    "C89",
+    "C90",
+    "C91",
+    "L6",
+    "L7",
+    "L8",
+    "R151",
+    "R152",
+    "R153",
+    "R154",
+    "R155",
+    "R156",
+    "R157",
+    "R158",
+    "R159",
+    "R160",
+    "R161",
+    "R162",
+    "R163",
+    "R164",
+    "R165",
+    "R166",
+    "R167",
+    "R168",
+    "R169",
+    "R170",
+    "R171",
+    "R172",
+    "R173",
+    "R174",
+    "R175",
+    "R176",
+    "R177",
+    "R178",
+    "R179",
+    "R180",
+    "R181",
+    "R182",
+    "R183",
+    "R184",
+    "R185",
+    "R186",
+    "R187",
+    "R188",
+    "R189",
+    "R190",
+    "R191",
+    "R192",
+    "R193",
+    "R194",
+    "R195",
+    "R196",
+    "R198",
+    "R200",
+    "R201",
+    "R202",
+    "R203",
+    "R204",
+    "R205",
+    "R206",
+    "R207",
+    "R208",
+    "R209",
+    "R210",
+    "R211",
+    "R212",
+    "R213",
+    "R214",
+    "R215",
+    "R216",
+    "R217",
+    "R218",
+    "R219",
+    "R220",
+    "R221",
+    "R222",
+    "R223",
+    "R224",
+    "R225",
+    "R226",
+    "R227",
+    "R228",
+    "R229",
+    "R230",
+    "R231",
+    "R232",
+    "R233",
+    "R234",
+    "R235",
+    "R238",
+    "R240",
+    "R242",
+    "R244",
+    "R246",
+    "R248",
+    "R250",
+    "R252",
+    "R959",
+    "R960",
+    "R1229",
+    "R1230",
+    "R1231",
+    "R1232",
+    "R1329",
+    "R1330",
+    "R2594",
+    "R2595",
+    "R2596",
+    "R2597",
+    "R2603",
+    "R2604",
+    "R2605",
+    "R2606",
+    "R2607",
+    "R2608",
+    "R2609",
+    "R2610",
+    "R2611",
+    "R2612",
+    "R2613",
+    "R2614",
+    "R2615",
+    "R2620",
+    "TP13",
+    "U6"
+   ],
+   "multi_unit": {
+    "U6": [
+     10,
+     11
+    ]
+   },
+   "blocks": [
+    {
+     "name": "ENET0&ENET4 RMII multiplex",
+     "refdes": [
+      "R228",
+      "R229",
+      "R230",
+      "R231",
+      "R232",
+      "R233",
+      "R234",
+      "R235",
+      "R238",
+      "R240",
+      "R242",
+      "R244",
+      "R246",
+      "R248",
+      "R250",
+      "R252",
+      "R2596",
+      "R2597"
+     ],
+     "approx_region": [
+      0.14,
+      0.6,
+      0.32,
+      0.76
+     ]
+    },
+    {
+     "name": "ENET4 RGMII DC multiplex",
+     "refdes": [
+      "R2603",
+      "R2604",
+      "R2605",
+      "R2606",
+      "R2607",
+      "R2608",
+      "R2609",
+      "R2610",
+      "R2611",
+      "R2612",
+      "R2613",
+      "R2614",
+      "R2615",
+      "R2620"
+     ],
+     "approx_region": [
+      0.14,
+      0.76,
+      0.32,
+      0.88
+     ]
+    },
+    {
+     "name": "ENET2&ENET3 multiplex",
+     "refdes": [
+      "R203",
+      "R205",
+      "R206",
+      "R207",
+      "R208",
+      "R209",
+      "R210",
+      "R211",
+      "R212",
+      "R213",
+      "R214",
+      "R215",
+      "R216",
+      "R217",
+      "R218",
+      "R219",
+      "R220",
+      "R221",
+      "R222",
+      "R223",
+      "R224",
+      "R225",
+      "R226",
+      "R227",
+      "R960",
+      "R1231",
+      "R1232"
+     ],
+     "approx_region": [
+      0.51,
+      0.48,
+      0.7,
+      0.69
+     ]
+    },
+    {
+     "name": "U6J GPIO_EMC (SEMC) bank",
+     "refdes": [
+      "C83",
+      "C84",
+      "C88",
+      "C90",
+      "C91",
+      "R151",
+      "R152",
+      "R153",
+      "R154",
+      "R155",
+      "R156",
+      "R157",
+      "R158",
+      "R159",
+      "R160",
+      "R161",
+      "R162",
+      "R163",
+      "R164",
+      "R165",
+      "R166",
+      "R167",
+      "R168",
+      "R169",
+      "R170",
+      "R171",
+      "R172",
+      "R173",
+      "R174",
+      "R175",
+      "R176",
+      "R177",
+      "R178",
+      "R179",
+      "R180",
+      "R181",
+      "R182",
+      "R183",
+      "R184",
+      "R185",
+      "R186",
+      "R187",
+      "R188",
+      "R189",
+      "R190",
+      "R191",
+      "R192",
+      "R193",
+      "R194",
+      "R195",
+      "R196",
+      "R198",
+      "R200",
+      "R201",
+      "R202",
+      "R204",
+      "R959",
+      "R1229",
+      "R1230",
+      "R1329",
+      "R1330",
+      "R2594",
+      "R2595",
+      "TP13",
+      "U6J"
+     ],
+     "approx_region": [
+      0.0,
+      0.0,
+      0.5,
+      0.6
+     ]
+    },
+    {
+     "name": "U6K USB PHY and supplies",
+     "refdes": [
+      "C85",
+      "C86",
+      "C87",
+      "C89",
+      "L6",
+      "L7",
+      "L8",
+      "U6K"
+     ],
+     "approx_region": [
+      0.5,
+      0.1,
+      1.0,
+      0.45
+     ]
+    }
+   ],
+   "refdes_pos": {
+    "C83": [
+     0.109,
+     0.146
+    ],
+    "C84": [
+     0.134,
+     0.146
+    ],
+    "C85": [
+     0.616,
+     0.271
+    ],
+    "C86": [
+     0.616,
+     0.324
+    ],
+    "C87": [
+     0.646,
+     0.336
+    ],
+    "C88": [
+     0.436,
+     0.401
+    ],
+    "C89": [
+     0.671,
+     0.348
+    ],
+    "C90": [
+     0.109,
+     0.43
+    ],
+    "C91": [
+     0.134,
+     0.43
+    ],
+    "L6": [
+     0.598,
+     0.223
+    ],
+    "L7": [
+     0.598,
+     0.252
+    ],
+    "L8": [
+     0.598,
+     0.324
+    ],
+    "R151": [
+     0.307,
+     0.14
+    ],
+    "R152": [
+     0.307,
+     0.146
+    ],
+    "R153": [
+     0.307,
+     0.151
+    ],
+    "R154": [
+     0.307,
+     0.158
+    ],
+    "R155": [
+     0.307,
+     0.163
+    ],
+    "R156": [
+     0.307,
+     0.169
+    ],
+    "R157": [
+     0.307,
+     0.175
+    ],
+    "R158": [
+     0.307,
+     0.181
+    ],
+    "R159": [
+     0.307,
+     0.187
+    ],
+    "R160": [
+     0.307,
+     0.193
+    ],
+    "R161": [
+     0.307,
+     0.205
+    ],
+    "R162": [
+     0.307,
+     0.211
+    ],
+    "R163": [
+     0.307,
+     0.223
+    ],
+    "R164": [
+     0.307,
+     0.24
+    ],
+    "R165": [
+     0.307,
+     0.246
+    ],
+    "R166": [
+     0.307,
+     0.252
+    ],
+    "R167": [
+     0.307,
+     0.258
+    ],
+    "R168": [
+     0.307,
+     0.276
+    ],
+    "R169": [
+     0.307,
+     0.282
+    ],
+    "R170": [
+     0.307,
+     0.288
+    ],
+    "R171": [
+     0.307,
+     0.294
+    ],
+    "R172": [
+     0.307,
+     0.3
+    ],
+    "R173": [
+     0.307,
+     0.306
+    ],
+    "R174": [
+     0.307,
+     0.312
+    ],
+    "R175": [
+     0.307,
+     0.317
+    ],
+    "R176": [
+     0.307,
+     0.324
+    ],
+    "R177": [
+     0.307,
+     0.335
+    ],
+    "R178": [
+     0.307,
+     0.341
+    ],
+    "R179": [
+     0.307,
+     0.347
+    ],
+    "R180": [
+     0.307,
+     0.353
+    ],
+    "R181": [
+     0.307,
+     0.359
+    ],
+    "R182": [
+     0.307,
+     0.365
+    ],
+    "R183": [
+     0.307,
+     0.371
+    ],
+    "R184": [
+     0.307,
+     0.377
+    ],
+    "R185": [
+     0.307,
+     0.383
+    ],
+    "R186": [
+     0.307,
+     0.389
+    ],
+    "R187": [
+     0.307,
+     0.395
+    ],
+    "R188": [
+     0.307,
+     0.401
+    ],
+    "R189": [
+     0.307,
+     0.454
+    ],
+    "R190": [
+     0.307,
+     0.46
+    ],
+    "R191": [
+     0.307,
+     0.466
+    ],
+    "R192": [
+     0.307,
+     0.472
+    ],
+    "R193": [
+     0.307,
+     0.478
+    ],
+    "R194": [
+     0.307,
+     0.495
+    ],
+    "R195": [
+     0.307,
+     0.501
+    ],
+    "R196": [
+     0.307,
+     0.507
+    ],
+    "R198": [
+     0.307,
+     0.513
+    ],
+    "R200": [
+     0.307,
+     0.519
+    ],
+    "R201": [
+     0.307,
+     0.525
+    ],
+    "R202": [
+     0.307,
+     0.531
+    ],
+    "R203": [
+     0.58,
+     0.519
+    ],
+    "R204": [
+     0.307,
+     0.537
+    ],
+    "R205": [
+     0.58,
+     0.525
+    ],
+    "R206": [
+     0.58,
+     0.531
+    ],
+    "R207": [
+     0.58,
+     0.537
+    ],
+    "R208": [
+     0.58,
+     0.543
+    ],
+    "R209": [
+     0.58,
+     0.549
+    ],
+    "R210": [
+     0.58,
+     0.555
+    ],
+    "R211": [
+     0.58,
+     0.561
+    ],
+    "R212": [
+     0.58,
+     0.567
+    ],
+    "R213": [
+     0.58,
+     0.573
+    ],
+    "R214": [
+     0.58,
+     0.578
+    ],
+    "R215": [
+     0.58,
+     0.584
+    ],
+    "R216": [
+     0.58,
+     0.614
+    ],
+    "R217": [
+     0.58,
+     0.62
+    ],
+    "R218": [
+     0.58,
+     0.626
+    ],
+    "R219": [
+     0.58,
+     0.632
+    ],
+    "R220": [
+     0.58,
+     0.638
+    ],
+    "R221": [
+     0.58,
+     0.644
+    ],
+    "R222": [
+     0.58,
+     0.65
+    ],
+    "R223": [
+     0.58,
+     0.655
+    ],
+    "R224": [
+     0.58,
+     0.662
+    ],
+    "R225": [
+     0.58,
+     0.667
+    ],
+    "R226": [
+     0.58,
+     0.673
+    ],
+    "R227": [
+     0.58,
+     0.679
+    ],
+    "R228": [
+     0.211,
+     0.65
+    ],
+    "R229": [
+     0.211,
+     0.655
+    ],
+    "R230": [
+     0.211,
+     0.662
+    ],
+    "R231": [
+     0.211,
+     0.667
+    ],
+    "R232": [
+     0.211,
+     0.673
+    ],
+    "R233": [
+     0.211,
+     0.679
+    ],
+    "R234": [
+     0.211,
+     0.685
+    ],
+    "R235": [
+     0.211,
+     0.691
+    ],
+    "R238": [
+     0.211,
+     0.709
+    ],
+    "R240": [
+     0.211,
+     0.715
+    ],
+    "R242": [
+     0.211,
+     0.721
+    ],
+    "R244": [
+     0.211,
+     0.727
+    ],
+    "R246": [
+     0.211,
+     0.733
+    ],
+    "R248": [
+     0.211,
+     0.739
+    ],
+    "R250": [
+     0.211,
+     0.744
+    ],
+    "R252": [
+     0.211,
+     0.75
+    ],
+    "R959": [
+     0.307,
+     0.217
+    ],
+    "R960": [
+     0.58,
+     0.59
+    ],
+    "R1229": [
+     0.308,
+     0.229
+    ],
+    "R1230": [
+     0.308,
+     0.235
+    ],
+    "R1231": [
+     0.581,
+     0.596
+    ],
+    "R1232": [
+     0.581,
+     0.602
+    ],
+    "R1329": [
+     0.308,
+     0.436
+    ],
+    "R1330": [
+     0.308,
+     0.418
+    ],
+    "R2594": [
+     0.308,
+     0.442
+    ],
+    "R2595": [
+     0.308,
+     0.448
+    ],
+    "R2596": [
+     0.212,
+     0.638
+    ],
+    "R2597": [
+     0.212,
+     0.644
+    ],
+    "R2603": [
+     0.212,
+     0.798
+    ],
+    "R2604": [
+     0.212,
+     0.804
+    ],
+    "R2605": [
+     0.212,
+     0.81
+    ],
+    "R2606": [
+     0.212,
+     0.816
+    ],
+    "R2607": [
+     0.212,
+     0.821
+    ],
+    "R2608": [
+     0.212,
+     0.828
+    ],
+    "R2609": [
+     0.212,
+     0.833
+    ],
+    "R2610": [
+     0.212,
+     0.839
+    ],
+    "R2611": [
+     0.212,
+     0.845
+    ],
+    "R2612": [
+     0.212,
+     0.851
+    ],
+    "R2613": [
+     0.212,
+     0.857
+    ],
+    "R2614": [
+     0.212,
+     0.863
+    ],
+    "R2615": [
+     0.212,
+     0.869
+    ],
+    "R2620": [
+     0.212,
+     0.792
+    ],
+    "TP13": [
+     0.425,
+     0.537
+    ],
+    "U6J": [
+     0.171,
+     0.125
+    ],
+    "U6K": [
+     0.72,
+     0.291
+    ]
+   },
+   "no_pdf_position": [],
+   "local_net_count": 51,
+   "global_nets": [
+    "CCM_CLKO1_25M",
+    "ECAT0_RXER",
+    "ENET0_CRS_DV",
+    "ENET0_RXD0",
+    "ENET0_RXD1",
+    "ENET0_RXER",
+    "ENET0_TXD0",
+    "ENET0_TXD1",
+    "ENET0_TXEN",
+    "ENET0_TX_REF_CLK",
+    "ENET2_RGMII_RXC",
+    "ENET2_RGMII_RXD0",
+    "ENET2_RGMII_RXD1",
+    "ENET2_RGMII_RXD2",
+    "ENET2_RGMII_RXD3",
+    "ENET2_RGMII_RX_EN",
+    "ENET2_RGMII_TXD2",
+    "ENET2_RGMII_TXD3",
+    "ENET3_MII_COL",
+    "ENET3_MII_CRS",
+    "ENET4_CARD_DET_B",
+    "ENET4_CRS_DV",
+    "ENET4_GPIO",
+    "ENET4_RGMII_RXC",
+    "ENET4_RGMII_RXD0",
+    "ENET4_RGMII_RXD1",
+    "ENET4_RGMII_RXD2",
+    "ENET4_RGMII_RXD3",
+    "ENET4_RGMII_RX_EN",
+    "ENET4_RGMII_TXC",
+    "ENET4_RGMII_TXD0",
+    "ENET4_RGMII_TXD1",
+    "ENET4_RGMII_TXD2",
+    "ENET4_RGMII_TXD3",
+    "ENET4_RGMII_TX_EN",
+    "ENET4_RXD0",
+    "ENET4_RXD1",
+    "ENET4_RXER",
+    "ENET4_RXER_DC",
+    "ENET4_TXD0",
+    "ENET4_TXD1",
+    "ENET4_TXEN",
+    "ENET4_TXER",
+    "ENET4_TX_REF_CLK",
+    "GPIO_EMC_B1_00_P",
+    "GPIO_EMC_B1_01_P",
+    "GPIO_EMC_B1_02_P",
+    "GPIO_EMC_B1_03_P",
+    "GPIO_EMC_B1_04_P",
+    "GPIO_EMC_B1_05_P",
+    "GPIO_EMC_B1_06_P",
+    "GPIO_EMC_B1_07_P",
+    "GPIO_EMC_B1_08_P",
+    "GPIO_EMC_B1_09_P",
+    "GPIO_EMC_B1_10_P",
+    "GPIO_EMC_B1_11_P",
+    "GPIO_EMC_B1_26_P",
+    "GPIO_EMC_B1_27_P",
+    "GPIO_EMC_B1_28_P",
+    "GPIO_EMC_B1_29_P",
+    "GPIO_EMC_B1_30_P",
+    "GPIO_EMC_B1_31_P",
+    "GPIO_EMC_B1_32_P",
+    "GPIO_EMC_B1_33_P",
+    "GPIO_EMC_B1_34_P",
+    "GPIO_EMC_B1_35_P",
+    "GPIO_EMC_B1_36_P",
+    "GPIO_EMC_B1_37_P",
+    "GPIO_EMC_B1_38_P",
+    "GPIO_EMC_B1_39_P",
+    "GPIO_EMC_B1_40_P",
+    "GPIO_EMC_B1_41_P",
+    "OTG1_DN",
+    "OTG1_DP",
+    "OTG2_DN",
+    "OTG2_DP",
+    "SEMC_A0",
+    "SEMC_A1",
+    "SEMC_A10",
+    "SEMC_A11",
+    "SEMC_A12",
+    "SEMC_A2",
+    "SEMC_A3",
+    "SEMC_A4",
+    "SEMC_A5",
+    "SEMC_A6",
+    "SEMC_A7",
+    "SEMC_A8",
+    "SEMC_A9",
+    "SEMC_BA0",
+    "SEMC_BA1",
+    "SEMC_CAS",
+    "SEMC_CKE",
+    "SEMC_CLK",
+    "SEMC_CS0",
+    "SEMC_CSX0",
+    "SEMC_D0",
+    "SEMC_D1",
+    "SEMC_D10",
+    "SEMC_D11",
+    "SEMC_D12",
+    "SEMC_D13",
+    "SEMC_D14",
+    "SEMC_D15",
+    "SEMC_D16",
+    "SEMC_D17",
+    "SEMC_D18",
+    "SEMC_D19",
+    "SEMC_D2",
+    "SEMC_D20",
+    "SEMC_D21",
+    "SEMC_D22",
+    "SEMC_D23",
+    "SEMC_D24",
+    "SEMC_D25",
+    "SEMC_D26",
+    "SEMC_D27",
+    "SEMC_D28",
+    "SEMC_D29",
+    "SEMC_D3",
+    "SEMC_D30",
+    "SEMC_D31",
+    "SEMC_D4",
+    "SEMC_D5",
+    "SEMC_D6",
+    "SEMC_D7",
+    "SEMC_D8",
+    "SEMC_D9",
+    "SEMC_DM0",
+    "SEMC_DM1",
+    "SEMC_DM2",
+    "SEMC_DM3",
+    "SEMC_RAS",
+    "SEMC_RDY",
+    "SEMC_WE"
+   ],
+   "power_nets": [
+    "5V_USB_OTG1",
+    "5V_USB_OTG2",
+    "DCDC_1V8_OUT",
+    "GND",
+    "SENSOR_3V3",
+    "VDD_1V8",
+    "VDD_USB_1P8",
+    "VDD_USB_3P3"
+   ],
+   "notes": ""
+  },
+  {
+   "index": 8,
+   "pdf_page": 8,
+   "name": "08_SD_Card",
+   "file": "sheets/08_SD_Card.kicad_sch",
+   "title": "SD Card",
+   "builder": "A5",
+   "paper": "A3",
+   "text_only": false,
+   "part_count": 19,
+   "refdes": [
+    "C92",
+    "C93",
+    "C94",
+    "C95",
+    "C96",
+    "C401",
+    "C402",
+    "C403",
+    "J15",
+    "J57",
+    "J76",
+    "R256",
+    "R257",
+    "R258",
+    "R259",
+    "R260",
+    "U63",
+    "U64",
+    "U65"
+   ],
+   "multi_unit": {},
+   "blocks": [
+    {
+     "name": "SD signal switches (SEL: COM to A/B port)",
+     "refdes": [
+      "C401",
+      "C402",
+      "C403",
+      "J57",
+      "J76",
+      "U63",
+      "U64",
+      "U65"
+     ],
+     "approx_region": [
+      0.11,
+      0.19,
+      0.84,
+      0.44
+     ]
+    },
+    {
+     "name": "SD card socket",
+     "refdes": [
+      "C92",
+      "C93",
+      "C94",
+      "C95",
+      "C96",
+      "J15",
+      "R256",
+      "R257",
+      "R258",
+      "R259",
+      "R260"
+     ],
+     "approx_region": [
+      0.11,
+      0.46,
+      0.84,
+      0.71
+     ]
+    }
+   ],
+   "refdes_pos": {
+    "C92": [
+     0.386,
+     0.531
+    ],
+    "C93": [
+     0.407,
+     0.531
+    ],
+    "C94": [
+     0.428,
+     0.531
+    ],
+    "C95": [
+     0.239,
+     0.614
+    ],
+    "C96": [
+     0.273,
+     0.614
+    ],
+    "C401": [
+     0.324,
+     0.223
+    ],
+    "C402": [
+     0.546,
+     0.229
+    ],
+    "C403": [
+     0.76,
+     0.229
+    ],
+    "J15": [
+     0.465,
+     0.555
+    ],
+    "J57": [
+     0.172,
+     0.408
+    ],
+    "J76": [
+     0.172,
+     0.343
+    ],
+    "R256": [
+     0.56,
+     0.562
+    ],
+    "R257": [
+     0.575,
+     0.584
+    ],
+    "R258": [
+     0.24,
+     0.602
+    ],
+    "R259": [
+     0.56,
+     0.607
+    ],
+    "R260": [
+     0.415,
+     0.637
+    ],
+    "U63": [
+     0.276,
+     0.25
+    ],
+    "U64": [
+     0.498,
+     0.256
+    ],
+    "U65": [
+     0.711,
+     0.256
+    ]
+   },
+   "no_pdf_position": [],
+   "local_net_count": 10,
+   "global_nets": [
+    "GPIO_SD_B1_00",
+    "GPIO_SD_B1_01",
+    "GPIO_SD_B1_02",
+    "GPIO_SD_B1_03",
+    "GPIO_SD_B1_04",
+    "GPIO_SD_B1_05",
+    "SD1_CD_B",
+    "WIFI_SDIO_CLK",
+    "WIFI_SDIO_CMD",
+    "WIFI_SDIO_D0",
+    "WIFI_SDIO_D1",
+    "WIFI_SDIO_D2",
+    "WIFI_SDIO_D3"
+   ],
+   "power_nets": [
+    "GND",
+    "SENSOR_3V3",
+    "VSD_3V3"
+   ],
+   "notes": ""
+  },
+  {
+   "index": 9,
+   "pdf_page": 9,
+   "name": "09_FlexSPI_Flash",
+   "file": "sheets/09_FlexSPI_Flash.kicad_sch",
+   "title": "FLEXSPI Flash",
+   "builder": "A5",
+   "paper": "A3",
+   "text_only": false,
+   "part_count": 64,
+   "refdes": [
+    "C99",
+    "C100",
+    "C101",
+    "C102",
+    "C103",
+    "C104",
+    "C404",
+    "C405",
+    "C406",
+    "C407",
+    "C408",
+    "C409",
+    "C471",
+    "C472",
+    "C473",
+    "J58",
+    "J59",
+    "J71",
+    "J75",
+    "R264",
+    "R266",
+    "R270",
+    "R287",
+    "R288",
+    "R289",
+    "R290",
+    "R291",
+    "R292",
+    "R293",
+    "R294",
+    "R296",
+    "R297",
+    "R298",
+    "R299",
+    "R303",
+    "R308",
+    "R312",
+    "R904",
+    "R1091",
+    "R1093",
+    "R1094",
+    "R2156",
+    "TP50",
+    "TP67",
+    "TP68",
+    "TP69",
+    "TP70",
+    "TP71",
+    "TP72",
+    "TP73",
+    "TP74",
+    "TP75",
+    "TP76",
+    "TP102",
+    "TP103",
+    "U10",
+    "U11",
+    "U12",
+    "U66",
+    "U67",
+    "U68",
+    "U69",
+    "U70",
+    "U71"
+   ],
+   "multi_unit": {},
+   "blocks": [
+    {
+     "name": "Flash daughter card",
+     "refdes": [
+      "C471",
+      "C472",
+      "C473",
+      "J71",
+      "R1091",
+      "R1093",
+      "TP50"
+     ],
+     "approx_region": [
+      0.2,
+      0.6,
+      0.55,
+      0.93
+     ]
+    },
+    {
+     "name": "FlexSPI1_A (octal flash, muxes, TPs)",
+     "refdes": [
+      "C101",
+      "C102",
+      "C103",
+      "C104",
+      "C407",
+      "C408",
+      "C409",
+      "J59",
+      "J75",
+      "R287",
+      "R288",
+      "R289",
+      "R290",
+      "R291",
+      "R292",
+      "R293",
+      "R294",
+      "R296",
+      "R297",
+      "R298",
+      "R299",
+      "R303",
+      "R308",
+      "R312",
+      "R2156",
+      "TP67",
+      "TP68",
+      "TP69",
+      "TP70",
+      "TP71",
+      "TP72",
+      "TP73",
+      "TP74",
+      "TP75",
+      "TP76",
+      "TP102",
+      "TP103",
+      "U11",
+      "U12",
+      "U69",
+      "U70",
+      "U71"
+     ],
+     "approx_region": [
+      0.08,
+      0.06,
+      0.89,
+      0.43
+     ]
+    },
+    {
+     "name": "FlexSPI1_B (muxes, QSPI flash)",
+     "refdes": [
+      "C99",
+      "C100",
+      "C404",
+      "C405",
+      "C406",
+      "J58",
+      "R264",
+      "R266",
+      "R270",
+      "R904",
+      "R1094",
+      "U10",
+      "U66",
+      "U67",
+      "U68"
+     ],
+     "approx_region": [
+      0.08,
+      0.44,
+      0.89,
+      0.93
+     ]
+    }
+   ],
+   "refdes_pos": {
+    "C99": [
+     0.692,
+     0.656
+    ],
+    "C100": [
+     0.714,
+     0.655
+    ],
+    "C101": [
+     0.374,
+     0.276
+    ],
+    "C102": [
+     0.395,
+     0.276
+    ],
+    "C103": [
+     0.697,
+     0.283
+    ],
+    "C104": [
+     0.714,
+     0.282
+    ],
+    "C404": [
+     0.316,
+     0.472
+    ],
+    "C405": [
+     0.521,
+     0.472
+    ],
+    "C406": [
+     0.739,
+     0.472
+    ],
+    "C407": [
+     0.307,
+     0.092
+    ],
+    "C408": [
+     0.517,
+     0.092
+    ],
+    "C409": [
+     0.735,
+     0.092
+    ],
+    "C471": [
+     0.353,
+     0.655
+    ],
+    "C472": [
+     0.37,
+     0.655
+    ],
+    "C473": [
+     0.387,
+     0.655
+    ],
+    "J58": [
+     0.159,
+     0.598
+    ],
+    "J59": [
+     0.142,
+     0.242
+    ],
+    "J71": [
+     0.289,
+     0.691
+    ],
+    "J75": [
+     0.142,
+     0.183
+    ],
+    "R264": [
+     0.739,
+     0.685
+    ],
+    "R266": [
+     0.754,
+     0.686
+    ],
+    "R270": [
+     0.645,
+     0.684
+    ],
+    "R287": [
+     0.255,
+     0.288
+    ],
+    "R288": [
+     0.272,
+     0.288
+    ],
+    "R289": [
+     0.462,
+     0.303
+    ],
+    "R290": [
+     0.649,
+     0.31
+    ],
+    "R291": [
+     0.743,
+     0.312
+    ],
+    "R292": [
+     0.758,
+     0.312
+    ],
+    "R293": [
+     0.212,
+     0.32
+    ],
+    "R294": [
+     0.426,
+     0.302
+    ],
+    "R296": [
+     0.213,
+     0.312
+    ],
+    "R297": [
+     0.213,
+     0.324
+    ],
+    "R298": [
+     0.213,
+     0.33
+    ],
+    "R299": [
+     0.384,
+     0.336
+    ],
+    "R303": [
+     0.384,
+     0.343
+    ],
+    "R308": [
+     0.384,
+     0.354
+    ],
+    "R312": [
+     0.439,
+     0.363
+    ],
+    "R904": [
+     0.181,
+     0.543
+    ],
+    "R1091": [
+     0.239,
+     0.662
+    ],
+    "R1093": [
+     0.222,
+     0.662
+    ],
+    "R1094": [
+     0.199,
+     0.703
+    ],
+    "R2156": [
+     0.368,
+     0.324
+    ],
+    "TP50": [
+     0.382,
+     0.703
+    ],
+    "TP67": [
+     0.567,
+     0.24
+    ],
+    "TP68": [
+     0.567,
+     0.246
+    ],
+    "TP69": [
+     0.567,
+     0.252
+    ],
+    "TP70": [
+     0.567,
+     0.258
+    ],
+    "TP71": [
+     0.567,
+     0.264
+    ],
+    "TP72": [
+     0.567,
+     0.27
+    ],
+    "TP73": [
+     0.567,
+     0.276
+    ],
+    "TP74": [
+     0.567,
+     0.282
+    ],
+    "TP75": [
+     0.567,
+     0.288
+    ],
+    "TP76": [
+     0.567,
+     0.294
+    ],
+    "TP102": [
+     0.606,
+     0.258
+    ],
+    "TP103": [
+     0.606,
+     0.27
+    ],
+    "U10": [
+     0.66,
+     0.697
+    ],
+    "U11": [
+     0.29,
+     0.288
+    ],
+    "U12": [
+     0.664,
+     0.324
+    ],
+    "U66": [
+     0.267,
+     0.499
+    ],
+    "U67": [
+     0.473,
+     0.499
+    ],
+    "U68": [
+     0.69,
+     0.499
+    ],
+    "U69": [
+     0.259,
+     0.119
+    ],
+    "U70": [
+     0.468,
+     0.119
+    ],
+    "U71": [
+     0.686,
+     0.119
+    ]
+   },
+   "no_pdf_position": [],
+   "local_net_count": 40,
+   "global_nets": [
+    "FLEXSPI1_A_CLK",
+    "FLEXSPI1_A_D0",
+    "FLEXSPI1_A_D1",
+    "FLEXSPI1_A_D2",
+    "FLEXSPI1_A_D3",
+    "FLEXSPI1_A_D4",
+    "FLEXSPI1_A_D5",
+    "FLEXSPI1_A_D6",
+    "FLEXSPI1_A_D7",
+    "FLEXSPI1_A_DQS",
+    "FLEXSPI1_A_SS0",
+    "FLEXSPI1_B_CLK",
+    "FLEXSPI1_B_D0",
+    "FLEXSPI1_B_D1",
+    "FLEXSPI1_B_D2",
+    "FLEXSPI1_B_D3",
+    "FLEXSPI1_B_D4",
+    "FLEXSPI1_B_D5",
+    "FLEXSPI1_B_D6",
+    "FLEXSPI1_B_D7",
+    "FLEXSPI1_B_DQS",
+    "FLEXSPI1_B_SS0",
+    "GPIO_AD_04",
+    "OCT_FLASH_RST_B"
+   ],
+   "power_nets": [
+    "FLASH_VCC",
+    "GND",
+    "SENSOR_3V3"
+   ],
+   "notes": ""
+  },
+  {
+   "index": 10,
+   "pdf_page": 10,
+   "name": "10_LPSPI_Flash",
+   "file": "sheets/10_LPSPI_Flash.kicad_sch",
+   "title": "LPSPI Flash",
+   "builder": "A5",
+   "paper": "A3",
+   "text_only": false,
+   "part_count": 10,
+   "refdes": [
+    "C105",
+    "C106",
+    "R313",
+    "R314",
+    "R315",
+    "R316",
+    "R317",
+    "R318",
+    "R319",
+    "U13"
+   ],
+   "multi_unit": {},
+   "blocks": [
+    {
+     "name": "LPSPI flash",
+     "refdes": [
+      "C105",
+      "C106",
+      "R313",
+      "R314",
+      "R315",
+      "R316",
+      "R317",
+      "R318",
+      "R319",
+      "U13"
+     ],
+     "approx_region": [
+      0.15,
+      0.25,
+      0.83,
+      0.6
+     ]
+    }
+   ],
+   "refdes_pos": {
+    "C105": [
+     0.58,
+     0.431
+    ],
+    "C106": [
+     0.6,
+     0.43
+    ],
+    "R313": [
+     0.387,
+     0.401
+    ],
+    "R314": [
+     0.387,
+     0.412
+    ],
+    "R315": [
+     0.386,
+     0.424
+    ],
+    "R316": [
+     0.487,
+     0.424
+    ],
+    "R317": [
+     0.384,
+     0.436
+    ],
+    "R318": [
+     0.486,
+     0.436
+    ],
+    "R319": [
+     0.487,
+     0.448
+    ],
+    "U13": [
+     0.426,
+     0.404
+    ]
+   },
+   "no_pdf_position": [],
+   "local_net_count": 6,
+   "global_nets": [
+    "LPSPI1_PCS0",
+    "LPSPI1_SCK",
+    "LPSPI1_SDI",
+    "LPSPI1_SDO"
+   ],
+   "power_nets": [
+    "GND",
+    "SENSOR_3V3"
+   ],
+   "notes": ""
+  },
+  {
+   "index": 11,
+   "pdf_page": 11,
+   "name": "11_SDRAM_HyperRAM",
+   "file": "sheets/11_SDRAM_HyperRAM.kicad_sch",
+   "title": "SDRAM_opt/HyperRAM",
+   "builder": "A6",
+   "paper": "A3",
+   "text_only": false,
+   "part_count": 58,
+   "refdes": [
+    "C107",
+    "C108",
+    "C109",
+    "C110",
+    "C111",
+    "C112",
+    "C113",
+    "C114",
+    "C115",
+    "C116",
+    "C117",
+    "C118",
+    "C119",
+    "C120",
+    "C121",
+    "C122",
+    "C123",
+    "C124",
+    "C125",
+    "L9",
+    "R320",
+    "R327",
+    "R331",
+    "R332",
+    "R333",
+    "R335",
+    "R336",
+    "R337",
+    "R338",
+    "R1169",
+    "R2114",
+    "R2115",
+    "R2116",
+    "R2117",
+    "R2118",
+    "R2119",
+    "R2120",
+    "R2121",
+    "R2122",
+    "R2123",
+    "R2124",
+    "R2125",
+    "R2126",
+    "R2127",
+    "R2128",
+    "R2129",
+    "R2130",
+    "R2131",
+    "R2132",
+    "R2133",
+    "TP14",
+    "TP15",
+    "TP1065",
+    "TP1066",
+    "TP1067",
+    "U14",
+    "U15",
+    "U16"
+   ],
+   "multi_unit": {},
+   "blocks": [
+    {
+     "name": "SDRAM",
+     "refdes": [
+      "C107",
+      "C108",
+      "C109",
+      "C110",
+      "C111",
+      "C112",
+      "C113",
+      "C114",
+      "C115",
+      "C118",
+      "C119",
+      "C120",
+      "C121",
+      "C122",
+      "C123",
+      "C124",
+      "C125",
+      "L9",
+      "R320",
+      "R327",
+      "R331",
+      "R336",
+      "R337",
+      "R338",
+      "TP14",
+      "TP15",
+      "TP1065",
+      "TP1066",
+      "TP1067",
+      "U14",
+      "U16"
+     ],
+     "approx_region": [
+      0.08,
+      0.07,
+      0.89,
+      0.42
+     ]
+    },
+    {
+     "name": "Signal multiplex",
+     "refdes": [
+      "R332",
+      "R333",
+      "R1169",
+      "R2114",
+      "R2115",
+      "R2116",
+      "R2117",
+      "R2118",
+      "R2119",
+      "R2120",
+      "R2121",
+      "R2122",
+      "R2123",
+      "R2124",
+      "R2125",
+      "R2126",
+      "R2127",
+      "R2128",
+      "R2129",
+      "R2130",
+      "R2131",
+      "R2132",
+      "R2133"
+     ],
+     "approx_region": [
+      0.08,
+      0.44,
+      0.6,
+      0.75
+     ]
+    },
+    {
+     "name": "HyperRAM (64Mb)",
+     "refdes": [
+      "C116",
+      "C117",
+      "R335",
+      "U15"
+     ],
+     "approx_region": [
+      0.61,
+      0.44,
+      0.89,
+      0.75
+     ]
+    }
+   ],
+   "refdes_pos": {
+    "C107": [
+     0.265,
+     0.128
+    ],
+    "C108": [
+     0.286,
+     0.128
+    ],
+    "C109": [
+     0.307,
+     0.128
+    ],
+    "C110": [
+     0.328,
+     0.128
+    ],
+    "C111": [
+     0.349,
+     0.128
+    ],
+    "C112": [
+     0.37,
+     0.128
+    ],
+    "C113": [
+     0.391,
+     0.128
+    ],
+    "C114": [
+     0.412,
+     0.128
+    ],
+    "C115": [
+     0.433,
+     0.128
+    ],
+    "C116": [
+     0.797,
+     0.513
+    ],
+    "C117": [
+     0.818,
+     0.513
+    ],
+    "C118": [
+     0.655,
+     0.122
+    ],
+    "C119": [
+     0.676,
+     0.122
+    ],
+    "C120": [
+     0.697,
+     0.122
+    ],
+    "C121": [
+     0.718,
+     0.122
+    ],
+    "C122": [
+     0.739,
+     0.122
+    ],
+    "C123": [
+     0.76,
+     0.122
+    ],
+    "C124": [
+     0.781,
+     0.122
+    ],
+    "C125": [
+     0.802,
+     0.122
+    ],
+    "L9": [
+     0.231,
+     0.104
+    ],
+    "R320": [
+     0.208,
+     0.25
+    ],
+    "R327": [
+     0.286,
+     0.288
+    ],
+    "R331": [
+     0.151,
+     0.306
+    ],
+    "R332": [
+     0.483,
+     0.697
+    ],
+    "R333": [
+     0.483,
+     0.709
+    ],
+    "R335": [
+     0.673,
+     0.627
+    ],
+    "R336": [
+     0.594,
+     0.25
+    ],
+    "R337": [
+     0.676,
+     0.282
+    ],
+    "R338": [
+     0.541,
+     0.3
+    ],
+    "R1169": [
+     0.484,
+     0.733
+    ],
+    "R2114": [
+     0.241,
+     0.519
+    ],
+    "R2115": [
+     0.241,
+     0.525
+    ],
+    "R2116": [
+     0.241,
+     0.537
+    ],
+    "R2117": [
+     0.241,
+     0.543
+    ],
+    "R2118": [
+     0.48,
+     0.519
+    ],
+    "R2119": [
+     0.48,
+     0.525
+    ],
+    "R2120": [
+     0.48,
+     0.537
+    ],
+    "R2121": [
+     0.48,
+     0.543
+    ],
+    "R2122": [
+     0.245,
+     0.62
+    ],
+    "R2123": [
+     0.245,
+     0.626
+    ],
+    "R2124": [
+     0.245,
+     0.638
+    ],
+    "R2125": [
+     0.245,
+     0.644
+    ],
+    "R2126": [
+     0.484,
+     0.62
+    ],
+    "R2127": [
+     0.484,
+     0.626
+    ],
+    "R2128": [
+     0.484,
+     0.638
+    ],
+    "R2129": [
+     0.484,
+     0.644
+    ],
+    "R2130": [
+     0.245,
+     0.691
+    ],
+    "R2131": [
+     0.245,
+     0.697
+    ],
+    "R2132": [
+     0.245,
+     0.709
+    ],
+    "R2133": [
+     0.484,
+     0.715
+    ],
+    "TP14": [
+     0.254,
+     0.377
+    ],
+    "TP15": [
+     0.254,
+     0.383
+    ],
+    "TP1065": [
+     0.256,
+     0.371
+    ],
+    "TP1066": [
+     0.256,
+     0.365
+    ],
+    "TP1067": [
+     0.256,
+     0.359
+    ],
+    "U14": [
+     0.331,
+     0.175
+    ],
+    "U15": [
+     0.721,
+     0.541
+    ],
+    "U16": [
+     0.721,
+     0.169
+    ]
+   },
+   "no_pdf_position": [],
+   "local_net_count": 16,
+   "global_nets": [
+    "ECAT1_RXCLK",
+    "ECAT1_RXD0",
+    "ECAT1_RXD1",
+    "ECAT1_RXD2",
+    "ECAT1_RXD3",
+    "ECAT1_RXER",
+    "ECAT1_RX_DV",
+    "ECAT1_TXD2",
+    "ECAT1_TXD3",
+    "ENET2_MII_COL",
+    "ENET2_MII_CRS",
+    "GPIO_EMC_B1_30_P",
+    "GPIO_EMC_B1_31_P",
+    "GPIO_EMC_B1_32_P",
+    "GPIO_EMC_B1_33_P",
+    "GPIO_EMC_B1_34_P",
+    "GPIO_EMC_B1_35_P",
+    "GPIO_EMC_B1_36_P",
+    "GPIO_EMC_B1_37_P",
+    "GPIO_EMC_B1_38_P",
+    "GPIO_EMC_B1_39_P",
+    "GPIO_EMC_B1_40_P",
+    "GPIO_EMC_B1_41_P",
+    "SEMC_A0",
+    "SEMC_A1",
+    "SEMC_A10",
+    "SEMC_A11",
+    "SEMC_A12",
+    "SEMC_A2",
+    "SEMC_A3",
+    "SEMC_A4",
+    "SEMC_A5",
+    "SEMC_A6",
+    "SEMC_A7",
+    "SEMC_A8",
+    "SEMC_A9",
+    "SEMC_BA0",
+    "SEMC_BA1",
+    "SEMC_CAS",
+    "SEMC_CKE",
+    "SEMC_CLK",
+    "SEMC_CS0",
+    "SEMC_CSX0",
+    "SEMC_D0",
+    "SEMC_D1",
+    "SEMC_D10",
+    "SEMC_D11",
+    "SEMC_D12",
+    "SEMC_D13",
+    "SEMC_D14",
+    "SEMC_D15",
+    "SEMC_D16",
+    "SEMC_D17",
+    "SEMC_D18",
+    "SEMC_D19",
+    "SEMC_D2",
+    "SEMC_D20",
+    "SEMC_D21",
+    "SEMC_D22",
+    "SEMC_D23",
+    "SEMC_D24",
+    "SEMC_D25",
+    "SEMC_D26",
+    "SEMC_D27",
+    "SEMC_D28",
+    "SEMC_D29",
+    "SEMC_D3",
+    "SEMC_D30",
+    "SEMC_D31",
+    "SEMC_D4",
+    "SEMC_D5",
+    "SEMC_D6",
+    "SEMC_D7",
+    "SEMC_D8",
+    "SEMC_D9",
+    "SEMC_DM0",
+    "SEMC_DM1",
+    "SEMC_DM2",
+    "SEMC_DM3",
+    "SEMC_RAS",
+    "SEMC_RDY",
+    "SEMC_WE"
+   ],
+   "power_nets": [
+    "GND",
+    "SDRAM_3V3",
+    "SENSOR_3V3"
+   ],
+   "notes": ""
+  },
+  {
+   "index": 12,
+   "pdf_page": 12,
+   "name": "12_DMIC",
+   "file": "sheets/12_DMIC.kicad_sch",
+   "title": "DMIC",
+   "builder": "A6",
+   "paper": "A3",
+   "text_only": false,
+   "part_count": 28,
+   "refdes": [
+    "C126",
+    "C462",
+    "C463",
+    "C468",
+    "C469",
+    "C470",
+    "J67",
+    "R339",
+    "R341",
+    "R343",
+    "R344",
+    "R348",
+    "R350",
+    "R1021",
+    "R1022",
+    "R1023",
+    "R1024",
+    "R1025",
+    "R1043",
+    "R1044",
+    "R1045",
+    "R1046",
+    "R1047",
+    "R1048",
+    "U116",
+    "U117",
+    "U118",
+    "U119"
+   ],
+   "multi_unit": {},
+   "blocks": [
+    {
+     "name": "Board DMIC",
+     "refdes": [
+      "C126",
+      "C468",
+      "C469",
+      "C470",
+      "R339",
+      "R341",
+      "R343",
+      "R344",
+      "R348",
+      "R350",
+      "R1043",
+      "R1044",
+      "R1045",
+      "R1046",
+      "R1047",
+      "R1048",
+      "U116",
+      "U117",
+      "U118",
+      "U119"
+     ],
+     "approx_region": [
+      0.08,
+      0.24,
+      0.59,
+      0.67
+     ]
+    },
+    {
+     "name": "8CH-DMIC extension",
+     "refdes": [
+      "C462",
+      "C463",
+      "J67",
+      "R1021",
+      "R1022",
+      "R1023",
+      "R1024",
+      "R1025"
+     ],
+     "approx_region": [
+      0.6,
+      0.24,
+      0.89,
+      0.67
+     ]
+    }
+   ],
+   "refdes_pos": {
+    "C126": [
+     0.261,
+     0.317
+    ],
+    "C462": [
+     0.776,
+     0.418
+    ],
+    "C463": [
+     0.722,
+     0.418
+    ],
+    "C468": [
+     0.261,
+     0.484
+    ],
+    "C469": [
+     0.5,
+     0.317
+    ],
+    "C470": [
+     0.5,
+     0.484
+    ],
+    "J67": [
+     0.725,
+     0.44
+    ],
+    "R339": [
+     0.216,
+     0.406
+    ],
+    "R341": [
+     0.219,
+     0.442
+    ],
+    "R343": [
+     0.173,
+     0.365
+    ],
+    "R344": [
+     0.416,
+     0.365
+    ],
+    "R348": [
+     0.177,
+     0.531
+    ],
+    "R350": [
+     0.412,
+     0.531
+    ],
+    "R1021": [
+     0.69,
+     0.466
+    ],
+    "R1022": [
+     0.777,
+     0.454
+    ],
+    "R1023": [
+     0.777,
+     0.46
+    ],
+    "R1024": [
+     0.777,
+     0.466
+    ],
+    "R1025": [
+     0.777,
+     0.472
+    ],
+    "R1043": [
+     0.217,
+     0.608
+    ],
+    "R1044": [
+     0.22,
+     0.573
+    ],
+    "R1045": [
+     0.456,
+     0.406
+    ],
+    "R1046": [
+     0.459,
+     0.442
+    ],
+    "R1047": [
+     0.459,
+     0.573
+    ],
+    "R1048": [
+     0.456,
+     0.608
+    ],
+    "U116": [
+     0.286,
+     0.347
+    ],
+    "U117": [
+     0.286,
+     0.513
+    ],
+    "U118": [
+     0.524,
+     0.347
+    ],
+    "U119": [
+     0.524,
+     0.513
+    ]
+   },
+   "no_pdf_position": [],
+   "local_net_count": 11,
+   "global_nets": [
+    "DMIC_CLK",
+    "DMIC_DATA0",
+    "DMIC_DATA1",
+    "DMIC_DATA2",
+    "DMIC_DATA3"
+   ],
+   "power_nets": [
+    "GND",
+    "SENSOR_3V3"
+   ],
+   "notes": ""
+  },
+  {
+   "index": 13,
+   "pdf_page": 13,
+   "name": "13_SAI",
+   "file": "sheets/13_SAI.kicad_sch",
+   "title": "SAI",
+   "builder": "A6",
+   "paper": "A3",
+   "text_only": false,
+   "part_count": 65,
+   "refdes": [
+    "C579",
+    "C580",
+    "C581",
+    "C582",
+    "C583",
+    "C584",
+    "C585",
+    "C586",
+    "C587",
+    "C588",
+    "C589",
+    "C590",
+    "C591",
+    "C592",
+    "C593",
+    "C594",
+    "C595",
+    "C596",
+    "C597",
+    "C598",
+    "C599",
+    "C600",
+    "C601",
+    "C602",
+    "C603",
+    "D46",
+    "J95",
+    "J96",
+    "J97",
+    "J98",
+    "J99",
+    "J100",
+    "J101",
+    "L37",
+    "L38",
+    "P2",
+    "R2134",
+    "R2135",
+    "R2136",
+    "R2137",
+    "R2138",
+    "R2139",
+    "R2140",
+    "R2141",
+    "R2142",
+    "R2143",
+    "R2144",
+    "R2145",
+    "R2146",
+    "R2147",
+    "R2148",
+    "R2149",
+    "R2150",
+    "R2151",
+    "TP1022",
+    "TP1023",
+    "TP1024",
+    "TP1025",
+    "TP1026",
+    "TP1027",
+    "TP1028",
+    "TP1029",
+    "TP1030",
+    "TP1031",
+    "U369"
+   ],
+   "multi_unit": {},
+   "blocks": [
+    {
+     "name": "Speaker",
+     "refdes": [
+      "C595",
+      "C597",
+      "C599",
+      "J95",
+      "J96",
+      "R2142",
+      "R2144"
+     ],
+     "approx_region": [
+      0.7,
+      0.47,
+      0.88,
+      0.79
+     ]
+    },
+    {
+     "name": "Audio codec and headphone",
+     "refdes": [
+      "C579",
+      "C580",
+      "C581",
+      "C582",
+      "C583",
+      "C584",
+      "C585",
+      "C586",
+      "C587",
+      "C588",
+      "C589",
+      "C590",
+      "C591",
+      "C592",
+      "C593",
+      "C594",
+      "C596",
+      "C598",
+      "C600",
+      "C601",
+      "C602",
+      "C603",
+      "D46",
+      "J97",
+      "J98",
+      "J99",
+      "J100",
+      "J101",
+      "L37",
+      "L38",
+      "P2",
+      "R2134",
+      "R2135",
+      "R2136",
+      "R2137",
+      "R2138",
+      "R2139",
+      "R2140",
+      "R2141",
+      "R2143",
+      "R2145",
+      "R2146",
+      "R2147",
+      "R2148",
+      "R2149",
+      "R2150",
+      "R2151",
+      "TP1022",
+      "TP1023",
+      "TP1024",
+      "TP1025",
+      "TP1026",
+      "TP1027",
+      "TP1028",
+      "TP1029",
+      "TP1030",
+      "TP1031",
+      "U369"
+     ],
+     "approx_region": [
+      0.09,
+      0.09,
+      0.88,
+      0.79
+     ]
+    }
+   ],
+   "refdes_pos": {
+    "C579": [
+     0.295,
+     0.199
+    ],
+    "C580": [
+     0.324,
+     0.199
+    ],
+    "C581": [
+     0.341,
+     0.258
+    ],
+    "C582": [
+     0.32,
+     0.3
+    ],
+    "C583": [
+     0.286,
+     0.401
+    ],
+    "C584": [
+     0.311,
+     0.401
+    ],
+    "C585": [
+     0.337,
+     0.401
+    ],
+    "C586": [
+     0.341,
+     0.353
+    ],
+    "C587": [
+     0.495,
+     0.53
+    ],
+    "C588": [
+     0.517,
+     0.673
+    ],
+    "C589": [
+     0.5,
+     0.673
+    ],
+    "C590": [
+     0.5,
+     0.567
+    ],
+    "C591": [
+     0.529,
+     0.567
+    ],
+    "C592": [
+     0.286,
+     0.486
+    ],
+    "C593": [
+     0.316,
+     0.472
+    ],
+    "C594": [
+     0.684,
+     0.519
+    ],
+    "C595": [
+     0.816,
+     0.52
+    ],
+    "C596": [
+     0.684,
+     0.567
+    ],
+    "C597": [
+     0.816,
+     0.57
+    ],
+    "C598": [
+     0.684,
+     0.614
+    ],
+    "C599": [
+     0.816,
+     0.615
+    ],
+    "C600": [
+     0.467,
+     0.306
+    ],
+    "C601": [
+     0.496,
+     0.306
+    ],
+    "C602": [
+     0.575,
+     0.328
+    ],
+    "C603": [
+     0.589,
+     0.328
+    ],
+    "D46": [
+     0.609,
+     0.219
+    ],
+    "J95": [
+     0.705,
+     0.558
+    ],
+    "J96": [
+     0.837,
+     0.559
+    ],
+    "J97": [
+     0.218,
+     0.655
+    ],
+    "J98": [
+     0.218,
+     0.608
+    ],
+    "J99": [
+     0.218,
+     0.733
+    ],
+    "J100": [
+     0.219,
+     0.703
+    ],
+    "J101": [
+     0.655,
+     0.31
+    ],
+    "L37": [
+     0.566,
+     0.264
+    ],
+    "L38": [
+     0.566,
+     0.282
+    ],
+    "P2": [
+     0.241,
+     0.487
+    ],
+    "R2134": [
+     0.258,
+     0.294
+    ],
+    "R2135": [
+     0.233,
+     0.389
+    ],
+    "R2136": [
+     0.275,
+     0.472
+    ],
+    "R2137": [
+     0.287,
+     0.519
+    ],
+    "R2138": [
+     0.21,
+     0.633
+    ],
+    "R2139": [
+     0.21,
+     0.68
+    ],
+    "R2140": [
+     0.203,
+     0.762
+    ],
+    "R2141": [
+     0.631,
+     0.549
+    ],
+    "R2142": [
+     0.762,
+     0.55
+    ],
+    "R2143": [
+     0.631,
+     0.59
+    ],
+    "R2144": [
+     0.762,
+     0.592
+    ],
+    "R2145": [
+     0.455,
+     0.614
+    ],
+    "R2146": [
+     0.535,
+     0.673
+    ],
+    "R2147": [
+     0.626,
+     0.31
+    ],
+    "R2148": [
+     0.723,
+     0.335
+    ],
+    "R2149": [
+     0.773,
+     0.335
+    ],
+    "R2150": [
+     0.468,
+     0.371
+    ],
+    "R2151": [
+     0.497,
+     0.371
+    ],
+    "TP1022": [
+     0.473,
+     0.596
+    ],
+    "TP1023": [
+     0.473,
+     0.602
+    ],
+    "TP1024": [
+     0.334,
+     0.454
+    ],
+    "TP1025": [
+     0.334,
+     0.472
+    ],
+    "TP1026": [
+     0.334,
+     0.478
+    ],
+    "TP1027": [
+     0.334,
+     0.489
+    ],
+    "TP1028": [
+     0.334,
+     0.507
+    ],
+    "TP1029": [
+     0.334,
+     0.513
+    ],
+    "TP1030": [
+     0.33,
+     0.662
+    ],
+    "TP1031": [
+     0.473,
+     0.638
+    ],
+    "U369": [
+     0.37,
+     0.187
+    ]
+   },
+   "no_pdf_position": [],
+   "local_net_count": 44,
+   "global_nets": [
+    "AUD_INT",
+    "HP_DET_B",
+    "LPI2C2_SCL",
+    "LPI2C2_SDA",
+    "SAI1_MCLK",
+    "SAI1_RXD[0]",
+    "SAI1_RX_BCLK",
+    "SAI1_RX_SYNC",
+    "SAI1_TXD[0]",
+    "SAI1_TX_BCLK",
+    "SAI1_TX_SYNC"
+   ],
+   "power_nets": [
+    "5V_SYS",
+    "CODEC_1V8",
+    "GND",
+    "MICVDD",
+    "SENSOR_3V3",
+    "VDD_1V8"
+   ],
+   "notes": ""
+  },
+  {
+   "index": 14,
+   "pdf_page": 14,
+   "name": "14_SPDIF",
+   "file": "sheets/14_SPDIF.kicad_sch",
+   "title": "SPDIF",
+   "builder": "A6",
+   "paper": "A3",
+   "text_only": false,
+   "part_count": 25,
+   "refdes": [
+    "C165",
+    "C166",
+    "C167",
+    "C168",
+    "C169",
+    "J23",
+    "J24",
+    "J25",
+    "J26",
+    "J27",
+    "R375",
+    "R376",
+    "R377",
+    "R378",
+    "R379",
+    "R380",
+    "R381",
+    "R382",
+    "T1",
+    "T2",
+    "TP16",
+    "TP17",
+    "TP18",
+    "U22",
+    "U23"
+   ],
+   "multi_unit": {},
+   "blocks": [
+    {
+     "name": "SPDIF",
+     "refdes": [
+      "C165",
+      "C166",
+      "C167",
+      "C168",
+      "C169",
+      "J23",
+      "J24",
+      "J25",
+      "J26",
+      "J27",
+      "R375",
+      "R376",
+      "R377",
+      "R378",
+      "R379",
+      "R380",
+      "R381",
+      "R382",
+      "T1",
+      "T2",
+      "TP16",
+      "TP17",
+      "TP18",
+      "U22",
+      "U23"
+     ],
+     "approx_region": [
+      0.14,
+      0.18,
+      0.84,
+      0.72
+     ]
+    }
+   ],
+   "refdes_pos": {
+    "C165": [
+     0.295,
+     0.359
+    ],
+    "C166": [
+     0.362,
+     0.359
+    ],
+    "C167": [
+     0.504,
+     0.341
+    ],
+    "C168": [
+     0.378,
+     0.561
+    ],
+    "C169": [
+     0.404,
+     0.59
+    ],
+    "J23": [
+     0.403,
+     0.294
+    ],
+    "J24": [
+     0.262,
+     0.344
+    ],
+    "J25": [
+     0.528,
+     0.396
+    ],
+    "J26": [
+     0.304,
+     0.604
+    ],
+    "J27": [
+     0.569,
+     0.581
+    ],
+    "R375": [
+     0.438,
+     0.334
+    ],
+    "R376": [
+     0.391,
+     0.359
+    ],
+    "R377": [
+     0.359,
+     0.371
+    ],
+    "R378": [
+     0.483,
+     0.402
+    ],
+    "R379": [
+     0.391,
+     0.59
+    ],
+    "R380": [
+     0.433,
+     0.602
+    ],
+    "R381": [
+     0.332,
+     0.62
+    ],
+    "R382": [
+     0.419,
+     0.632
+    ],
+    "T1": [
+     0.328,
+     0.353
+    ],
+    "T2": [
+     0.489,
+     0.59
+    ],
+    "TP16": [
+     0.757,
+     0.46
+    ],
+    "TP17": [
+     0.757,
+     0.466
+    ],
+    "TP18": [
+     0.757,
+     0.472
+    ],
+    "U22": [
+     0.425,
+     0.347
+    ],
+    "U23": [
+     0.336,
+     0.578
+    ]
+   },
+   "no_pdf_position": [],
+   "local_net_count": 16,
+   "global_nets": [
+    "SPDIF_EXT_CLK",
+    "SPDIF_IN",
+    "SPDIF_LOCK",
+    "SPDIF_OUT",
+    "SPDIF_SR_CLK"
+   ],
+   "power_nets": [
+    "GND",
+    "SENSOR_3V3",
+    "SPDIF_GND_PRI",
+    "SPDIF_VCC"
+   ],
+   "notes": ""
+  },
+  {
+   "index": 15,
+   "pdf_page": 15,
+   "name": "15_PHY0_RMII_MII_ECAT0",
+   "file": "sheets/15_PHY0_RMII_MII_ECAT0.kicad_sch",
+   "title": "PHY0_RMII/MII_ECAT0",
+   "builder": "A6",
+   "paper": "A3",
+   "text_only": false,
+   "part_count": 86,
+   "refdes": [
+    "C170",
+    "C176",
+    "C177",
+    "C178",
+    "C179",
+    "C180",
+    "C181",
+    "C182",
+    "C317",
+    "C475",
+    "C476",
+    "C477",
+    "C478",
+    "C479",
+    "C480",
+    "C481",
+    "C482",
+    "J28",
+    "L34",
+    "R391",
+    "R392",
+    "R393",
+    "R395",
+    "R396",
+    "R397",
+    "R404",
+    "R405",
+    "R408",
+    "R798",
+    "R800",
+    "R801",
+    "R803",
+    "R804",
+    "R964",
+    "R1095",
+    "R1096",
+    "R1097",
+    "R1099",
+    "R1100",
+    "R1102",
+    "R1103",
+    "R1104",
+    "R1105",
+    "R1106",
+    "R1107",
+    "R1108",
+    "R1109",
+    "R1112",
+    "R1113",
+    "R1116",
+    "R1117",
+    "R1118",
+    "R1119",
+    "R1122",
+    "R1233",
+    "R1234",
+    "R1235",
+    "R1236",
+    "R1237",
+    "R1238",
+    "R1239",
+    "R1240",
+    "R1259",
+    "R1260",
+    "R1261",
+    "R1262",
+    "R1263",
+    "R1264",
+    "R1265",
+    "R1266",
+    "R1267",
+    "R1268",
+    "R1269",
+    "R1270",
+    "R1271",
+    "R1272",
+    "R1273",
+    "R1274",
+    "R1331",
+    "R1332",
+    "TP1068",
+    "TP1069",
+    "U25",
+    "U48",
+    "U121",
+    "X4"
+   ],
+   "multi_unit": {},
+   "blocks": [
+    {
+     "name": "ESD protection",
+     "refdes": [
+      "U25"
+     ],
+     "approx_region": [
+      0.68,
+      0.12,
+      0.88,
+      0.28
+     ]
+    },
+    {
+     "name": "10/100Mbps Ethernet circuit (PHY0, RJ45)",
+     "refdes": [
+      "C170",
+      "C176",
+      "C177",
+      "C178",
+      "C179",
+      "C180",
+      "C181",
+      "C182",
+      "C475",
+      "C476",
+      "C477",
+      "C478",
+      "C479",
+      "C480",
+      "C481",
+      "C482",
+      "J28",
+      "L34",
+      "R391",
+      "R392",
+      "R393",
+      "R395",
+      "R396",
+      "R397",
+      "R404",
+      "R408",
+      "R964",
+      "R1095",
+      "R1096",
+      "R1097",
+      "R1099",
+      "R1100",
+      "R1102",
+      "R1103",
+      "R1104",
+      "R1105",
+      "R1106",
+      "R1107",
+      "R1108",
+      "R1109",
+      "R1112",
+      "R1113",
+      "R1116",
+      "R1117",
+      "R1118",
+      "R1119",
+      "R1331",
+      "R1332",
+      "TP1068",
+      "TP1069",
+      "U121",
+      "X4"
+     ],
+     "approx_region": [
+      0.1,
+      0.06,
+      0.88,
+      0.66
+     ]
+    },
+    {
+     "name": "RMII interface (default)",
+     "refdes": [
+      "R405",
+      "R1122",
+      "R1233",
+      "R1234",
+      "R1235",
+      "R1236",
+      "R1237",
+      "R1238",
+      "R1239",
+      "R1240"
+     ],
+     "approx_region": [
+      0.1,
+      0.67,
+      0.28,
+      0.86
+     ]
+    },
+    {
+     "name": "MII interface",
+     "refdes": [
+      "R1259",
+      "R1260",
+      "R1261",
+      "R1262",
+      "R1263",
+      "R1264",
+      "R1265",
+      "R1266",
+      "R1267",
+      "R1268",
+      "R1269",
+      "R1270",
+      "R1271",
+      "R1272",
+      "R1273",
+      "R1274"
+     ],
+     "approx_region": [
+      0.29,
+      0.67,
+      0.49,
+      0.86
+     ]
+    },
+    {
+     "name": "EEPROM",
+     "refdes": [
+      "C317",
+      "R798",
+      "R800",
+      "R801",
+      "R803",
+      "R804",
+      "U48"
+     ],
+     "approx_region": [
+      0.5,
+      0.67,
+      0.73,
+      0.86
+     ]
+    }
+   ],
+   "refdes_pos": {
+    "C170": [
+     0.642,
+     0.383
+    ],
+    "C176": [
+     0.525,
+     0.395
+    ],
+    "C177": [
+     0.55,
+     0.395
+    ],
+    "C178": [
+     0.575,
+     0.395
+    ],
+    "C179": [
+     0.6,
+     0.395
+    ],
+    "C180": [
+     0.642,
+     0.424
+    ],
+    "C181": [
+     0.743,
+     0.567
+    ],
+    "C182": [
+     0.152,
+     0.543
+    ],
+    "C317": [
+     0.583,
+     0.727
+    ],
+    "C475": [
+     0.316,
+     0.306
+    ],
+    "C476": [
+     0.232,
+     0.342
+    ],
+    "C477": [
+     0.316,
+     0.359
+    ],
+    "C478": [
+     0.337,
+     0.306
+    ],
+    "C479": [
+     0.487,
+     0.383
+    ],
+    "C480": [
+     0.487,
+     0.418
+    ],
+    "C481": [
+     0.219,
+     0.602
+    ],
+    "C482": [
+     0.236,
+     0.602
+    ],
+    "J28": [
+     0.754,
+     0.347
+    ],
+    "L34": [
+     0.197,
+     0.312
+    ],
+    "R391": [
+     0.517,
+     0.358
+    ],
+    "R392": [
+     0.542,
+     0.359
+    ],
+    "R393": [
+     0.565,
+     0.359
+    ],
+    "R395": [
+     0.592,
+     0.359
+    ],
+    "R396": [
+     0.278,
+     0.406
+    ],
+    "R397": [
+     0.292,
+     0.406
+    ],
+    "R404": [
+     0.743,
+     0.555
+    ],
+    "R405": [
+     0.198,
+     0.804
+    ],
+    "R408": [
+     0.152,
+     0.525
+    ],
+    "R798": [
+     0.626,
+     0.739
+    ],
+    "R800": [
+     0.529,
+     0.744
+    ],
+    "R801": [
+     0.609,
+     0.739
+    ],
+    "R803": [
+     0.529,
+     0.78
+    ],
+    "R804": [
+     0.599,
+     0.798
+    ],
+    "R964": [
+     0.286,
+     0.596
+    ],
+    "R1095": [
+     0.271,
+     0.3
+    ],
+    "R1096": [
+     0.271,
+     0.353
+    ],
+    "R1097": [
+     0.448,
+     0.549
+    ],
+    "R1099": [
+     0.287,
+     0.572
+    ],
+    "R1100": [
+     0.162,
+     0.424
+    ],
+    "R1102": [
+     0.543,
+     0.158
+    ],
+    "R1103": [
+     0.543,
+     0.229
+    ],
+    "R1104": [
+     0.279,
+     0.229
+    ],
+    "R1105": [
+     0.279,
+     0.158
+    ],
+    "R1106": [
+     0.296,
+     0.229
+    ],
+    "R1107": [
+     0.296,
+     0.158
+    ],
+    "R1108": [
+     0.312,
+     0.158
+    ],
+    "R1109": [
+     0.312,
+     0.229
+    ],
+    "R1112": [
+     0.56,
+     0.229
+    ],
+    "R1113": [
+     0.56,
+     0.158
+    ],
+    "R1116": [
+     0.576,
+     0.229
+    ],
+    "R1117": [
+     0.576,
+     0.158
+    ],
+    "R1118": [
+     0.664,
+     0.484
+    ],
+    "R1119": [
+     0.836,
+     0.484
+    ],
+    "R1122": [
+     0.199,
+     0.756
+    ],
+    "R1233": [
+     0.199,
+     0.768
+    ],
+    "R1234": [
+     0.199,
+     0.774
+    ],
+    "R1235": [
+     0.199,
+     0.762
+    ],
+    "R1236": [
+     0.199,
+     0.81
+    ],
+    "R1237": [
+     0.199,
+     0.792
+    ],
+    "R1238": [
+     0.199,
+     0.798
+    ],
+    "R1239": [
+     0.199,
+     0.786
+    ],
+    "R1240": [
+     0.199,
+     0.78
+    ],
+    "R1259": [
+     0.388,
+     0.739
+    ],
+    "R1260": [
+     0.388,
+     0.744
+    ],
+    "R1261": [
+     0.388,
+     0.75
+    ],
+    "R1262": [
+     0.388,
+     0.756
+    ],
+    "R1263": [
+     0.388,
+     0.762
+    ],
+    "R1264": [
+     0.388,
+     0.768
+    ],
+    "R1265": [
+     0.388,
+     0.774
+    ],
+    "R1266": [
+     0.388,
+     0.78
+    ],
+    "R1267": [
+     0.388,
+     0.786
+    ],
+    "R1268": [
+     0.388,
+     0.792
+    ],
+    "R1269": [
+     0.388,
+     0.798
+    ],
+    "R1270": [
+     0.388,
+     0.804
+    ],
+    "R1271": [
+     0.388,
+     0.816
+    ],
+    "R1272": [
+     0.388,
+     0.81
+    ],
+    "R1273": [
+     0.388,
+     0.821
+    ],
+    "R1274": [
+     0.388,
+     0.828
+    ],
+    "R1331": [
+     0.287,
+     0.607
+    ],
+    "R1332": [
+     0.287,
+     0.619
+    ],
+    "TP1068": [
+     0.67,
+     0.442
+    ],
+    "TP1069": [
+     0.67,
+     0.472
+    ],
+    "U25": [
+     0.763,
+     0.187
+    ],
+    "U48": [
+     0.553,
+     0.756
+    ],
+    "U121": [
+     0.335,
+     0.416
+    ],
+    "X4": [
+     0.167,
+     0.561
+    ]
+   },
+   "no_pdf_position": [],
+   "local_net_count": 38,
+   "global_nets": [
+    "CCM_CLKO1_25M",
+    "CCM_ENET_REF_CLK_25M",
+    "ECAT0_RST_B",
+    "ECAT0_RXCLK",
+    "ECAT0_RXD0",
+    "ECAT0_RXD1",
+    "ECAT0_RXD2",
+    "ECAT0_RXD3",
+    "ECAT0_RXER",
+    "ECAT0_RX_DV",
+    "ECAT0_TXD0",
+    "ECAT0_TXD1",
+    "ECAT0_TXD2",
+    "ECAT0_TXD3",
+    "ECAT0_TXEN",
+    "ECAT0_TX_REF_CLK",
+    "ECAT_LINK0",
+    "ENET0_CRS_DV",
+    "ENET0_INT_B",
+    "ENET0_RST_B",
+    "ENET0_RXD0",
+    "ENET0_RXD1",
+    "ENET0_RXER",
+    "ENET0_TXD0",
+    "ENET0_TXD1",
+    "ENET0_TXEN",
+    "ENET0_TX_REF_CLK",
+    "ENET3_MII_COL",
+    "ENET3_MII_CRS",
+    "I3C2_SCL",
+    "I3C2_SDA",
+    "NETC_ECAT_MDC",
+    "NETC_ECAT_MDIO",
+    "OSC_25MHZ"
+   ],
+   "power_nets": [
+    "GND",
+    "GND_RJ45_SHELL0",
+    "PHY0_3V3",
+    "PHY0_AVDD33",
+    "PHY0_VDD33",
+    "SENSOR_3V3"
+   ],
+   "notes": ""
+  },
+  {
+   "index": 16,
+   "pdf_page": 16,
+   "name": "16_PHY1_RGMII",
+   "file": "sheets/16_PHY1_RGMII.kicad_sch",
+   "title": "PHY1_RGMII",
+   "builder": "A6",
+   "paper": "A3",
+   "text_only": false,
+   "part_count": 89,
+   "refdes": [
+    "C98",
+    "C183",
+    "C184",
+    "C185",
+    "C186",
+    "C187",
+    "C188",
+    "C189",
+    "C190",
+    "C191",
+    "C192",
+    "C193",
+    "C194",
+    "C195",
+    "C196",
+    "C197",
+    "C198",
+    "C199",
+    "C200",
+    "C201",
+    "C202",
+    "C203",
+    "C204",
+    "C523",
+    "C903",
+    "C908",
+    "J29",
+    "R428",
+    "R429",
+    "R430",
+    "R431",
+    "R432",
+    "R433",
+    "R434",
+    "R435",
+    "R436",
+    "R437",
+    "R438",
+    "R439",
+    "R440",
+    "R441",
+    "R442",
+    "R443",
+    "R444",
+    "R445",
+    "R446",
+    "R447",
+    "R448",
+    "R449",
+    "R450",
+    "R451",
+    "R452",
+    "R453",
+    "R454",
+    "R455",
+    "R456",
+    "R457",
+    "R458",
+    "R459",
+    "R460",
+    "R461",
+    "R462",
+    "R463",
+    "R464",
+    "R465",
+    "R466",
+    "R467",
+    "R468",
+    "R469",
+    "R470",
+    "R881",
+    "R882",
+    "R883",
+    "R884",
+    "R1319",
+    "R2684",
+    "R2694",
+    "TP24",
+    "TP63",
+    "TP64",
+    "TP65",
+    "TP66",
+    "U26",
+    "U27",
+    "U28",
+    "U125",
+    "U410",
+    "U416",
+    "X1"
+   ],
+   "multi_unit": {},
+   "blocks": [
+    {
+     "name": "X1 25MHz group",
+     "refdes": [
+      "C184",
+      "C185",
+      "R881",
+      "R882",
+      "R883",
+      "R884",
+      "TP63",
+      "TP64",
+      "TP65",
+      "TP66",
+      "X1"
+     ],
+     "approx_region": [
+      0.218,
+      0.077,
+      0.348,
+      0.308
+     ]
+    },
+    {
+     "name": "U26 IP4292CZ10-TBR group",
+     "refdes": [
+      "R434",
+      "R435",
+      "R436",
+      "R437",
+      "R438",
+      "R439",
+      "U26"
+     ],
+     "approx_region": [
+      0.475,
+      0.096,
+      0.566,
+      0.308
+     ]
+    },
+    {
+     "name": "J29 RJ-45 group",
+     "refdes": [
+      "C183",
+      "C186",
+      "J29",
+      "R428",
+      "R429",
+      "R430",
+      "R431",
+      "R432",
+      "R433",
+      "R440",
+      "R441",
+      "R442",
+      "R443",
+      "R444",
+      "R445",
+      "R449",
+      "R452",
+      "R454"
+     ],
+     "approx_region": [
+      0.69,
+      0.09,
+      0.834,
+      0.486
+     ]
+    },
+    {
+     "name": "U28 IP4292CZ10-TBR group",
+     "refdes": [
+      "C187",
+      "C188",
+      "R455",
+      "U28"
+     ],
+     "approx_region": [
+      0.459,
+      0.381,
+      0.533,
+      0.551
+     ]
+    },
+    {
+     "name": "U125 NTS0102 group",
+     "refdes": [
+      "C98",
+      "C523",
+      "R446",
+      "R447",
+      "R448",
+      "R450",
+      "R451",
+      "R453",
+      "R1319",
+      "U125"
+     ],
+     "approx_region": [
+      0.157,
+      0.369,
+      0.377,
+      0.492
+     ]
+    },
+    {
+     "name": "U27 RTL8211FDI-CG group",
+     "refdes": [
+      "C189",
+      "C190",
+      "C191",
+      "C192",
+      "C193",
+      "C194",
+      "C195",
+      "C196",
+      "C197",
+      "C198",
+      "C199",
+      "C200",
+      "R458",
+      "R459",
+      "R460",
+      "R461",
+      "R462",
+      "R463",
+      "R466",
+      "U27"
+     ],
+     "approx_region": [
+      0.308,
+      0.558,
+      0.574,
+      0.836
+     ]
+    },
+    {
+     "name": "U416 74LVC1G07GW-Q100 group",
+     "refdes": [
+      "C203",
+      "C204",
+      "C908",
+      "R456",
+      "R457",
+      "R464",
+      "R465",
+      "R467",
+      "R468",
+      "R470",
+      "R2694",
+      "U416"
+     ],
+     "approx_region": [
+      0.501,
+      0.594,
+      0.697,
+      0.877
+     ]
+    },
+    {
+     "name": "U410 74LVC1G07GW-Q100 group",
+     "refdes": [
+      "C201",
+      "C202",
+      "C903",
+      "R469",
+      "R2684",
+      "TP24",
+      "U410"
+     ],
+     "approx_region": [
+      0.133,
+      0.683,
+      0.331,
+      0.836
+     ]
+    }
+   ],
+   "refdes_pos": {
+    "C98": [
+     0.262,
+     0.389
+    ],
+    "C183": [
+     0.71,
+     0.294
+    ],
+    "C184": [
+     0.303,
+     0.288
+    ],
+    "C185": [
+     0.319,
+     0.288
+    ],
+    "C186": [
+     0.751,
+     0.466
+    ],
+    "C187": [
+     0.479,
+     0.531
+    ],
+    "C188": [
+     0.5,
+     0.531
+    ],
+    "C189": [
+     0.462,
+     0.578
+    ],
+    "C190": [
+     0.483,
+     0.578
+    ],
+    "C191": [
+     0.5,
+     0.578
+    ],
+    "C192": [
+     0.516,
+     0.578
+    ],
+    "C193": [
+     0.492,
+     0.62
+    ],
+    "C194": [
+     0.513,
+     0.62
+    ],
+    "C195": [
+     0.533,
+     0.62
+    ],
+    "C196": [
+     0.554,
+     0.62
+    ],
+    "C197": [
+     0.386,
+     0.638
+    ],
+    "C198": [
+     0.404,
+     0.638
+    ],
+    "C199": [
+     0.516,
+     0.662
+    ],
+    "C200": [
+     0.534,
+     0.662
+    ],
+    "C201": [
+     0.252,
+     0.703
+    ],
+    "C202": [
+     0.311,
+     0.798
+    ],
+    "C203": [
+     0.55,
+     0.845
+    ],
+    "C204": [
+     0.567,
+     0.845
+    ],
+    "C523": [
+     0.314,
+     0.389
+    ],
+    "C903": [
+     0.219,
+     0.798
+    ],
+    "C908": [
+     0.655,
+     0.762
+    ],
+    "J29": [
+     0.732,
+     0.303
+    ],
+    "R428": [
+     0.73,
+     0.11
+    ],
+    "R429": [
+     0.747,
+     0.11
+    ],
+    "R430": [
+     0.764,
+     0.11
+    ],
+    "R431": [
+     0.781,
+     0.11
+    ],
+    "R432": [
+     0.797,
+     0.193
+    ],
+    "R433": [
+     0.814,
+     0.11
+    ],
+    "R434": [
+     0.513,
+     0.116
+    ],
+    "R435": [
+     0.529,
+     0.116
+    ],
+    "R436": [
+     0.546,
+     0.116
+    ],
+    "R437": [
+     0.513,
+     0.187
+    ],
+    "R438": [
+     0.529,
+     0.187
+    ],
+    "R439": [
+     0.546,
+     0.187
+    ],
+    "R440": [
+     0.73,
+     0.193
+    ],
+    "R441": [
+     0.747,
+     0.193
+    ],
+    "R442": [
+     0.764,
+     0.193
+    ],
+    "R443": [
+     0.781,
+     0.193
+    ],
+    "R444": [
+     0.797,
+     0.11
+    ],
+    "R445": [
+     0.814,
+     0.193
+    ],
+    "R446": [
+     0.244,
+     0.406
+    ],
+    "R447": [
+     0.341,
+     0.401
+    ],
+    "R448": [
+     0.177,
+     0.43
+    ],
+    "R449": [
+     0.814,
+     0.329
+    ],
+    "R450": [
+     0.223,
+     0.406
+    ],
+    "R451": [
+     0.357,
+     0.401
+    ],
+    "R452": [
+     0.814,
+     0.406
+    ],
+    "R453": [
+     0.177,
+     0.442
+    ],
+    "R454": [
+     0.751,
+     0.454
+    ],
+    "R455": [
+     0.513,
+     0.525
+    ],
+    "R456": [
+     0.571,
+     0.614
+    ],
+    "R457": [
+     0.542,
+     0.655
+    ],
+    "R458": [
+     0.348,
+     0.721
+    ],
+    "R459": [
+     0.348,
+     0.733
+    ],
+    "R460": [
+     0.348,
+     0.727
+    ],
+    "R461": [
+     0.348,
+     0.739
+    ],
+    "R462": [
+     0.348,
+     0.75
+    ],
+    "R463": [
+     0.348,
+     0.756
+    ],
+    "R464": [
+     0.571,
+     0.768
+    ],
+    "R465": [
+     0.529,
+     0.792
+    ],
+    "R466": [
+     0.328,
+     0.816
+    ],
+    "R467": [
+     0.521,
+     0.821
+    ],
+    "R468": [
+     0.588,
+     0.833
+    ],
+    "R469": [
+     0.236,
+     0.798
+    ],
+    "R470": [
+     0.588,
+     0.857
+    ],
+    "R881": [
+     0.244,
+     0.14
+    ],
+    "R882": [
+     0.244,
+     0.146
+    ],
+    "R883": [
+     0.244,
+     0.151
+    ],
+    "R884": [
+     0.244,
+     0.158
+    ],
+    "R1319": [
+     0.328,
+     0.472
+    ],
+    "R2684": [
+     0.153,
+     0.804
+    ],
+    "R2694": [
+     0.677,
+     0.762
+    ],
+    "TP24": [
+     0.252,
+     0.816
+    ],
+    "TP63": [
+     0.303,
+     0.097
+    ],
+    "TP64": [
+     0.311,
+     0.097
+    ],
+    "TP65": [
+     0.32,
+     0.097
+    ],
+    "TP66": [
+     0.328,
+     0.097
+    ],
+    "U26": [
+     0.495,
+     0.288
+    ],
+    "U27": [
+     0.407,
+     0.679
+    ],
+    "U28": [
+     0.495,
+     0.401
+    ],
+    "U125": [
+     0.296,
+     0.412
+    ],
+    "U410": [
+     0.169,
+     0.807
+    ],
+    "U416": [
+     0.605,
+     0.771
+    ],
+    "X1": [
+     0.238,
+     0.246
+    ]
+   },
+   "no_pdf_position": [],
+   "local_net_count": 40,
+   "global_nets": [
+    "ECAT_ACT0",
+    "ECAT_ACT1",
+    "ECAT_SYNC0",
+    "ECAT_SYNC1",
+    "ENET1_INT_B",
+    "ENET1_RGMII_RXC",
+    "ENET1_RGMII_RXD0",
+    "ENET1_RGMII_RXD1",
+    "ENET1_RGMII_RXD2",
+    "ENET1_RGMII_RXD3",
+    "ENET1_RGMII_RX_EN",
+    "ENET1_RGMII_TXC",
+    "ENET1_RGMII_TXD0",
+    "ENET1_RGMII_TXD1",
+    "ENET1_RGMII_TXD2",
+    "ENET1_RGMII_TXD3",
+    "ENET1_RGMII_TX_EN",
+    "ENET1_RST_B",
+    "NETC_ECAT_MDC",
+    "NETC_ECAT_MDIO"
+   ],
+   "power_nets": [
+    "GND",
+    "GND_RJ45_SHELL1",
+    "PHY1_AVDD10",
+    "PHY1_AVDD33",
+    "PHY1_DVDD10",
+    "PHY1_DVDD33",
+    "PHY1_DVDDRG",
+    "SENSOR_3V3",
+    "VDD_1V8"
+   ],
+   "notes": ""
+  },
+  {
+   "index": 17,
+   "pdf_page": 17,
+   "name": "17_PHY2_RGMII",
+   "file": "sheets/17_PHY2_RGMII.kicad_sch",
+   "title": "PHY2_RGMII",
+   "builder": "A6",
+   "paper": "A3",
+   "text_only": false,
+   "part_count": 75,
+   "refdes": [
+    "C205",
+    "C206",
+    "C207",
+    "C208",
+    "C209",
+    "C210",
+    "C211",
+    "C212",
+    "C213",
+    "C214",
+    "C215",
+    "C216",
+    "C217",
+    "C218",
+    "C219",
+    "C220",
+    "C221",
+    "C222",
+    "C223",
+    "C224",
+    "C225",
+    "C226",
+    "C452",
+    "C455",
+    "J30",
+    "J65",
+    "J72",
+    "R472",
+    "R473",
+    "R474",
+    "R475",
+    "R476",
+    "R477",
+    "R479",
+    "R480",
+    "R481",
+    "R492",
+    "R493",
+    "R494",
+    "R495",
+    "R496",
+    "R497",
+    "R498",
+    "R499",
+    "R500",
+    "R501",
+    "R502",
+    "R503",
+    "R504",
+    "R505",
+    "R506",
+    "R507",
+    "R508",
+    "R509",
+    "R510",
+    "R511",
+    "R512",
+    "R513",
+    "R514",
+    "R515",
+    "R516",
+    "R517",
+    "R518",
+    "R519",
+    "R520",
+    "R521",
+    "R522",
+    "R523",
+    "TP25",
+    "U29",
+    "U30",
+    "U31",
+    "U103",
+    "U106",
+    "X2"
+   ],
+   "multi_unit": {},
+   "blocks": [
+    {
+     "name": "U106 TMUX136MRSER group",
+     "refdes": [
+      "C455",
+      "U106"
+     ],
+     "approx_region": [
+      0.34,
+      0.072,
+      0.428,
+      0.139
+     ]
+    },
+    {
+     "name": "U103 TMUX136MRSER group",
+     "refdes": [
+      "C452",
+      "R472",
+      "U103"
+     ],
+     "approx_region": [
+      0.472,
+      0.072,
+      0.667,
+      0.355
+     ]
+    },
+    {
+     "name": "J72 HDR_1X3 group",
+     "refdes": [
+      "J72"
+     ],
+     "approx_region": [
+      0.223,
+      0.187,
+      0.263,
+      0.227
+     ]
+    },
+    {
+     "name": "J65 HDR_1X3 group",
+     "refdes": [
+      "J65",
+      "R479",
+      "R480",
+      "R481",
+      "R493",
+      "R494"
+     ],
+     "approx_region": [
+      0.223,
+      0.246,
+      0.302,
+      0.438
+     ]
+    },
+    {
+     "name": "J30 RJ-45 group",
+     "refdes": [
+      "C205",
+      "C208",
+      "J30",
+      "R473",
+      "R474",
+      "R475",
+      "R476",
+      "R477",
+      "R495",
+      "R496",
+      "R497",
+      "R498",
+      "R499",
+      "R500",
+      "R505",
+      "R506",
+      "R507"
+     ],
+     "approx_region": [
+      0.472,
+      0.274,
+      0.834,
+      0.486
+     ]
+    },
+    {
+     "name": "X2 25MHz group",
+     "refdes": [
+      "C206",
+      "C207",
+      "C223",
+      "R492",
+      "X2"
+     ],
+     "approx_region": [
+      0.136,
+      0.398,
+      0.277,
+      0.723
+     ]
+    },
+    {
+     "name": "U29 RTL8211FDI-CG group",
+     "refdes": [
+      "C209",
+      "C210",
+      "C211",
+      "C212",
+      "C213",
+      "C214",
+      "C215",
+      "C216",
+      "C217",
+      "C218",
+      "C219",
+      "C220",
+      "C221",
+      "C222",
+      "C224",
+      "C225",
+      "R508",
+      "R510",
+      "R511",
+      "R512",
+      "R513",
+      "R514",
+      "R515",
+      "R516",
+      "R518",
+      "R519",
+      "R520",
+      "R522",
+      "TP25",
+      "U29"
+     ],
+     "approx_region": [
+      0.065,
+      0.505,
+      0.478,
+      0.865
+     ]
+    },
+    {
+     "name": "U30 IP4292CZ10-TBR group",
+     "refdes": [
+      "C226",
+      "R509",
+      "R517",
+      "R521",
+      "R523",
+      "U30"
+     ],
+     "approx_region": [
+      0.451,
+      0.594,
+      0.636,
+      0.877
+     ]
+    },
+    {
+     "name": "U31 IP4292CZ10-TBR group",
+     "refdes": [
+      "R501",
+      "R502",
+      "R503",
+      "R504",
+      "U31"
+     ],
+     "approx_region": [
+      0.719,
+      0.541,
+      0.815,
+      0.717
+     ]
+    }
+   ],
+   "refdes_pos": {
+    "C205": [
+     0.71,
+     0.294
+    ],
+    "C206": [
+     0.24,
+     0.59
+    ],
+    "C207": [
+     0.257,
+     0.59
+    ],
+    "C208": [
+     0.751,
+     0.466
+    ],
+    "C209": [
+     0.382,
+     0.531
+    ],
+    "C210": [
+     0.404,
+     0.531
+    ],
+    "C211": [
+     0.366,
+     0.578
+    ],
+    "C212": [
+     0.383,
+     0.578
+    ],
+    "C213": [
+     0.404,
+     0.578
+    ],
+    "C214": [
+     0.42,
+     0.578
+    ],
+    "C215": [
+     0.395,
+     0.62
+    ],
+    "C216": [
+     0.416,
+     0.62
+    ],
+    "C217": [
+     0.437,
+     0.62
+    ],
+    "C218": [
+     0.458,
+     0.62
+    ],
+    "C219": [
+     0.29,
+     0.638
+    ],
+    "C220": [
+     0.311,
+     0.638
+    ],
+    "C221": [
+     0.42,
+     0.662
+    ],
+    "C222": [
+     0.441,
+     0.662
+    ],
+    "C223": [
+     0.156,
+     0.703
+    ],
+    "C224": [
+     0.165,
+     0.804
+    ],
+    "C225": [
+     0.449,
+     0.845
+    ],
+    "C226": [
+     0.471,
+     0.845
+    ],
+    "C452": [
+     0.647,
+     0.092
+    ],
+    "C455": [
+     0.408,
+     0.092
+    ],
+    "J30": [
+     0.732,
+     0.303
+    ],
+    "J65": [
+     0.243,
+     0.266
+    ],
+    "J72": [
+     0.243,
+     0.207
+    ],
+    "R472": [
+     0.492,
+     0.335
+    ],
+    "R473": [
+     0.508,
+     0.335
+    ],
+    "R474": [
+     0.525,
+     0.335
+    ],
+    "R475": [
+     0.542,
+     0.335
+    ],
+    "R476": [
+     0.559,
+     0.335
+    ],
+    "R477": [
+     0.575,
+     0.335
+    ],
+    "R479": [
+     0.249,
+     0.347
+    ],
+    "R480": [
+     0.265,
+     0.347
+    ],
+    "R481": [
+     0.282,
+     0.347
+    ],
+    "R492": [
+     0.249,
+     0.418
+    ],
+    "R493": [
+     0.265,
+     0.418
+    ],
+    "R494": [
+     0.282,
+     0.418
+    ],
+    "R495": [
+     0.492,
+     0.418
+    ],
+    "R496": [
+     0.508,
+     0.418
+    ],
+    "R497": [
+     0.525,
+     0.418
+    ],
+    "R498": [
+     0.542,
+     0.418
+    ],
+    "R499": [
+     0.559,
+     0.418
+    ],
+    "R500": [
+     0.575,
+     0.418
+    ],
+    "R501": [
+     0.795,
+     0.561
+    ],
+    "R502": [
+     0.739,
+     0.578
+    ],
+    "R503": [
+     0.793,
+     0.626
+    ],
+    "R504": [
+     0.743,
+     0.644
+    ],
+    "R505": [
+     0.814,
+     0.329
+    ],
+    "R506": [
+     0.814,
+     0.406
+    ],
+    "R507": [
+     0.751,
+     0.454
+    ],
+    "R508": [
+     0.416,
+     0.525
+    ],
+    "R509": [
+     0.475,
+     0.614
+    ],
+    "R510": [
+     0.45,
+     0.655
+    ],
+    "R511": [
+     0.252,
+     0.727
+    ],
+    "R512": [
+     0.252,
+     0.733
+    ],
+    "R513": [
+     0.252,
+     0.739
+    ],
+    "R514": [
+     0.252,
+     0.721
+    ],
+    "R515": [
+     0.252,
+     0.75
+    ],
+    "R516": [
+     0.252,
+     0.756
+    ],
+    "R517": [
+     0.479,
+     0.768
+    ],
+    "R518": [
+     0.433,
+     0.792
+    ],
+    "R519": [
+     0.172,
+     0.816
+    ],
+    "R520": [
+     0.425,
+     0.821
+    ],
+    "R521": [
+     0.492,
+     0.833
+    ],
+    "R522": [
+     0.211,
+     0.845
+    ],
+    "R523": [
+     0.492,
+     0.857
+    ],
+    "TP25": [
+     0.085,
+     0.816
+    ],
+    "U29": [
+     0.31,
+     0.679
+    ],
+    "U30": [
+     0.616,
+     0.697
+    ],
+    "U31": [
+     0.784,
+     0.697
+    ],
+    "U103": [
+     0.599,
+     0.119
+    ],
+    "U106": [
+     0.36,
+     0.119
+    ],
+    "X2": [
+     0.175,
+     0.549
+    ]
+   },
+   "no_pdf_position": [],
+   "local_net_count": 41,
+   "global_nets": [
+    "ECAT1_TXD0",
+    "ECAT1_TXD1",
+    "ECAT1_TXEN",
+    "ECAT1_TX_REF_CLK",
+    "ENET2_INT_B",
+    "ENET2_RGMII_RXC",
+    "ENET2_RGMII_RXD0",
+    "ENET2_RGMII_RXD1",
+    "ENET2_RGMII_RXD2",
+    "ENET2_RGMII_RXD3",
+    "ENET2_RGMII_RX_EN",
+    "ENET2_RGMII_TXD2",
+    "ENET2_RGMII_TXD3",
+    "ENET2_RST_B",
+    "GPIO_EMC_B1_26_P",
+    "GPIO_EMC_B1_27_P",
+    "GPIO_EMC_B1_28_P",
+    "GPIO_EMC_B1_29_P",
+    "NETC_ECAT_MDC",
+    "NETC_ECAT_MDIO"
+   ],
+   "power_nets": [
+    "GND",
+    "GND_RJ45_SHELL2",
+    "PHY2_AVDD10",
+    "PHY2_AVDD33",
+    "PHY2_DVDD10",
+    "PHY2_DVDD33",
+    "PHY2_DVDDRG",
+    "SENSOR_3V3"
+   ],
+   "notes": ""
+  },
+  {
+   "index": 18,
+   "pdf_page": 18,
+   "name": "18_PHY3_RGMII",
+   "file": "sheets/18_PHY3_RGMII.kicad_sch",
+   "title": "PHY3_RGMII",
+   "builder": "A6",
+   "paper": "A3",
+   "text_only": false,
+   "part_count": 83,
+   "refdes": [
+    "C227",
+    "C228",
+    "C229",
+    "C230",
+    "C231",
+    "C232",
+    "C233",
+    "C234",
+    "C235",
+    "C236",
+    "C237",
+    "C238",
+    "C239",
+    "C240",
+    "C241",
+    "C242",
+    "C243",
+    "C244",
+    "C245",
+    "C246",
+    "C247",
+    "C248",
+    "C431",
+    "C432",
+    "C433",
+    "C434",
+    "C435",
+    "C436",
+    "J31",
+    "J63",
+    "J73",
+    "R524",
+    "R525",
+    "R526",
+    "R527",
+    "R528",
+    "R529",
+    "R530",
+    "R531",
+    "R532",
+    "R543",
+    "R544",
+    "R545",
+    "R547",
+    "R548",
+    "R549",
+    "R550",
+    "R551",
+    "R552",
+    "R554",
+    "R555",
+    "R556",
+    "R557",
+    "R558",
+    "R559",
+    "R560",
+    "R561",
+    "R562",
+    "R563",
+    "R564",
+    "R565",
+    "R566",
+    "R567",
+    "R568",
+    "R569",
+    "R570",
+    "R571",
+    "R572",
+    "R573",
+    "R574",
+    "R575",
+    "R576",
+    "TP26",
+    "U32",
+    "U33",
+    "U34",
+    "U96",
+    "U97",
+    "U98",
+    "U99",
+    "U100",
+    "U101",
+    "X3"
+   ],
+   "multi_unit": {},
+   "blocks": [
+    {
+     "name": "U96 TMUX136MRSER group",
+     "refdes": [
+      "C431",
+      "U96"
+     ],
+     "approx_region": [
+      0.189,
+      0.054,
+      0.277,
+      0.122
+     ]
+    },
+    {
+     "name": "U97 TMUX136MRSER group",
+     "refdes": [
+      "C432",
+      "U97"
+     ],
+     "approx_region": [
+      0.427,
+      0.054,
+      0.516,
+      0.122
+     ]
+    },
+    {
+     "name": "J73 HDR_1X3 group",
+     "refdes": [
+      "J73"
+     ],
+     "approx_region": [
+      0.072,
+      0.163,
+      0.112,
+      0.203
+     ]
+    },
+    {
+     "name": "J63 HDR_1X3 group",
+     "refdes": [
+      "J63"
+     ],
+     "approx_region": [
+      0.072,
+      0.222,
+      0.112,
+      0.262
+     ]
+    },
+    {
+     "name": "U98 TMUX136MRSER group",
+     "refdes": [
+      "C433",
+      "U98"
+     ],
+     "approx_region": [
+      0.184,
+      0.197,
+      0.273,
+      0.264
+     ]
+    },
+    {
+     "name": "U99 TMUX136MRSER group",
+     "refdes": [
+      "C434",
+      "U99"
+     ],
+     "approx_region": [
+      0.432,
+      0.197,
+      0.52,
+      0.264
+     ]
+    },
+    {
+     "name": "J31 RJ-45 group",
+     "refdes": [
+      "C227",
+      "C230",
+      "J31",
+      "R524",
+      "R525",
+      "R526",
+      "R527",
+      "R528",
+      "R529",
+      "R530",
+      "R531",
+      "R532",
+      "R544",
+      "R545",
+      "R547",
+      "R548",
+      "R549",
+      "R550",
+      "R551",
+      "R552",
+      "R558",
+      "R559",
+      "R560"
+     ],
+     "approx_region": [
+      0.601,
+      0.084,
+      0.855,
+      0.462
+     ]
+    },
+    {
+     "name": "U100 TMUX136MRSER group",
+     "refdes": [
+      "C435",
+      "U100"
+     ],
+     "approx_region": [
+      0.185,
+      0.339,
+      0.273,
+      0.406
+     ]
+    },
+    {
+     "name": "U101 TMUX136MRSER group",
+     "refdes": [
+      "C231",
+      "C232",
+      "C436",
+      "R543",
+      "R561",
+      "U101"
+     ],
+     "approx_region": [
+      0.337,
+      0.339,
+      0.641,
+      0.521
+     ]
+    },
+    {
+     "name": "X3 25MHz group",
+     "refdes": [
+      "C228",
+      "C229",
+      "X3"
+     ],
+     "approx_region": [
+      0.126,
+      0.487,
+      0.247,
+      0.569
+     ]
+    },
+    {
+     "name": "U34 RTL8211FDI-CG group",
+     "refdes": [
+      "C233",
+      "C234",
+      "C235",
+      "C236",
+      "C237",
+      "C238",
+      "C239",
+      "C240",
+      "C241",
+      "C242",
+      "C243",
+      "C244",
+      "C245",
+      "C246",
+      "C247",
+      "R562",
+      "R563",
+      "R564",
+      "R565",
+      "R566",
+      "R567",
+      "R568",
+      "R569",
+      "R571",
+      "R572",
+      "R573",
+      "R575",
+      "TP26",
+      "U34"
+     ],
+     "approx_region": [
+      0.094,
+      0.529,
+      0.47,
+      0.836
+     ]
+    },
+    {
+     "name": "U32 IP4292CZ10-TBR group",
+     "refdes": [
+      "C248",
+      "R570",
+      "R574",
+      "R576",
+      "U32"
+     ],
+     "approx_region": [
+      0.426,
+      0.689,
+      0.636,
+      0.848
+     ]
+    },
+    {
+     "name": "U33 IP4292CZ10-TBR group",
+     "refdes": [
+      "R554",
+      "R555",
+      "R556",
+      "R557",
+      "U33"
+     ],
+     "approx_region": [
+      0.71,
+      0.523,
+      0.806,
+      0.729
+     ]
+    }
+   ],
+   "refdes_pos": {
+    "C227": [
+     0.73,
+     0.27
+    ],
+    "C228": [
+     0.21,
+     0.549
+    ],
+    "C229": [
+     0.227,
+     0.549
+    ],
+    "C230": [
+     0.772,
+     0.442
+    ],
+    "C231": [
+     0.357,
+     0.501
+    ],
+    "C232": [
+     0.378,
+     0.501
+    ],
+    "C233": [
+     0.341,
+     0.549
+    ],
+    "C234": [
+     0.362,
+     0.549
+    ],
+    "C235": [
+     0.383,
+     0.549
+    ],
+    "C236": [
+     0.403,
+     0.549
+    ],
+    "C237": [
+     0.37,
+     0.59
+    ],
+    "C238": [
+     0.391,
+     0.59
+    ],
+    "C239": [
+     0.412,
+     0.59
+    ],
+    "C240": [
+     0.433,
+     0.59
+    ],
+    "C241": [
+     0.261,
+     0.608
+    ],
+    "C242": [
+     0.282,
+     0.608
+    ],
+    "C243": [
+     0.395,
+     0.632
+    ],
+    "C244": [
+     0.412,
+     0.632
+    ],
+    "C245": [
+     0.131,
+     0.715
+    ],
+    "C246": [
+     0.198,
+     0.768
+    ],
+    "C247": [
+     0.424,
+     0.816
+    ],
+    "C248": [
+     0.446,
+     0.816
+    ],
+    "C431": [
+     0.257,
+     0.074
+    ],
+    "C432": [
+     0.496,
+     0.074
+    ],
+    "C433": [
+     0.253,
+     0.217
+    ],
+    "C434": [
+     0.5,
+     0.217
+    ],
+    "C435": [
+     0.253,
+     0.359
+    ],
+    "C436": [
+     0.5,
+     0.359
+    ],
+    "J31": [
+     0.753,
+     0.28
+    ],
+    "J63": [
+     0.092,
+     0.242
+    ],
+    "J73": [
+     0.092,
+     0.183
+    ],
+    "R524": [
+     0.747,
+     0.104
+    ],
+    "R525": [
+     0.764,
+     0.104
+    ],
+    "R526": [
+     0.781,
+     0.104
+    ],
+    "R527": [
+     0.797,
+     0.104
+    ],
+    "R528": [
+     0.814,
+     0.187
+    ],
+    "R529": [
+     0.831,
+     0.104
+    ],
+    "R530": [
+     0.621,
+     0.359
+    ],
+    "R531": [
+     0.638,
+     0.359
+    ],
+    "R532": [
+     0.655,
+     0.359
+    ],
+    "R543": [
+     0.621,
+     0.43
+    ],
+    "R544": [
+     0.638,
+     0.43
+    ],
+    "R545": [
+     0.655,
+     0.43
+    ],
+    "R547": [
+     0.747,
+     0.187
+    ],
+    "R548": [
+     0.764,
+     0.187
+    ],
+    "R549": [
+     0.781,
+     0.187
+    ],
+    "R550": [
+     0.797,
+     0.187
+    ],
+    "R551": [
+     0.814,
+     0.104
+    ],
+    "R552": [
+     0.831,
+     0.187
+    ],
+    "R554": [
+     0.786,
+     0.543
+    ],
+    "R555": [
+     0.73,
+     0.561
+    ],
+    "R556": [
+     0.785,
+     0.602
+    ],
+    "R557": [
+     0.735,
+     0.62
+    ],
+    "R558": [
+     0.835,
+     0.306
+    ],
+    "R559": [
+     0.835,
+     0.383
+    ],
+    "R560": [
+     0.772,
+     0.43
+    ],
+    "R561": [
+     0.391,
+     0.495
+    ],
+    "R562": [
+     0.45,
+     0.584
+    ],
+    "R563": [
+     0.42,
+     0.626
+    ],
+    "R564": [
+     0.227,
+     0.691
+    ],
+    "R565": [
+     0.227,
+     0.709
+    ],
+    "R566": [
+     0.227,
+     0.697
+    ],
+    "R567": [
+     0.227,
+     0.703
+    ],
+    "R568": [
+     0.227,
+     0.721
+    ],
+    "R569": [
+     0.227,
+     0.727
+    ],
+    "R570": [
+     0.454,
+     0.739
+    ],
+    "R571": [
+     0.408,
+     0.762
+    ],
+    "R572": [
+     0.206,
+     0.786
+    ],
+    "R573": [
+     0.399,
+     0.792
+    ],
+    "R574": [
+     0.467,
+     0.804
+    ],
+    "R575": [
+     0.186,
+     0.816
+    ],
+    "R576": [
+     0.467,
+     0.828
+    ],
+    "TP26": [
+     0.114,
+     0.786
+    ],
+    "U32": [
+     0.616,
+     0.709
+    ],
+    "U33": [
+     0.784,
+     0.709
+    ],
+    "U34": [
+     0.285,
+     0.65
+    ],
+    "U96": [
+     0.209,
+     0.102
+    ],
+    "U97": [
+     0.447,
+     0.102
+    ],
+    "U98": [
+     0.204,
+     0.244
+    ],
+    "U99": [
+     0.452,
+     0.244
+    ],
+    "U100": [
+     0.205,
+     0.386
+    ],
+    "U101": [
+     0.453,
+     0.386
+    ],
+    "X3": [
+     0.146,
+     0.507
+    ]
+   },
+   "no_pdf_position": [],
+   "local_net_count": 49,
+   "global_nets": [
+    "ECAT0_RXCLK",
+    "ECAT0_RXD0",
+    "ECAT0_RXD1",
+    "ECAT0_RXD2",
+    "ECAT0_RXD3",
+    "ECAT0_RX_DV",
+    "ECAT0_TXD0",
+    "ECAT0_TXD1",
+    "ECAT0_TXD2",
+    "ECAT0_TXD3",
+    "ECAT0_TXEN",
+    "ECAT0_TX_REF_CLK",
+    "ENET3_INT_B_3V3",
+    "ENET3_RST_B_3V3",
+    "GPIO_EMC_B1_00_P",
+    "GPIO_EMC_B1_01_P",
+    "GPIO_EMC_B1_02_P",
+    "GPIO_EMC_B1_03_P",
+    "GPIO_EMC_B1_04_P",
+    "GPIO_EMC_B1_05_P",
+    "GPIO_EMC_B1_06_P",
+    "GPIO_EMC_B1_07_P",
+    "GPIO_EMC_B1_08_P",
+    "GPIO_EMC_B1_09_P",
+    "GPIO_EMC_B1_10_P",
+    "GPIO_EMC_B1_11_P",
+    "NETC_ECAT_MDC",
+    "NETC_ECAT_MDIO"
+   ],
+   "power_nets": [
+    "GND",
+    "GND_RJ45_SHELL3",
+    "PHY3_AVDD10",
+    "PHY3_AVDD33",
+    "PHY3_DVDD10",
+    "PHY3_DVDD33",
+    "PHY3_DVDDRG",
+    "SENSOR_3V3"
+   ],
+   "notes": ""
+  },
+  {
+   "index": 19,
+   "pdf_page": 19,
+   "name": "19_PHY4_RMII_MII_ECAT1",
+   "file": "sheets/19_PHY4_RMII_MII_ECAT1.kicad_sch",
+   "title": "PHY4_RMII/MII_ECAT1",
+   "builder": "A6",
+   "paper": "A3",
+   "text_only": false,
+   "part_count": 79,
+   "refdes": [
+    "C507",
+    "C508",
+    "C509",
+    "C510",
+    "C511",
+    "C512",
+    "C513",
+    "C514",
+    "C515",
+    "C516",
+    "C517",
+    "C518",
+    "C519",
+    "C520",
+    "C521",
+    "C522",
+    "J32",
+    "L36",
+    "R1170",
+    "R1171",
+    "R1172",
+    "R1173",
+    "R1174",
+    "R1175",
+    "R1176",
+    "R1177",
+    "R1178",
+    "R1179",
+    "R1180",
+    "R1181",
+    "R1190",
+    "R1191",
+    "R1192",
+    "R1275",
+    "R1276",
+    "R1277",
+    "R1278",
+    "R1279",
+    "R1280",
+    "R1281",
+    "R1282",
+    "R1283",
+    "R1284",
+    "R1285",
+    "R1286",
+    "R1287",
+    "R1288",
+    "R1289",
+    "R1290",
+    "R1291",
+    "R1292",
+    "R1293",
+    "R1294",
+    "R1295",
+    "R1296",
+    "R1297",
+    "R1298",
+    "R1299",
+    "R1300",
+    "R1301",
+    "R1302",
+    "R1303",
+    "R1304",
+    "R1305",
+    "R1306",
+    "R1307",
+    "R1308",
+    "R1309",
+    "R1310",
+    "R1311",
+    "R1312",
+    "R1313",
+    "R1333",
+    "R1334",
+    "TP1070",
+    "TP1071",
+    "U123",
+    "U124",
+    "X6"
+   ],
+   "multi_unit": {},
+   "blocks": [
+    {
+     "name": "RMII interface (default)",
+     "refdes": [
+      "R1288",
+      "R1289",
+      "R1290",
+      "R1291",
+      "R1292",
+      "R1293",
+      "R1294",
+      "R1295",
+      "R1296",
+      "R1313"
+     ],
+     "approx_region": [
+      0.18,
+      0.66,
+      0.37,
+      0.85
+     ]
+    },
+    {
+     "name": "MII interface",
+     "refdes": [
+      "R1297",
+      "R1298",
+      "R1299",
+      "R1300",
+      "R1301",
+      "R1302",
+      "R1303",
+      "R1304",
+      "R1305",
+      "R1306",
+      "R1307",
+      "R1308",
+      "R1309",
+      "R1310",
+      "R1311",
+      "R1312"
+     ],
+     "approx_region": [
+      0.39,
+      0.66,
+      0.58,
+      0.85
+     ]
+    },
+    {
+     "name": "10/100Mbps Ethernet circuit (PHY4, RJ45)",
+     "refdes": [
+      "C507",
+      "C508",
+      "C509",
+      "C510",
+      "C511",
+      "C512",
+      "C513",
+      "C514",
+      "C515",
+      "C516",
+      "C517",
+      "C518",
+      "C519",
+      "C520",
+      "C521",
+      "C522",
+      "J32",
+      "L36",
+      "R1170",
+      "R1171",
+      "R1172",
+      "R1173",
+      "R1174",
+      "R1175",
+      "R1176",
+      "R1177",
+      "R1178",
+      "R1179",
+      "R1180",
+      "R1181",
+      "R1190",
+      "R1191",
+      "R1192",
+      "R1275",
+      "R1276",
+      "R1277",
+      "R1278",
+      "R1279",
+      "R1280",
+      "R1281",
+      "R1282",
+      "R1283",
+      "R1284",
+      "R1285",
+      "R1286",
+      "R1287",
+      "R1333",
+      "R1334",
+      "TP1070",
+      "TP1071",
+      "U123",
+      "U124",
+      "X6"
+     ],
+     "approx_region": [
+      0.0,
+      0.0,
+      1.0,
+      0.66
+     ]
+    }
+   ],
+   "refdes_pos": {
+    "C507": [
+     0.642,
+     0.377
+    ],
+    "C508": [
+     0.642,
+     0.418
+    ],
+    "C509": [
+     0.743,
+     0.561
+    ],
+    "C510": [
+     0.467,
+     0.412
+    ],
+    "C511": [
+     0.58,
+     0.389
+    ],
+    "C512": [
+     0.504,
+     0.389
+    ],
+    "C513": [
+     0.554,
+     0.389
+    ],
+    "C514": [
+     0.529,
+     0.389
+    ],
+    "C515": [
+     0.215,
+     0.596
+    ],
+    "C516": [
+     0.198,
+     0.596
+    ],
+    "C517": [
+     0.131,
+     0.537
+    ],
+    "C518": [
+     0.467,
+     0.377
+    ],
+    "C519": [
+     0.295,
+     0.3
+    ],
+    "C520": [
+     0.295,
+     0.353
+    ],
+    "C521": [
+     0.316,
+     0.3
+    ],
+    "C522": [
+     0.211,
+     0.336
+    ],
+    "J32": [
+     0.754,
+     0.341
+    ],
+    "L36": [
+     0.176,
+     0.306
+    ],
+    "R1170": [
+     0.56,
+     0.146
+    ],
+    "R1171": [
+     0.56,
+     0.217
+    ],
+    "R1172": [
+     0.576,
+     0.146
+    ],
+    "R1173": [
+     0.576,
+     0.217
+    ],
+    "R1174": [
+     0.543,
+     0.146
+    ],
+    "R1175": [
+     0.543,
+     0.217
+    ],
+    "R1176": [
+     0.296,
+     0.146
+    ],
+    "R1177": [
+     0.296,
+     0.217
+    ],
+    "R1178": [
+     0.312,
+     0.217
+    ],
+    "R1179": [
+     0.312,
+     0.146
+    ],
+    "R1180": [
+     0.279,
+     0.146
+    ],
+    "R1181": [
+     0.279,
+     0.217
+    ],
+    "R1190": [
+     0.836,
+     0.478
+    ],
+    "R1191": [
+     0.664,
+     0.495
+    ],
+    "R1192": [
+     0.744,
+     0.549
+    ],
+    "R1275": [
+     0.522,
+     0.353
+    ],
+    "R1276": [
+     0.572,
+     0.353
+    ],
+    "R1277": [
+     0.545,
+     0.353
+    ],
+    "R1278": [
+     0.497,
+     0.352
+    ],
+    "R1279": [
+     0.266,
+     0.59
+    ],
+    "R1280": [
+     0.266,
+     0.566
+    ],
+    "R1281": [
+     0.132,
+     0.519
+    ],
+    "R1282": [
+     0.272,
+     0.401
+    ],
+    "R1283": [
+     0.258,
+     0.401
+    ],
+    "R1284": [
+     0.25,
+     0.294
+    ],
+    "R1285": [
+     0.25,
+     0.347
+    ],
+    "R1286": [
+     0.427,
+     0.543
+    ],
+    "R1287": [
+     0.141,
+     0.418
+    ],
+    "R1288": [
+     0.283,
+     0.792
+    ],
+    "R1289": [
+     0.283,
+     0.744
+    ],
+    "R1290": [
+     0.283,
+     0.756
+    ],
+    "R1291": [
+     0.283,
+     0.762
+    ],
+    "R1292": [
+     0.283,
+     0.75
+    ],
+    "R1293": [
+     0.283,
+     0.768
+    ],
+    "R1294": [
+     0.283,
+     0.774
+    ],
+    "R1295": [
+     0.283,
+     0.78
+    ],
+    "R1296": [
+     0.283,
+     0.786
+    ],
+    "R1297": [
+     0.493,
+     0.721
+    ],
+    "R1298": [
+     0.493,
+     0.727
+    ],
+    "R1299": [
+     0.493,
+     0.733
+    ],
+    "R1300": [
+     0.493,
+     0.739
+    ],
+    "R1301": [
+     0.493,
+     0.75
+    ],
+    "R1302": [
+     0.493,
+     0.744
+    ],
+    "R1303": [
+     0.493,
+     0.756
+    ],
+    "R1304": [
+     0.493,
+     0.762
+    ],
+    "R1305": [
+     0.493,
+     0.768
+    ],
+    "R1306": [
+     0.493,
+     0.78
+    ],
+    "R1307": [
+     0.493,
+     0.774
+    ],
+    "R1308": [
+     0.493,
+     0.786
+    ],
+    "R1309": [
+     0.493,
+     0.798
+    ],
+    "R1310": [
+     0.493,
+     0.792
+    ],
+    "R1311": [
+     0.493,
+     0.804
+    ],
+    "R1312": [
+     0.493,
+     0.81
+    ],
+    "R1313": [
+     0.283,
+     0.798
+    ],
+    "R1333": [
+     0.266,
+     0.602
+    ],
+    "R1334": [
+     0.266,
+     0.613
+    ],
+    "TP1070": [
+     0.67,
+     0.436
+    ],
+    "TP1071": [
+     0.67,
+     0.466
+    ],
+    "U123": [
+     0.314,
+     0.41
+    ],
+    "U124": [
+     0.751,
+     0.181
+    ],
+    "X6": [
+     0.146,
+     0.555
+    ]
+   },
+   "no_pdf_position": [],
+   "local_net_count": 36,
+   "global_nets": [
+    "CCM_CLKO1_25M",
+    "CCM_ENET_REF_CLK_25M",
+    "ECAT1_RST_B",
+    "ECAT1_RXCLK",
+    "ECAT1_RXD0",
+    "ECAT1_RXD1",
+    "ECAT1_RXD2",
+    "ECAT1_RXD3",
+    "ECAT1_RXER",
+    "ECAT1_RX_DV",
+    "ECAT1_TXD0",
+    "ECAT1_TXD1",
+    "ECAT1_TXD2",
+    "ECAT1_TXD3",
+    "ECAT1_TXEN",
+    "ECAT1_TX_REF_CLK",
+    "ECAT_LINK1",
+    "ENET2_MII_COL",
+    "ENET2_MII_CRS",
+    "ENET4_CRS_DV",
+    "ENET4_INT_B",
+    "ENET4_RST_B",
+    "ENET4_RXD0",
+    "ENET4_RXD1",
+    "ENET4_RXER",
+    "ENET4_TXD0",
+    "ENET4_TXD1",
+    "ENET4_TXEN",
+    "ENET4_TX_REF_CLK",
+    "NETC_ECAT_MDC",
+    "NETC_ECAT_MDIO",
+    "OSC_25MHZ"
+   ],
+   "power_nets": [
+    "GND",
+    "GND_RJ45_SHELL4",
+    "PHY4_3V3",
+    "PHY4_AVDD33",
+    "PHY4_VDD33",
+    "SENSOR_3V3"
+   ],
+   "notes": ""
+  },
+  {
+   "index": 20,
+   "pdf_page": 20,
+   "name": "20_RGMII_MII_RMII_DC",
+   "file": "sheets/20_RGMII_MII_RMII_DC.kicad_sch",
+   "title": "RGMII/MII/RMII DC",
+   "builder": "A6",
+   "paper": "A3",
+   "text_only": false,
+   "part_count": 39,
+   "refdes": [
+    "BH12",
+    "C887",
+    "C902",
+    "J134",
+    "R271",
+    "R272",
+    "R273",
+    "R274",
+    "R275",
+    "R276",
+    "R277",
+    "R280",
+    "R283",
+    "R284",
+    "R285",
+    "R295",
+    "R2576",
+    "R2579",
+    "R2584",
+    "R2585",
+    "R2586",
+    "R2587",
+    "R2592",
+    "R2593",
+    "R2616",
+    "R2617",
+    "R2618",
+    "R2619",
+    "TP51",
+    "TP1055",
+    "TP1056",
+    "TP1057",
+    "TP1058",
+    "TP1059",
+    "TP1060",
+    "TP1061",
+    "TP1062",
+    "TP1063",
+    "TP1064"
+   ],
+   "multi_unit": {},
+   "blocks": [
+    {
+     "name": "ETH4 RGMII/MII/RMII daughter card connector",
+     "refdes": [
+      "BH12",
+      "C887",
+      "C902",
+      "J134",
+      "R271",
+      "R272",
+      "R273",
+      "R274",
+      "R275",
+      "R276",
+      "R277",
+      "R280",
+      "R283",
+      "R284",
+      "R285",
+      "R295",
+      "R2576",
+      "R2579",
+      "R2584",
+      "R2585",
+      "R2586",
+      "R2587",
+      "R2592",
+      "R2593",
+      "R2616",
+      "R2617",
+      "R2618",
+      "R2619",
+      "TP51",
+      "TP1055",
+      "TP1056",
+      "TP1057",
+      "TP1058",
+      "TP1059",
+      "TP1060",
+      "TP1061",
+      "TP1062",
+      "TP1063",
+      "TP1064"
+     ],
+     "approx_region": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+     ]
+    }
+   ],
+   "refdes_pos": {
+    "BH12": [
+     0.423,
+     0.27
+    ],
+    "C887": [
+     0.349,
+     0.549
+    ],
+    "C902": [
+     0.332,
+     0.306
+    ],
+    "J134": [
+     0.412,
+     0.317
+    ],
+    "R271": [
+     0.508,
+     0.371
+    ],
+    "R272": [
+     0.508,
+     0.383
+    ],
+    "R273": [
+     0.508,
+     0.395
+    ],
+    "R274": [
+     0.508,
+     0.406
+    ],
+    "R275": [
+     0.508,
+     0.418
+    ],
+    "R276": [
+     0.508,
+     0.43
+    ],
+    "R277": [
+     0.508,
+     0.436
+    ],
+    "R280": [
+     0.316,
+     0.454
+    ],
+    "R283": [
+     0.316,
+     0.472
+    ],
+    "R284": [
+     0.316,
+     0.478
+    ],
+    "R285": [
+     0.51,
+     0.478
+    ],
+    "R295": [
+     0.529,
+     0.525
+    ],
+    "R2576": [
+     0.509,
+     0.365
+    ],
+    "R2579": [
+     0.509,
+     0.484
+    ],
+    "R2584": [
+     0.319,
+     0.531
+    ],
+    "R2585": [
+     0.543,
+     0.525
+    ],
+    "R2586": [
+     0.493,
+     0.549
+    ],
+    "R2587": [
+     0.493,
+     0.561
+    ],
+    "R2592": [
+     0.509,
+     0.466
+    ],
+    "R2593": [
+     0.509,
+     0.472
+    ],
+    "R2616": [
+     0.509,
+     0.347
+    ],
+    "R2617": [
+     0.509,
+     0.353
+    ],
+    "R2618": [
+     0.509,
+     0.448
+    ],
+    "R2619": [
+     0.509,
+     0.454
+    ],
+    "TP51": [
+     0.381,
+     0.303
+    ],
+    "TP1055": [
+     0.504,
+     0.338
+    ],
+    "TP1056": [
+     0.359,
+     0.386
+    ],
+    "TP1057": [
+     0.359,
+     0.409
+    ],
+    "TP1058": [
+     0.362,
+     0.448
+    ],
+    "TP1059": [
+     0.274,
+     0.457
+    ],
+    "TP1060": [
+     0.362,
+     0.466
+    ],
+    "TP1061": [
+     0.295,
+     0.486
+    ],
+    "TP1062": [
+     0.364,
+     0.493
+    ],
+    "TP1063": [
+     0.334,
+     0.493
+    ],
+    "TP1064": [
+     0.458,
+     0.498
+    ]
+   },
+   "no_pdf_position": [],
+   "local_net_count": 29,
+   "global_nets": [
+    "ENET4_CARD_DET_B",
+    "ENET4_GPIO",
+    "ENET4_INT_B",
+    "ENET4_RGMII_RXC",
+    "ENET4_RGMII_RXD0",
+    "ENET4_RGMII_RXD1",
+    "ENET4_RGMII_RXD2",
+    "ENET4_RGMII_RXD3",
+    "ENET4_RGMII_RX_EN",
+    "ENET4_RGMII_TXC",
+    "ENET4_RGMII_TXD0",
+    "ENET4_RGMII_TXD1",
+    "ENET4_RGMII_TXD2",
+    "ENET4_RGMII_TXD3",
+    "ENET4_RGMII_TX_EN",
+    "ENET4_RST_B",
+    "ENET4_RXER_DC",
+    "ENET4_TXER",
+    "LPI2C2_SCL",
+    "LPI2C2_SDA",
+    "NETC_ECAT_MDC",
+    "NETC_ECAT_MDIO"
+   ],
+   "power_nets": [
+    "5V_SYS",
+    "GND",
+    "P_ENET4_VDDIO",
+    "SENSOR_3V3"
+   ],
+   "notes": ""
+  },
+  {
+   "index": 21,
+   "pdf_page": 21,
+   "name": "21_USB",
+   "file": "sheets/21_USB.kicad_sch",
+   "title": "USB",
+   "builder": "A7",
+   "paper": "A3",
+   "text_only": false,
+   "part_count": 46,
+   "refdes": [
+    "C263",
+    "C264",
+    "C267",
+    "C268",
+    "C361",
+    "C362",
+    "C363",
+    "C364",
+    "C526",
+    "C527",
+    "J33",
+    "J68",
+    "L15",
+    "L16",
+    "L18",
+    "L19",
+    "Q11",
+    "Q12",
+    "R622",
+    "R623",
+    "R624",
+    "R625",
+    "R626",
+    "R627",
+    "R628",
+    "R629",
+    "R630",
+    "R631",
+    "R632",
+    "R633",
+    "R634",
+    "R635",
+    "R636",
+    "R637",
+    "R638",
+    "R639",
+    "R640",
+    "R641",
+    "R642",
+    "R643",
+    "R1325",
+    "R1326",
+    "U37",
+    "U38",
+    "U39",
+    "U40"
+   ],
+   "multi_unit": {},
+   "blocks": [
+    {
+     "name": "USB1 power",
+     "refdes": [
+      "C263",
+      "C264",
+      "C361",
+      "Q11",
+      "R622",
+      "R624",
+      "R625",
+      "R626",
+      "R627",
+      "R629",
+      "R630",
+      "R631",
+      "U37"
+     ],
+     "approx_region": [
+      0.6,
+      0.15,
+      0.88,
+      0.46
+     ]
+    },
+    {
+     "name": "USB OTG1",
+     "refdes": [
+      "C364",
+      "C526",
+      "J33",
+      "L15",
+      "L16",
+      "R623",
+      "R628",
+      "R632",
+      "R1325",
+      "U38"
+     ],
+     "approx_region": [
+      0.09,
+      0.12,
+      0.88,
+      0.46
+     ]
+    },
+    {
+     "name": "USB2 power",
+     "refdes": [
+      "C267",
+      "C268",
+      "C362",
+      "Q12",
+      "R633",
+      "R635",
+      "R636",
+      "R638",
+      "R639",
+      "R640",
+      "R641",
+      "R642",
+      "U39"
+     ],
+     "approx_region": [
+      0.6,
+      0.5,
+      0.88,
+      0.82
+     ]
+    },
+    {
+     "name": "USB OTG2",
+     "refdes": [
+      "C363",
+      "C527",
+      "J68",
+      "L18",
+      "L19",
+      "R634",
+      "R637",
+      "R643",
+      "R1326",
+      "U40"
+     ],
+     "approx_region": [
+      0.09,
+      0.48,
+      0.88,
+      0.82
+     ]
+    }
+   ],
+   "refdes_pos": {
+    "C263": [
+     0.705,
+     0.246
+    ],
+    "C264": [
+     0.726,
+     0.246
+    ],
+    "C267": [
+     0.71,
+     0.573
+    ],
+    "C268": [
+     0.73,
+     0.573
+    ],
+    "C361": [
+     0.844,
+     0.264
+    ],
+    "C362": [
+     0.848,
+     0.59
+    ],
+    "C363": [
+     0.374,
+     0.561
+    ],
+    "C364": [
+     0.357,
+     0.252
+    ],
+    "C526": [
+     0.165,
+     0.365
+    ],
+    "C527": [
+     0.161,
+     0.685
+    ],
+    "J33": [
+     0.166,
+     0.331
+    ],
+    "J68": [
+     0.171,
+     0.645
+    ],
+    "L15": [
+     0.319,
+     0.232
+    ],
+    "L16": [
+     0.394,
+     0.282
+    ],
+    "L18": [
+     0.323,
+     0.546
+    ],
+    "L19": [
+     0.398,
+     0.596
+    ],
+    "Q11": [
+     0.704,
+     0.312
+    ],
+    "Q12": [
+     0.709,
+     0.638
+    ],
+    "R622": [
+     0.672,
+     0.235
+    ],
+    "R623": [
+     0.387,
+     0.27
+    ],
+    "R624": [
+     0.663,
+     0.266
+    ],
+    "R625": [
+     0.662,
+     0.28
+    ],
+    "R626": [
+     0.823,
+     0.293
+    ],
+    "R627": [
+     0.7,
+     0.296
+    ],
+    "R628": [
+     0.383,
+     0.306
+    ],
+    "R629": [
+     0.676,
+     0.312
+    ],
+    "R630": [
+     0.705,
+     0.368
+    ],
+    "R631": [
+     0.727,
+     0.389
+    ],
+    "R632": [
+     0.189,
+     0.403
+    ],
+    "R633": [
+     0.676,
+     0.561
+    ],
+    "R634": [
+     0.387,
+     0.584
+    ],
+    "R635": [
+     0.667,
+     0.592
+    ],
+    "R636": [
+     0.666,
+     0.606
+    ],
+    "R637": [
+     0.387,
+     0.62
+    ],
+    "R638": [
+     0.827,
+     0.619
+    ],
+    "R639": [
+     0.705,
+     0.622
+    ],
+    "R640": [
+     0.68,
+     0.638
+    ],
+    "R641": [
+     0.709,
+     0.694
+    ],
+    "R642": [
+     0.732,
+     0.715
+    ],
+    "R643": [
+     0.194,
+     0.717
+    ],
+    "R1325": [
+     0.166,
+     0.347
+    ],
+    "R1326": [
+     0.162,
+     0.667
+    ],
+    "U37": [
+     0.766,
+     0.25
+    ],
+    "U38": [
+     0.327,
+     0.317
+    ],
+    "U39": [
+     0.77,
+     0.576
+    ],
+    "U40": [
+     0.331,
+     0.632
+    ]
+   },
+   "no_pdf_position": [],
+   "local_net_count": 18,
+   "global_nets": [
+    "OTG1_DN",
+    "OTG1_DP",
+    "OTG2_DN",
+    "OTG2_DP",
+    "USB_OTG1_ID",
+    "USB_OTG1_OC",
+    "USB_OTG1_PWR",
+    "USB_OTG2_ID",
+    "USB_OTG2_OC",
+    "USB_OTG2_PWR"
+   ],
+   "power_nets": [
+    "5V_SYS",
+    "5V_USB_OTG1",
+    "5V_USB_OTG2",
+    "GND",
+    "SENSOR_3V3"
+   ],
+   "notes": ""
+  },
+  {
+   "index": 22,
+   "pdf_page": 22,
+   "name": "22_CAN",
+   "file": "sheets/22_CAN.kicad_sch",
+   "title": "CAN",
+   "builder": "A7",
+   "paper": "A3",
+   "text_only": false,
+   "part_count": 36,
+   "refdes": [
+    "C270",
+    "C271",
+    "C272",
+    "C273",
+    "C274",
+    "C275",
+    "C276",
+    "C277",
+    "C278",
+    "C279",
+    "C280",
+    "C281",
+    "D21",
+    "D22",
+    "FL1",
+    "FL2",
+    "J34",
+    "J35",
+    "R644",
+    "R646",
+    "R647",
+    "R648",
+    "R649",
+    "R650",
+    "R651",
+    "R652",
+    "R653",
+    "R655",
+    "R656",
+    "R657",
+    "R658",
+    "R659",
+    "R660",
+    "R661",
+    "U41",
+    "U42"
+   ],
+   "multi_unit": {},
+   "blocks": [
+    {
+     "name": "CAN1 bus",
+     "refdes": [
+      "C270",
+      "C271",
+      "C272",
+      "C273",
+      "C274",
+      "C275",
+      "D21",
+      "FL1",
+      "J34",
+      "R644",
+      "R646",
+      "R647",
+      "R648",
+      "R649",
+      "R650",
+      "R651",
+      "R652",
+      "U41"
+     ],
+     "approx_region": [
+      0.18,
+      0.1,
+      0.8,
+      0.42
+     ]
+    },
+    {
+     "name": "CAN3 bus",
+     "refdes": [
+      "C276",
+      "C277",
+      "C278",
+      "C279",
+      "C280",
+      "C281",
+      "D22",
+      "FL2",
+      "J35",
+      "R653",
+      "R655",
+      "R656",
+      "R657",
+      "R658",
+      "R659",
+      "R660",
+      "R661",
+      "U42"
+     ],
+     "approx_region": [
+      0.18,
+      0.45,
+      0.8,
+      0.78
+     ]
+    }
+   ],
+   "refdes_pos": {
+    "C270": [
+     0.479,
+     0.169
+    ],
+    "C271": [
+     0.504,
+     0.17
+    ],
+    "C272": [
+     0.584,
+     0.17
+    ],
+    "C273": [
+     0.319,
+     0.199
+    ],
+    "C274": [
+     0.332,
+     0.264
+    ],
+    "C275": [
+     0.319,
+     0.335
+    ],
+    "C276": [
+     0.475,
+     0.519
+    ],
+    "C277": [
+     0.5,
+     0.52
+    ],
+    "C278": [
+     0.584,
+     0.52
+    ],
+    "C279": [
+     0.315,
+     0.549
+    ],
+    "C280": [
+     0.332,
+     0.614
+    ],
+    "C281": [
+     0.315,
+     0.685
+    ],
+    "D21": [
+     0.249,
+     0.383
+    ],
+    "D22": [
+     0.249,
+     0.733
+    ],
+    "FL1": [
+     0.423,
+     0.258
+    ],
+    "FL2": [
+     0.423,
+     0.608
+    ],
+    "J34": [
+     0.209,
+     0.284
+    ],
+    "J35": [
+     0.209,
+     0.633
+    ],
+    "R644": [
+     0.441,
+     0.158
+    ],
+    "R646": [
+     0.651,
+     0.187
+    ],
+    "R647": [
+     0.686,
+     0.211
+    ],
+    "R648": [
+     0.63,
+     0.223
+    ],
+    "R649": [
+     0.443,
+     0.229
+    ],
+    "R650": [
+     0.374,
+     0.24
+    ],
+    "R651": [
+     0.374,
+     0.282
+    ],
+    "R652": [
+     0.443,
+     0.312
+    ],
+    "R653": [
+     0.437,
+     0.507
+    ],
+    "R655": [
+     0.651,
+     0.537
+    ],
+    "R656": [
+     0.686,
+     0.561
+    ],
+    "R657": [
+     0.63,
+     0.573
+    ],
+    "R658": [
+     0.443,
+     0.578
+    ],
+    "R659": [
+     0.374,
+     0.59
+    ],
+    "R660": [
+     0.374,
+     0.632
+    ],
+    "R661": [
+     0.443,
+     0.662
+    ],
+    "U41": [
+     0.542,
+     0.235
+    ],
+    "U42": [
+     0.542,
+     0.584
+    ]
+   },
+   "no_pdf_position": [],
+   "local_net_count": 14,
+   "global_nets": [
+    "CAN1_RX",
+    "CAN1_TX",
+    "CAN3_RX",
+    "CAN3_TX",
+    "CAN_STBY"
+   ],
+   "power_nets": [
+    "5V_SYS",
+    "GND",
+    "SENSOR_3V3"
+   ],
+   "notes": ""
+  },
+  {
+   "index": 23,
+   "pdf_page": 23,
+   "name": "23_M2_Socket",
+   "file": "sheets/23_M2_Socket.kicad_sch",
+   "title": "M.2 SOCKET",
+   "builder": "A7",
+   "paper": "A3",
+   "text_only": false,
+   "part_count": 77,
+   "refdes": [
+    "BH1",
+    "C282",
+    "C283",
+    "C284",
+    "C285",
+    "C286",
+    "C287",
+    "C288",
+    "C289",
+    "C290",
+    "C291",
+    "C292",
+    "C524",
+    "C525",
+    "D23",
+    "D24",
+    "J36",
+    "J78",
+    "J79",
+    "J80",
+    "J81",
+    "J105",
+    "J108",
+    "L21",
+    "L33",
+    "R662",
+    "R663",
+    "R664",
+    "R665",
+    "R666",
+    "R667",
+    "R668",
+    "R669",
+    "R670",
+    "R671",
+    "R672",
+    "R673",
+    "R674",
+    "R675",
+    "R676",
+    "R677",
+    "R678",
+    "R679",
+    "R680",
+    "R681",
+    "R682",
+    "R683",
+    "R684",
+    "R685",
+    "R686",
+    "R687",
+    "R688",
+    "R689",
+    "R690",
+    "R691",
+    "R692",
+    "R694",
+    "R696",
+    "R697",
+    "R699",
+    "R701",
+    "R703",
+    "R705",
+    "R706",
+    "R1320",
+    "R1321",
+    "R1322",
+    "R1323",
+    "R1324",
+    "R2166",
+    "R2168",
+    "R2169",
+    "R2635",
+    "U43",
+    "U44",
+    "U126",
+    "Y3"
+   ],
+   "multi_unit": {},
+   "blocks": [
+    {
+     "name": "M.2 socket (Wi-Fi/BT module)",
+     "refdes": [
+      "C282",
+      "C283",
+      "C284",
+      "C285",
+      "C286",
+      "C287",
+      "C288",
+      "D23",
+      "D24",
+      "J36",
+      "L21",
+      "L33",
+      "R662",
+      "R663",
+      "R664",
+      "R665",
+      "R666",
+      "R667",
+      "R668",
+      "R669",
+      "R670",
+      "R671",
+      "R672",
+      "R673",
+      "R674",
+      "R675",
+      "R676",
+      "R677",
+      "R678",
+      "R679",
+      "R680",
+      "R681",
+      "R682",
+      "R683",
+      "R684",
+      "R685",
+      "R686",
+      "R687",
+      "R688",
+      "R689",
+      "R690",
+      "R691",
+      "R2166",
+      "R2168",
+      "R2169",
+      "R2635",
+      "Y3"
+     ],
+     "approx_region": [
+      0.0,
+      0.0,
+      1.0,
+      0.47
+     ]
+    },
+    {
+     "name": "I2C level shifter and M.2 option headers",
+     "refdes": [
+      "BH1",
+      "C524",
+      "C525",
+      "J108",
+      "R692",
+      "R694",
+      "R1320",
+      "R1321",
+      "R1322",
+      "R1323",
+      "R1324",
+      "U126"
+     ],
+     "approx_region": [
+      0.0,
+      0.47,
+      1.0,
+      0.63
+     ]
+    },
+    {
+     "name": "UART/PCM 1.8V-3.3V level translators",
+     "refdes": [
+      "C289",
+      "C290",
+      "C291",
+      "C292",
+      "J78",
+      "J79",
+      "J80",
+      "J81",
+      "J105",
+      "R696",
+      "R697",
+      "R699",
+      "R701",
+      "R703",
+      "R705",
+      "R706",
+      "U43",
+      "U44"
+     ],
+     "approx_region": [
+      0.0,
+      0.63,
+      1.0,
+      1.0
+     ]
+    }
+   ],
+   "refdes_pos": {
+    "BH1": [
+     0.608,
+     0.472
+    ],
+    "C282": [
+     0.684,
+     0.116
+    ],
+    "C283": [
+     0.538,
+     0.187
+    ],
+    "C284": [
+     0.571,
+     0.187
+    ],
+    "C285": [
+     0.588,
+     0.187
+    ],
+    "C286": [
+     0.684,
+     0.193
+    ],
+    "C287": [
+     0.554,
+     0.187
+    ],
+    "C288": [
+     0.856,
+     0.306
+    ],
+    "C289": [
+     0.24,
+     0.662
+    ],
+    "C290": [
+     0.32,
+     0.662
+    ],
+    "C291": [
+     0.525,
+     0.667
+    ],
+    "C292": [
+     0.605,
+     0.667
+    ],
+    "C524": [
+     0.301,
+     0.489
+    ],
+    "C525": [
+     0.251,
+     0.489
+    ],
+    "D23": [
+     0.791,
+     0.199
+    ],
+    "D24": [
+     0.812,
+     0.199
+    ],
+    "J36": [
+     0.415,
+     0.175
+    ],
+    "J78": [
+     0.39,
+     0.706
+    ],
+    "J79": [
+     0.39,
+     0.746
+    ],
+    "J80": [
+     0.717,
+     0.718
+    ],
+    "J81": [
+     0.717,
+     0.746
+    ],
+    "J105": [
+     0.718,
+     0.694
+    ],
+    "J108": [
+     0.784,
+     0.487
+    ],
+    "L21": [
+     0.549,
+     0.353
+    ],
+    "L33": [
+     0.277,
+     0.092
+    ],
+    "R662": [
+     0.684,
+     0.086
+    ],
+    "R663": [
+     0.642,
+     0.104
+    ],
+    "R664": [
+     0.705,
+     0.104
+    ],
+    "R665": [
+     0.684,
+     0.169
+    ],
+    "R666": [
+     0.785,
+     0.158
+    ],
+    "R667": [
+     0.806,
+     0.158
+    ],
+    "R668": [
+     0.357,
+     0.187
+    ],
+    "R669": [
+     0.705,
+     0.187
+    ],
+    "R670": [
+     0.357,
+     0.193
+    ],
+    "R671": [
+     0.357,
+     0.199
+    ],
+    "R672": [
+     0.357,
+     0.205
+    ],
+    "R673": [
+     0.357,
+     0.211
+    ],
+    "R674": [
+     0.357,
+     0.217
+    ],
+    "R675": [
+     0.357,
+     0.223
+    ],
+    "R676": [
+     0.357,
+     0.229
+    ],
+    "R677": [
+     0.357,
+     0.246
+    ],
+    "R678": [
+     0.357,
+     0.252
+    ],
+    "R679": [
+     0.642,
+     0.187
+    ],
+    "R680": [
+     0.357,
+     0.258
+    ],
+    "R681": [
+     0.357,
+     0.264
+    ],
+    "R682": [
+     0.357,
+     0.27
+    ],
+    "R683": [
+     0.554,
+     0.276
+    ],
+    "R684": [
+     0.554,
+     0.282
+    ],
+    "R685": [
+     0.554,
+     0.288
+    ],
+    "R686": [
+     0.722,
+     0.288
+    ],
+    "R687": [
+     0.554,
+     0.294
+    ],
+    "R688": [
+     0.554,
+     0.312
+    ],
+    "R689": [
+     0.554,
+     0.317
+    ],
+    "R690": [
+     0.592,
+     0.353
+    ],
+    "R691": [
+     0.592,
+     0.365
+    ],
+    "R692": [
+     0.32,
+     0.501
+    ],
+    "R694": [
+     0.337,
+     0.501
+    ],
+    "R696": [
+     0.609,
+     0.709
+    ],
+    "R697": [
+     0.609,
+     0.715
+    ],
+    "R699": [
+     0.609,
+     0.721
+    ],
+    "R701": [
+     0.517,
+     0.727
+    ],
+    "R703": [
+     0.517,
+     0.733
+    ],
+    "R705": [
+     0.232,
+     0.75
+    ],
+    "R706": [
+     0.517,
+     0.756
+    ],
+    "R1320": [
+     0.316,
+     0.573
+    ],
+    "R1321": [
+     0.166,
+     0.531
+    ],
+    "R1322": [
+     0.166,
+     0.543
+    ],
+    "R1323": [
+     0.212,
+     0.507
+    ],
+    "R1324": [
+     0.233,
+     0.507
+    ],
+    "R2166": [
+     0.785,
+     0.454
+    ],
+    "R2168": [
+     0.785,
+     0.46
+    ],
+    "R2169": [
+     0.785,
+     0.466
+    ],
+    "R2635": [
+     0.785,
+     0.448
+    ],
+    "U43": [
+     0.293,
+     0.673
+    ],
+    "U44": [
+     0.578,
+     0.679
+    ],
+    "U126": [
+     0.283,
+     0.513
+    ],
+    "Y3": [
+     0.79,
+     0.28
+    ]
+   },
+   "no_pdf_position": [],
+   "local_net_count": 68,
+   "global_nets": [
+    "BT_DEV_WAKE",
+    "BT_PCM_BCLK",
+    "BT_PCM_RXD",
+    "BT_PCM_SYNC",
+    "BT_PCM_TXD",
+    "BT_RST#",
+    "BT_UART10_CTS",
+    "BT_UART10_RTS",
+    "BT_UART10_RXD",
+    "BT_UART10_TXD",
+    "BT_WAKE_B_3V3",
+    "LPI2C2_SCL",
+    "LPI2C2_SDA",
+    "LPSPI6_CLK",
+    "LPSPI6_CS",
+    "LPSPI6_SDI",
+    "LPSPI6_SDO",
+    "OTG2_DN",
+    "OTG2_DP",
+    "WIFI_RST_B",
+    "WIFI_SDIO_CLK",
+    "WIFI_SDIO_CMD",
+    "WIFI_SDIO_D0",
+    "WIFI_SDIO_D1",
+    "WIFI_SDIO_D2",
+    "WIFI_SDIO_D3",
+    "WIFI_WAKE_B_3V3",
+    "WL_DEV_WAKE",
+    "WL_RST#"
+   ],
+   "power_nets": [
+    "GND",
+    "SENSOR_3V3",
+    "VDD_1V8",
+    "WL_3V3"
+   ],
+   "notes": ""
+  },
+  {
+   "index": 24,
+   "pdf_page": 24,
+   "name": "24_Boot",
+   "file": "sheets/24_Boot.kicad_sch",
+   "title": "Boot",
+   "builder": "A7",
+   "paper": "A3",
+   "text_only": false,
+   "part_count": 50,
+   "refdes": [
+    "C562",
+    "C563",
+    "C565",
+    "C567",
+    "C569",
+    "C571",
+    "C573",
+    "C574",
+    "C575",
+    "C576",
+    "C577",
+    "C578",
+    "J88",
+    "J89",
+    "J90",
+    "J91",
+    "J92",
+    "J93",
+    "J94",
+    "J102",
+    "J103",
+    "J104",
+    "R707",
+    "R708",
+    "R709",
+    "R710",
+    "R711",
+    "R712",
+    "R1314",
+    "R1315",
+    "R1316",
+    "R1900",
+    "R2090",
+    "R2098",
+    "R2099",
+    "R2100",
+    "R2101",
+    "R2102",
+    "R2103",
+    "R2104",
+    "R2107",
+    "R2109",
+    "R2111",
+    "R2113",
+    "SW5",
+    "U356",
+    "U361",
+    "U362",
+    "U365",
+    "U366"
+   ],
+   "multi_unit": {
+    "U361": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "blocks": [
+    {
+     "name": "External boot switch",
+     "refdes": [
+      "R707",
+      "R708",
+      "R709",
+      "R710",
+      "R711",
+      "R712",
+      "R1314",
+      "R1315",
+      "R1316"
+     ],
+     "approx_region": [
+      0.12,
+      0.05,
+      0.85,
+      0.34
+     ]
+    },
+    {
+     "name": "System reset logic",
+     "refdes": [
+      "C562",
+      "C563",
+      "C565",
+      "C567",
+      "C569",
+      "C571",
+      "C573",
+      "C577",
+      "C578",
+      "J88",
+      "J89",
+      "J90",
+      "J91",
+      "J92",
+      "J93",
+      "J94",
+      "R1900",
+      "R2090",
+      "R2098",
+      "R2099",
+      "R2100",
+      "R2101",
+      "R2102",
+      "R2103",
+      "R2104",
+      "R2113",
+      "U356",
+      "U361A",
+      "U361B",
+      "U361C",
+      "U361D",
+      "U361E",
+      "U361F"
+     ],
+     "approx_region": [
+      0.12,
+      0.34,
+      0.85,
+      0.69
+     ]
+    },
+    {
+     "name": "ISP control for factory automation",
+     "refdes": [
+      "C574",
+      "C575",
+      "C576",
+      "J102",
+      "J103",
+      "J104",
+      "R2107",
+      "R2109",
+      "R2111",
+      "SW5",
+      "U362",
+      "U365",
+      "U366"
+     ],
+     "approx_region": [
+      0.12,
+      0.69,
+      0.85,
+      0.93
+     ]
+    }
+   ],
+   "refdes_pos": {
+    "C562": [
+     0.228,
+     0.531
+    ],
+    "C563": [
+     0.278,
+     0.489
+    ],
+    "C565": [
+     0.228,
+     0.638
+    ],
+    "C567": [
+     0.412,
+     0.531
+    ],
+    "C569": [
+     0.412,
+     0.644
+    ],
+    "C571": [
+     0.6,
+     0.531
+    ],
+    "C573": [
+     0.6,
+     0.632
+    ],
+    "C574": [
+     0.337,
+     0.762
+    ],
+    "C575": [
+     0.337,
+     0.851
+    ],
+    "C576": [
+     0.58,
+     0.804
+    ],
+    "C577": [
+     0.441,
+     0.412
+    ],
+    "C578": [
+     0.316,
+     0.436
+    ],
+    "J88": [
+     0.294,
+     0.64
+    ],
+    "J89": [
+     0.478,
+     0.645
+    ],
+    "J90": [
+     0.294,
+     0.533
+    ],
+    "J91": [
+     0.478,
+     0.533
+    ],
+    "J92": [
+     0.478,
+     0.42
+    ],
+    "J93": [
+     0.671,
+     0.533
+    ],
+    "J94": [
+     0.671,
+     0.633
+    ],
+    "J102": [
+     0.362,
+     0.806
+    ],
+    "J103": [
+     0.362,
+     0.894
+    ],
+    "J104": [
+     0.605,
+     0.847
+    ],
+    "R707": [
+     0.186,
+     0.246
+    ],
+    "R708": [
+     0.383,
+     0.246
+    ],
+    "R709": [
+     0.186,
+     0.252
+    ],
+    "R710": [
+     0.383,
+     0.252
+    ],
+    "R711": [
+     0.186,
+     0.258
+    ],
+    "R712": [
+     0.383,
+     0.258
+    ],
+    "R1314": [
+     0.324,
+     0.133
+    ],
+    "R1315": [
+     0.328,
+     0.133
+    ],
+    "R1316": [
+     0.332,
+     0.133
+    ],
+    "R1900": [
+     0.363,
+     0.406
+    ],
+    "R2090": [
+     0.442,
+     0.389
+    ],
+    "R2098": [
+     0.229,
+     0.495
+    ],
+    "R2099": [
+     0.229,
+     0.602
+    ],
+    "R2100": [
+     0.413,
+     0.495
+    ],
+    "R2101": [
+     0.413,
+     0.608
+    ],
+    "R2102": [
+     0.493,
+     0.501
+    ],
+    "R2103": [
+     0.694,
+     0.501
+    ],
+    "R2104": [
+     0.601,
+     0.602
+    ],
+    "R2107": [
+     0.266,
+     0.768
+    ],
+    "R2109": [
+     0.266,
+     0.857
+    ],
+    "R2111": [
+     0.509,
+     0.81
+    ],
+    "R2113": [
+     0.274,
+     0.407
+    ],
+    "SW5": [
+     0.57,
+     0.725
+    ],
+    "U356": [
+     0.328,
+     0.418
+    ],
+    "U361A": [
+     0.256,
+     0.508
+    ],
+    "U361B": [
+     0.256,
+     0.615
+    ],
+    "U361C": [
+     0.441,
+     0.508
+    ],
+    "U361D": [
+     0.441,
+     0.621
+    ],
+    "U361E": [
+     0.625,
+     0.508
+    ],
+    "U361F": [
+     0.625,
+     0.609
+    ],
+    "U362": [
+     0.282,
+     0.771
+    ],
+    "U365": [
+     0.282,
+     0.86
+    ],
+    "U366": [
+     0.525,
+     0.813
+    ]
+   },
+   "no_pdf_position": [],
+   "local_net_count": 17,
+   "global_nets": [
+    "DBGIF_ISP1_CTRL",
+    "DBGIF_ISP2_CTRL",
+    "DBGIF_ISP3_CTRL",
+    "EWM_OUT_B",
+    "FLASH_RST",
+    "GPIO_AON_00",
+    "GPIO_AON_01",
+    "GPIO_AON_02",
+    "OCT_FLASH_RST_B",
+    "POR_CTL",
+    "POR_PIN_RST_B",
+    "RST_TGTMCU_B",
+    "TRG_RST"
+   ],
+   "power_nets": [
+    "FLASH_VCC",
+    "GND",
+    "P3V3_SDA",
+    "SENSOR_3V3",
+    "VDD_1V8",
+    "VDD_BBSM_3V3",
+    "V_TGTMCU"
+   ],
+   "notes": ""
+  },
+  {
+   "index": 25,
+   "pdf_page": 25,
+   "name": "25_MCU_Link",
+   "file": "sheets/25_MCU_Link.kicad_sch",
+   "title": "MCU-Link",
+   "builder": "A7",
+   "paper": "A2",
+   "text_only": false,
+   "part_count": 135,
+   "refdes": [
+    "C323",
+    "C324",
+    "C326",
+    "C338",
+    "C346",
+    "C347",
+    "C348",
+    "C349",
+    "C350",
+    "C351",
+    "C352",
+    "C353",
+    "C354",
+    "C355",
+    "C356",
+    "C358",
+    "C359",
+    "C360",
+    "C365",
+    "C370",
+    "C371",
+    "C372",
+    "C373",
+    "C385",
+    "C386",
+    "C387",
+    "C388",
+    "C389",
+    "C390",
+    "C391",
+    "C392",
+    "C393",
+    "C394",
+    "C395",
+    "C397",
+    "C398",
+    "D29",
+    "D30",
+    "D39",
+    "J53",
+    "J56",
+    "JP2",
+    "JP3",
+    "JP4",
+    "JP5",
+    "JP6",
+    "JP7",
+    "L23",
+    "L24",
+    "L25",
+    "Q15",
+    "R808",
+    "R809",
+    "R811",
+    "R812",
+    "R813",
+    "R814",
+    "R815",
+    "R816",
+    "R817",
+    "R818",
+    "R821",
+    "R822",
+    "R823",
+    "R824",
+    "R825",
+    "R826",
+    "R827",
+    "R828",
+    "R829",
+    "R830",
+    "R831",
+    "R832",
+    "R833",
+    "R834",
+    "R835",
+    "R836",
+    "R837",
+    "R838",
+    "R839",
+    "R840",
+    "R841",
+    "R842",
+    "R844",
+    "R845",
+    "R846",
+    "R847",
+    "R848",
+    "R849",
+    "R850",
+    "R851",
+    "R852",
+    "R853",
+    "R854",
+    "R861",
+    "R862",
+    "R863",
+    "R864",
+    "R865",
+    "R866",
+    "R901",
+    "R902",
+    "R903",
+    "R1074",
+    "R1075",
+    "R1076",
+    "R1077",
+    "R1078",
+    "R1088",
+    "SW6",
+    "TP45",
+    "TP46",
+    "TP47",
+    "TP48",
+    "TP53",
+    "TP54",
+    "TP55",
+    "TP56",
+    "TP57",
+    "TP58",
+    "TP59",
+    "TP60",
+    "TP61",
+    "TP62",
+    "U51",
+    "U52",
+    "U55",
+    "U56",
+    "U57",
+    "U58",
+    "U59",
+    "U60",
+    "U61",
+    "U62",
+    "Y4"
+   ],
+   "multi_unit": {
+    "U55": [
+     1,
+     2,
+     3
+    ]
+   },
+   "blocks": [
+    {
+     "name": "MCU-Link power and USB",
+     "refdes": [
+      "C323",
+      "C324",
+      "C326",
+      "C346",
+      "C347",
+      "C348",
+      "C349",
+      "C350",
+      "C351",
+      "C352",
+      "C353",
+      "C354",
+      "C355",
+      "C356",
+      "C370",
+      "C371",
+      "C372",
+      "C373",
+      "L23",
+      "R808",
+      "R809",
+      "R844",
+      "R845",
+      "SW6",
+      "U55A",
+      "U62",
+      "Y4"
+     ],
+     "approx_region": [
+      0.0,
+      0.0,
+      0.42,
+      0.33
+     ]
+    },
+    {
+     "name": "MCU-Link micro USB",
+     "refdes": [
+      "C338",
+      "C358",
+      "J53",
+      "L24",
+      "L25",
+      "R811",
+      "R812",
+      "R813",
+      "R850",
+      "U51",
+      "U52",
+      "U55B"
+     ],
+     "approx_region": [
+      0.0,
+      0.33,
+      0.42,
+      0.55
+     ]
+    },
+    {
+     "name": "MCU-Link supplies and status LEDs",
+     "refdes": [
+      "C359",
+      "C360",
+      "C365",
+      "D29",
+      "D30",
+      "D39",
+      "R814",
+      "R815",
+      "R816",
+      "R817",
+      "R818",
+      "R853",
+      "R854",
+      "R1088"
+     ],
+     "approx_region": [
+      0.0,
+      0.55,
+      0.42,
+      1.0
+     ]
+    },
+    {
+     "name": "MCU-Link MCU and ISP enable",
+     "refdes": [
+      "C385",
+      "C393",
+      "C394",
+      "JP3",
+      "JP7",
+      "R821",
+      "R822",
+      "R851",
+      "TP45",
+      "TP46",
+      "TP47",
+      "TP48",
+      "TP53",
+      "TP54",
+      "TP55",
+      "TP56",
+      "TP57",
+      "TP58",
+      "TP59",
+      "TP60",
+      "TP61",
+      "TP62",
+      "U55C",
+      "U58"
+     ],
+     "approx_region": [
+      0.42,
+      0.0,
+      0.75,
+      0.33
+     ]
+    },
+    {
+     "name": "Debug interface (buffers/switches)",
+     "refdes": [
+      "C386",
+      "C387",
+      "C388",
+      "C389",
+      "C390",
+      "C391",
+      "C392",
+      "C395",
+      "J56",
+      "JP5",
+      "JP6",
+      "R831",
+      "R832",
+      "R833",
+      "R834",
+      "R835",
+      "R836",
+      "R837",
+      "R838",
+      "R839",
+      "R840",
+      "R841",
+      "R842",
+      "R852",
+      "R901",
+      "R902",
+      "R903",
+      "U56",
+      "U57",
+      "U59",
+      "U60"
+     ],
+     "approx_region": [
+      0.42,
+      0.33,
+      0.75,
+      1.0
+     ]
+    },
+    {
+     "name": "HW version straps",
+     "refdes": [
+      "JP2",
+      "JP4",
+      "R823",
+      "R824",
+      "R825",
+      "R826",
+      "R827",
+      "R828",
+      "R829",
+      "R830",
+      "R861",
+      "R862",
+      "R863",
+      "R864",
+      "R865",
+      "R866"
+     ],
+     "approx_region": [
+      0.75,
+      0.0,
+      1.0,
+      0.45
+     ]
+    },
+    {
+     "name": "Target UART/SWD level shift and misc",
+     "refdes": [
+      "C397",
+      "C398",
+      "Q15",
+      "R846",
+      "R847",
+      "R848",
+      "R849",
+      "R1074",
+      "R1075",
+      "R1076",
+      "R1077",
+      "R1078",
+      "U61"
+     ],
+     "approx_region": [
+      0.75,
+      0.45,
+      1.0,
+      1.0
+     ]
+    }
+   ],
+   "refdes_pos": {
+    "C323": [
+     0.109,
+     0.165
+    ],
+    "C324": [
+     0.109,
+     0.205
+    ],
+    "C326": [
+     0.293,
+     0.101
+    ],
+    "C338": [
+     0.174,
+     0.381
+    ],
+    "C346": [
+     0.177,
+     0.093
+    ],
+    "C347": [
+     0.163,
+     0.093
+    ],
+    "C348": [
+     0.149,
+     0.093
+    ],
+    "C349": [
+     0.135,
+     0.093
+    ],
+    "C350": [
+     0.177,
+     0.129
+    ],
+    "C351": [
+     0.177,
+     0.157
+    ],
+    "C352": [
+     0.281,
+     0.177
+    ],
+    "C353": [
+     0.318,
+     0.145
+    ],
+    "C354": [
+     0.332,
+     0.145
+    ],
+    "C355": [
+     0.307,
+     0.161
+    ],
+    "C356": [
+     0.293,
+     0.161
+    ],
+    "C358": [
+     0.304,
+     0.377
+    ],
+    "C359": [
+     0.205,
+     0.557
+    ],
+    "C360": [
+     0.191,
+     0.557
+    ],
+    "C365": [
+     0.287,
+     0.557
+    ],
+    "C370": [
+     0.219,
+     0.325
+    ],
+    "C371": [
+     0.304,
+     0.325
+    ],
+    "C372": [
+     0.205,
+     0.325
+    ],
+    "C373": [
+     0.289,
+     0.325
+    ],
+    "C385": [
+     0.451,
+     0.317
+    ],
+    "C386": [
+     0.442,
+     0.389
+    ],
+    "C387": [
+     0.504,
+     0.393
+    ],
+    "C388": [
+     0.442,
+     0.481
+    ],
+    "C389": [
+     0.504,
+     0.481
+    ],
+    "C390": [
+     0.442,
+     0.557
+    ],
+    "C391": [
+     0.504,
+     0.561
+    ],
+    "C392": [
+     0.501,
+     0.696
+    ],
+    "C393": [
+     0.51,
+     0.309
+    ],
+    "C394": [
+     0.524,
+     0.309
+    ],
+    "C395": [
+     0.634,
+     0.385
+    ],
+    "C397": [
+     0.837,
+     0.557
+    ],
+    "C398": [
+     0.808,
+     0.557
+    ],
+    "D29": [
+     0.168,
+     0.697
+    ],
+    "D30": [
+     0.168,
+     0.737
+    ],
+    "D39": [
+     0.171,
+     0.714
+    ],
+    "J53": [
+     0.11,
+     0.442
+    ],
+    "J56": [
+     0.66,
+     0.613
+    ],
+    "JP2": [
+     0.951,
+     0.295
+    ],
+    "JP3": [
+     0.464,
+     0.247
+    ],
+    "JP4": [
+     0.951,
+     0.359
+    ],
+    "JP5": [
+     0.619,
+     0.543
+    ],
+    "JP6": [
+     0.71,
+     0.379
+    ],
+    "JP7": [
+     0.509,
+     0.125
+    ],
+    "L23": [
+     0.266,
+     0.165
+    ],
+    "L24": [
+     0.148,
+     0.367
+    ],
+    "L25": [
+     0.113,
+     0.447
+    ],
+    "Q15": [
+     0.857,
+     0.64
+    ],
+    "R808": [
+     0.294,
+     0.077
+    ],
+    "R809": [
+     0.304,
+     0.089
+    ],
+    "R811": [
+     0.233,
+     0.381
+    ],
+    "R812": [
+     0.245,
+     0.413
+    ],
+    "R813": [
+     0.245,
+     0.417
+    ],
+    "R814": [
+     0.174,
+     0.565
+    ],
+    "R815": [
+     0.274,
+     0.577
+    ],
+    "R816": [
+     0.166,
+     0.596
+    ],
+    "R817": [
+     0.188,
+     0.605
+    ],
+    "R818": [
+     0.166,
+     0.632
+    ],
+    "R821": [
+     0.496,
+     0.117
+    ],
+    "R822": [
+     0.612,
+     0.085
+    ],
+    "R823": [
+     0.806,
+     0.353
+    ],
+    "R824": [
+     0.82,
+     0.353
+    ],
+    "R825": [
+     0.834,
+     0.353
+    ],
+    "R826": [
+     0.849,
+     0.353
+    ],
+    "R827": [
+     0.863,
+     0.353
+    ],
+    "R828": [
+     0.877,
+     0.353
+    ],
+    "R829": [
+     0.93,
+     0.285
+    ],
+    "R830": [
+     0.93,
+     0.349
+    ],
+    "R831": [
+     0.518,
+     0.339
+    ],
+    "R832": [
+     0.518,
+     0.349
+    ],
+    "R833": [
+     0.538,
+     0.419
+    ],
+    "R834": [
+     0.538,
+     0.507
+    ],
+    "R835": [
+     0.538,
+     0.587
+    ],
+    "R836": [
+     0.451,
+     0.433
+    ],
+    "R837": [
+     0.451,
+     0.601
+    ],
+    "R838": [
+     0.515,
+     0.668
+    ],
+    "R839": [
+     0.515,
+     0.7
+    ],
+    "R840": [
+     0.674,
+     0.692
+    ],
+    "R841": [
+     0.674,
+     0.688
+    ],
+    "R842": [
+     0.648,
+     0.389
+    ],
+    "R844": [
+     0.132,
+     0.125
+    ],
+    "R845": [
+     0.132,
+     0.153
+    ],
+    "R846": [
+     0.789,
+     0.581
+    ],
+    "R847": [
+     0.789,
+     0.585
+    ],
+    "R848": [
+     0.873,
+     0.581
+    ],
+    "R849": [
+     0.885,
+     0.601
+    ],
+    "R850": [
+     0.211,
+     0.367
+    ],
+    "R851": [
+     0.503,
+     0.241
+    ],
+    "R852": [
+     0.462,
+     0.74
+    ],
+    "R853": [
+     0.143,
+     0.699
+    ],
+    "R854": [
+     0.143,
+     0.739
+    ],
+    "R861": [
+     0.837,
+     0.285
+    ],
+    "R862": [
+     0.88,
+     0.285
+    ],
+    "R863": [
+     0.865,
+     0.285
+    ],
+    "R864": [
+     0.851,
+     0.285
+    ],
+    "R865": [
+     0.809,
+     0.285
+    ],
+    "R866": [
+     0.823,
+     0.285
+    ],
+    "R901": [
+     0.523,
+     0.485
+    ],
+    "R902": [
+     0.523,
+     0.565
+    ],
+    "R903": [
+     0.523,
+     0.397
+    ],
+    "R1074": [
+     0.79,
+     0.589
+    ],
+    "R1075": [
+     0.79,
+     0.592
+    ],
+    "R1076": [
+     0.874,
+     0.585
+    ],
+    "R1077": [
+     0.874,
+     0.589
+    ],
+    "R1078": [
+     0.874,
+     0.592
+    ],
+    "R1088": [
+     0.144,
+     0.719
+    ],
+    "SW6": [
+     0.323,
+     0.081
+    ],
+    "TP45": [
+     0.63,
+     0.135
+    ],
+    "TP46": [
+     0.63,
+     0.147
+    ],
+    "TP47": [
+     0.63,
+     0.151
+    ],
+    "TP48": [
+     0.63,
+     0.155
+    ],
+    "TP53": [
+     0.582,
+     0.253
+    ],
+    "TP54": [
+     0.582,
+     0.257
+    ],
+    "TP55": [
+     0.582,
+     0.261
+    ],
+    "TP56": [
+     0.582,
+     0.265
+    ],
+    "TP57": [
+     0.582,
+     0.233
+    ],
+    "TP58": [
+     0.582,
+     0.237
+    ],
+    "TP59": [
+     0.582,
+     0.241
+    ],
+    "TP60": [
+     0.582,
+     0.245
+    ],
+    "TP61": [
+     0.582,
+     0.249
+    ],
+    "TP62": [
+     0.582,
+     0.269
+    ],
+    "U51": [
+     0.159,
+     0.435
+    ],
+    "U52": [
+     0.227,
+     0.543
+    ],
+    "U55A": [
+     0.205,
+     0.085
+    ],
+    "U55B": [
+     0.354,
+     0.381
+    ],
+    "U55C": [
+     0.547,
+     0.077
+    ],
+    "U56": [
+     0.463,
+     0.491
+    ],
+    "U57": [
+     0.463,
+     0.571
+    ],
+    "U58": [
+     0.484,
+     0.329
+    ],
+    "U59": [
+     0.463,
+     0.403
+    ],
+    "U60": [
+     0.684,
+     0.393
+    ],
+    "U61": [
+     0.833,
+     0.572
+    ],
+    "U62": [
+     0.238,
+     0.305
+    ],
+    "Y4": [
+     0.114,
+     0.185
+    ]
+   },
+   "no_pdf_position": [],
+   "local_net_count": 83,
+   "global_nets": [
+    "DBGIF_ISP1_CTRL",
+    "DBGIF_ISP2_CTRL",
+    "DBGIF_ISP3_CTRL",
+    "JTAG_TCK",
+    "JTAG_TDO",
+    "JTAG_TMS",
+    "LPUART12_RXD",
+    "LPUART12_TXD",
+    "LPUART1_RXD",
+    "LPUART1_TXD",
+    "TRG_RST"
+   ],
+   "power_nets": [
+    "5V_SDA_PSW",
+    "GND",
+    "P3V3_SDA",
+    "P5V_SDA",
+    "SENSOR_3V3",
+    "VREF",
+    "V_TGTMCU"
+   ],
+   "notes": ""
+  },
+  {
+   "index": 26,
+   "pdf_page": 26,
+   "name": "26_Interface_JTAG",
+   "file": "sheets/26_Interface_JTAG.kicad_sch",
+   "title": "Interface/JTAG",
+   "builder": "A7",
+   "paper": "A3",
+   "text_only": false,
+   "part_count": 86,
+   "refdes": [
+    "C293",
+    "C294",
+    "C295",
+    "D25",
+    "D26",
+    "D27",
+    "J37",
+    "J39",
+    "J41",
+    "J44",
+    "J45",
+    "J46",
+    "J69",
+    "R713",
+    "R714",
+    "R715",
+    "R716",
+    "R717",
+    "R718",
+    "R719",
+    "R720",
+    "R721",
+    "R722",
+    "R723",
+    "R724",
+    "R725",
+    "R726",
+    "R727",
+    "R728",
+    "R729",
+    "R730",
+    "R731",
+    "R732",
+    "R733",
+    "R734",
+    "R735",
+    "R736",
+    "R737",
+    "R738",
+    "R746",
+    "R747",
+    "R748",
+    "R749",
+    "R750",
+    "R751",
+    "R752",
+    "R753",
+    "R755",
+    "R756",
+    "R757",
+    "R758",
+    "R759",
+    "R760",
+    "R761",
+    "R762",
+    "R763",
+    "R764",
+    "R765",
+    "R766",
+    "R767",
+    "R869",
+    "R870",
+    "R871",
+    "R872",
+    "R873",
+    "R874",
+    "R1049",
+    "R1051",
+    "R1054",
+    "R1055",
+    "R1056",
+    "R1057",
+    "R1058",
+    "R1059",
+    "R1061",
+    "R1062",
+    "R1063",
+    "R1064",
+    "R1065",
+    "R1066",
+    "R1067",
+    "R1068",
+    "R1069",
+    "R1071",
+    "R1072",
+    "R1073"
+   ],
+   "multi_unit": {},
+   "blocks": [
+    {
+     "name": "JTAG (SWD)",
+     "refdes": [
+      "D25",
+      "D26",
+      "J37",
+      "R713",
+      "R714",
+      "R715",
+      "R716",
+      "R717",
+      "R718",
+      "R719",
+      "R720",
+      "R721"
+     ],
+     "approx_region": [
+      0.09,
+      0.05,
+      0.48,
+      0.35
+     ]
+    },
+    {
+     "name": "FlexIO header",
+     "refdes": [
+      "J69",
+      "R1054",
+      "R1055",
+      "R1056",
+      "R1057",
+      "R1058",
+      "R1059",
+      "R1061",
+      "R1062",
+      "R1063",
+      "R1064",
+      "R1065",
+      "R1066",
+      "R1067",
+      "R1068",
+      "R1069",
+      "R1071",
+      "R1072",
+      "R1073"
+     ],
+     "approx_region": [
+      0.49,
+      0.05,
+      0.88,
+      0.35
+     ]
+    },
+    {
+     "name": "Arduino & MC interface",
+     "refdes": [
+      "C293",
+      "C294",
+      "C295",
+      "D27",
+      "J39",
+      "J41",
+      "J44",
+      "J45",
+      "J46",
+      "R722",
+      "R723",
+      "R724",
+      "R725",
+      "R726",
+      "R727",
+      "R728",
+      "R729",
+      "R730",
+      "R731",
+      "R732",
+      "R733",
+      "R734",
+      "R735",
+      "R736",
+      "R737",
+      "R738",
+      "R746",
+      "R747",
+      "R748",
+      "R749",
+      "R750",
+      "R751",
+      "R752",
+      "R753",
+      "R755",
+      "R756",
+      "R757",
+      "R758",
+      "R759",
+      "R760",
+      "R761",
+      "R762",
+      "R763",
+      "R764",
+      "R765",
+      "R766",
+      "R767",
+      "R869",
+      "R870",
+      "R871",
+      "R872",
+      "R873",
+      "R874",
+      "R1049",
+      "R1051"
+     ],
+     "approx_region": [
+      0.09,
+      0.39,
+      0.88,
+      0.8
+     ]
+    }
+   ],
+   "refdes_pos": {
+    "C293": [
+     0.395,
+     0.626
+    ],
+    "C294": [
+     0.395,
+     0.662
+    ],
+    "C295": [
+     0.395,
+     0.697
+    ],
+    "D25": [
+     0.254,
+     0.14
+    ],
+    "D26": [
+     0.214,
+     0.291
+    ],
+    "D27": [
+     0.746,
+     0.667
+    ],
+    "J37": [
+     0.385,
+     0.193
+    ],
+    "J39": [
+     0.308,
+     0.489
+    ],
+    "J41": [
+     0.666,
+     0.55
+    ],
+    "J44": [
+     0.308,
+     0.671
+    ],
+    "J45": [
+     0.679,
+     0.737
+    ],
+    "J46": [
+     0.763,
+     0.754
+    ],
+    "J69": [
+     0.679,
+     0.197
+    ],
+    "R713": [
+     0.231,
+     0.176
+    ],
+    "R714": [
+     0.253,
+     0.175
+    ],
+    "R715": [
+     0.278,
+     0.175
+    ],
+    "R716": [
+     0.299,
+     0.175
+    ],
+    "R717": [
+     0.32,
+     0.175
+    ],
+    "R718": [
+     0.34,
+     0.175
+    ],
+    "R719": [
+     0.311,
+     0.271
+    ],
+    "R720": [
+     0.327,
+     0.271
+    ],
+    "R721": [
+     0.344,
+     0.271
+    ],
+    "R722": [
+     0.231,
+     0.495
+    ],
+    "R723": [
+     0.231,
+     0.501
+    ],
+    "R724": [
+     0.73,
+     0.507
+    ],
+    "R725": [
+     0.231,
+     0.507
+    ],
+    "R726": [
+     0.73,
+     0.513
+    ],
+    "R727": [
+     0.231,
+     0.513
+    ],
+    "R728": [
+     0.374,
+     0.513
+    ],
+    "R729": [
+     0.73,
+     0.519
+    ],
+    "R730": [
+     0.231,
+     0.519
+    ],
+    "R731": [
+     0.73,
+     0.525
+    ],
+    "R732": [
+     0.231,
+     0.525
+    ],
+    "R733": [
+     0.73,
+     0.531
+    ],
+    "R734": [
+     0.231,
+     0.531
+    ],
+    "R735": [
+     0.401,
+     0.531
+    ],
+    "R736": [
+     0.73,
+     0.537
+    ],
+    "R737": [
+     0.231,
+     0.537
+    ],
+    "R738": [
+     0.374,
+     0.543
+    ],
+    "R746": [
+     0.38,
+     0.62
+    ],
+    "R747": [
+     0.429,
+     0.62
+    ],
+    "R748": [
+     0.38,
+     0.655
+    ],
+    "R749": [
+     0.429,
+     0.655
+    ],
+    "R750": [
+     0.211,
+     0.679
+    ],
+    "R751": [
+     0.211,
+     0.691
+    ],
+    "R752": [
+     0.211,
+     0.685
+    ],
+    "R753": [
+     0.38,
+     0.691
+    ],
+    "R755": [
+     0.211,
+     0.697
+    ],
+    "R756": [
+     0.211,
+     0.703
+    ],
+    "R757": [
+     0.211,
+     0.709
+    ],
+    "R758": [
+     0.211,
+     0.715
+    ],
+    "R759": [
+     0.211,
+     0.721
+    ],
+    "R760": [
+     0.429,
+     0.727
+    ],
+    "R761": [
+     0.6,
+     0.727
+    ],
+    "R762": [
+     0.621,
+     0.727
+    ],
+    "R763": [
+     0.596,
+     0.739
+    ],
+    "R764": [
+     0.429,
+     0.744
+    ],
+    "R765": [
+     0.6,
+     0.756
+    ],
+    "R766": [
+     0.621,
+     0.756
+    ],
+    "R767": [
+     0.596,
+     0.768
+    ],
+    "R869": [
+     0.626,
+     0.685
+    ],
+    "R870": [
+     0.626,
+     0.691
+    ],
+    "R871": [
+     0.626,
+     0.697
+    ],
+    "R872": [
+     0.626,
+     0.703
+    ],
+    "R873": [
+     0.626,
+     0.709
+    ],
+    "R874": [
+     0.626,
+     0.715
+    ],
+    "R1049": [
+     0.43,
+     0.608
+    ],
+    "R1051": [
+     0.43,
+     0.691
+    ],
+    "R1054": [
+     0.744,
+     0.217
+    ],
+    "R1055": [
+     0.744,
+     0.24
+    ],
+    "R1056": [
+     0.744,
+     0.211
+    ],
+    "R1057": [
+     0.744,
+     0.229
+    ],
+    "R1058": [
+     0.744,
+     0.235
+    ],
+    "R1059": [
+     0.744,
+     0.223
+    ],
+    "R1061": [
+     0.744,
+     0.252
+    ],
+    "R1062": [
+     0.744,
+     0.258
+    ],
+    "R1063": [
+     0.744,
+     0.246
+    ],
+    "R1064": [
+     0.614,
+     0.217
+    ],
+    "R1065": [
+     0.614,
+     0.24
+    ],
+    "R1066": [
+     0.614,
+     0.229
+    ],
+    "R1067": [
+     0.614,
+     0.211
+    ],
+    "R1068": [
+     0.614,
+     0.235
+    ],
+    "R1069": [
+     0.614,
+     0.223
+    ],
+    "R1071": [
+     0.614,
+     0.252
+    ],
+    "R1072": [
+     0.614,
+     0.258
+    ],
+    "R1073": [
+     0.614,
+     0.246
+    ]
+   },
+   "no_pdf_position": [],
+   "local_net_count": 68,
+   "global_nets": [
+    "GPIO_AD_00",
+    "GPIO_AD_01",
+    "GPIO_AD_02",
+    "GPIO_AD_03",
+    "GPIO_AD_04",
+    "GPIO_AD_05",
+    "GPIO_AD_06",
+    "GPIO_AD_07",
+    "GPIO_AD_08",
+    "GPIO_AD_09",
+    "GPIO_AD_10",
+    "GPIO_AD_11",
+    "GPIO_AD_12",
+    "GPIO_AD_13",
+    "GPIO_AD_14",
+    "GPIO_AD_15",
+    "GPIO_AD_16",
+    "GPIO_AD_17",
+    "GPIO_AD_18",
+    "GPIO_AD_19",
+    "GPIO_AD_21",
+    "GPIO_AD_22",
+    "GPIO_AD_30",
+    "GPIO_AD_33",
+    "GPIO_AD_34",
+    "GPIO_AD_35",
+    "GPIO_AON_08",
+    "GPIO_AON_09",
+    "GPIO_AON_15",
+    "GPIO_AON_16",
+    "GPIO_SD_B1_00",
+    "GPIO_SD_B1_01",
+    "GPIO_SD_B1_02",
+    "GPIO_SD_B1_03",
+    "JTAG_NTRST",
+    "JTAG_TCK",
+    "JTAG_TDI",
+    "JTAG_TDO",
+    "JTAG_TMS",
+    "POR_PIN_RST_B",
+    "RST_TGTMCU_B"
+   ],
+   "power_nets": [
+    "5V_SYS",
+    "GND",
+    "SENSOR_3V3"
+   ],
+   "notes": ""
+  },
+  {
+   "index": 27,
+   "pdf_page": 27,
+   "name": "27_Audio_Extension",
+   "file": "sheets/27_Audio_Extension.kicad_sch",
+   "title": "Audio Extension",
+   "builder": "A7",
+   "paper": "A3",
+   "text_only": false,
+   "part_count": 8,
+   "refdes": [
+    "C296",
+    "C297",
+    "C298",
+    "C299",
+    "C300",
+    "C301",
+    "J47",
+    "J48"
+   ],
+   "multi_unit": {},
+   "blocks": [
+    {
+     "name": "Audio main connector",
+     "refdes": [
+      "C296",
+      "C297",
+      "C298",
+      "C299",
+      "C300",
+      "C301",
+      "J47"
+     ],
+     "approx_region": [
+      0.25,
+      0.21,
+      0.71,
+      0.43
+     ]
+    },
+    {
+     "name": "Audio aux connector",
+     "refdes": [
+      "J48"
+     ],
+     "approx_region": [
+      0.25,
+      0.46,
+      0.71,
+      0.68
+     ]
+    }
+   ],
+   "refdes_pos": {
+    "C296": [
+     0.525,
+     0.282
+    ],
+    "C297": [
+     0.542,
+     0.282
+    ],
+    "C298": [
+     0.559,
+     0.317
+    ],
+    "C299": [
+     0.58,
+     0.317
+    ],
+    "C300": [
+     0.592,
+     0.359
+    ],
+    "C301": [
+     0.613,
+     0.359
+    ],
+    "J47": [
+     0.452,
+     0.315
+    ],
+    "J48": [
+     0.461,
+     0.576
+    ]
+   },
+   "no_pdf_position": [],
+   "local_net_count": 2,
+   "global_nets": [
+    "DC_GPIO1",
+    "DC_GPIO2",
+    "DC_I2S1_MCLK",
+    "DC_I2S1_RX_BCLK",
+    "DC_I2S1_RX_D0",
+    "DC_I2S1_RX_SYNC",
+    "DC_I2S1_TX_BCLK",
+    "DC_I2S1_TX_D0",
+    "DC_I2S1_TX_D1",
+    "DC_I2S1_TX_SYNC",
+    "DC_I2S4_MCLK",
+    "DC_I2S4_RX_BCLK",
+    "DC_I2S4_RX_D0",
+    "DC_I2S4_RX_SYNC",
+    "DC_I2S4_TX_BCLK",
+    "DC_I2S4_TX_D0",
+    "DC_I2S4_TX_SYNC",
+    "DC_INT",
+    "DC_RESET",
+    "I3C2_SCL",
+    "I3C2_SDA"
+   ],
+   "power_nets": [
+    "5V_SYS",
+    "GND",
+    "SENSOR_3V3",
+    "VDD_1V8"
+   ],
+   "notes": ""
+  },
+  {
+   "index": 28,
+   "pdf_page": 28,
+   "name": "28_SINC_I3C",
+   "file": "sheets/28_SINC_I3C.kicad_sch",
+   "title": "SINC&I3C",
+   "builder": "A7",
+   "paper": "A3",
+   "text_only": false,
+   "part_count": 34,
+   "refdes": [
+    "C303",
+    "C304",
+    "C305",
+    "C306",
+    "C307",
+    "C308",
+    "C309",
+    "C310",
+    "C311",
+    "C400",
+    "D28",
+    "J49",
+    "J50",
+    "L22",
+    "R768",
+    "R769",
+    "R770",
+    "R771",
+    "R772",
+    "R773",
+    "R774",
+    "R775",
+    "R776",
+    "R777",
+    "R778",
+    "R779",
+    "R780",
+    "R781",
+    "TP41",
+    "TP42",
+    "TP43",
+    "TP44",
+    "U45",
+    "U46"
+   ],
+   "multi_unit": {
+    "D28": [
+     1,
+     2
+    ]
+   },
+   "blocks": [
+    {
+     "name": "SINC ADC",
+     "refdes": [
+      "C303",
+      "C304",
+      "C305",
+      "C306",
+      "C307",
+      "C400",
+      "D28A",
+      "D28B",
+      "J49",
+      "L22",
+      "R768",
+      "R769",
+      "R770",
+      "TP41",
+      "U45"
+     ],
+     "approx_region": [
+      0.16,
+      0.08,
+      0.81,
+      0.39
+     ]
+    },
+    {
+     "name": "I3C gyro & accelerometer",
+     "refdes": [
+      "C308",
+      "C309",
+      "C310",
+      "C311",
+      "J50",
+      "R771",
+      "R772",
+      "R773",
+      "R774",
+      "R775",
+      "R776",
+      "R777",
+      "R778",
+      "R779",
+      "R780",
+      "R781",
+      "TP42",
+      "TP43",
+      "TP44",
+      "U46"
+     ],
+     "approx_region": [
+      0.16,
+      0.43,
+      0.81,
+      0.79
+     ]
+    }
+   ],
+   "refdes_pos": {
+    "C303": [
+     0.479,
+     0.205
+    ],
+    "C304": [
+     0.588,
+     0.217
+    ],
+    "C305": [
+     0.609,
+     0.211
+    ],
+    "C306": [
+     0.462,
+     0.276
+    ],
+    "C307": [
+     0.479,
+     0.276
+    ],
+    "C308": [
+     0.479,
+     0.501
+    ],
+    "C309": [
+     0.5,
+     0.501
+    ],
+    "C310": [
+     0.605,
+     0.507
+    ],
+    "C311": [
+     0.629,
+     0.507
+    ],
+    "C400": [
+     0.462,
+     0.199
+    ],
+    "D28A": [
+     0.337,
+     0.229
+    ],
+    "D28B": [
+     0.337,
+     0.282
+    ],
+    "J49": [
+     0.302,
+     0.27
+    ],
+    "J50": [
+     0.482,
+     0.721
+    ],
+    "L22": [
+     0.524,
+     0.169
+    ],
+    "R768": [
+     0.42,
+     0.252
+    ],
+    "R769": [
+     0.42,
+     0.258
+    ],
+    "R770": [
+     0.525,
+     0.312
+    ],
+    "R771": [
+     0.534,
+     0.484
+    ],
+    "R772": [
+     0.63,
+     0.484
+    ],
+    "R773": [
+     0.357,
+     0.537
+    ],
+    "R774": [
+     0.373,
+     0.537
+    ],
+    "R775": [
+     0.391,
+     0.537
+    ],
+    "R776": [
+     0.408,
+     0.537
+    ],
+    "R777": [
+     0.423,
+     0.537
+    ],
+    "R778": [
+     0.307,
+     0.59
+    ],
+    "R779": [
+     0.373,
+     0.644
+    ],
+    "R780": [
+     0.477,
+     0.638
+    ],
+    "R781": [
+     0.498,
+     0.638
+    ],
+    "TP41": [
+     0.59,
+     0.288
+    ],
+    "TP42": [
+     0.621,
+     0.57
+    ],
+    "TP43": [
+     0.634,
+     0.581
+    ],
+    "TP44": [
+     0.651,
+     0.593
+    ],
+    "U45": [
+     0.512,
+     0.229
+    ],
+    "U46": [
+     0.528,
+     0.543
+    ]
+   },
+   "no_pdf_position": [],
+   "local_net_count": 16,
+   "global_nets": [
+    "I3C2_PUR",
+    "I3C2_SCL",
+    "I3C2_SDA",
+    "SINC2_EMBIT",
+    "SINC2_EMCLK",
+    "SINC2_MOD_CLK"
+   ],
+   "power_nets": [
+    "5V_SYS",
+    "GND",
+    "SENSOR_3V3",
+    "SINC_AGND",
+    "SINC_VDDA_5V",
+    "VCC_I3C"
+   ],
+   "notes": ""
+  },
+  {
+   "index": 29,
+   "pdf_page": 29,
+   "name": "29_Serial_to_USB",
+   "file": "sheets/29_Serial_to_USB.kicad_sch",
+   "title": "Serial to USB",
+   "builder": "A7",
+   "paper": "A3",
+   "text_only": false,
+   "part_count": 19,
+   "refdes": [
+    "C410",
+    "C411",
+    "C412",
+    "C413",
+    "C414",
+    "C528",
+    "D37",
+    "J60",
+    "L29",
+    "R897",
+    "R898",
+    "R899",
+    "R900",
+    "R1327",
+    "TP77",
+    "TP78",
+    "U72",
+    "U73",
+    "U74"
+   ],
+   "multi_unit": {},
+   "blocks": [
+    {
+     "name": "Serial to USB",
+     "refdes": [
+      "C410",
+      "C411",
+      "C412",
+      "C413",
+      "C414",
+      "C528",
+      "D37",
+      "J60",
+      "L29",
+      "R897",
+      "R898",
+      "R899",
+      "R900",
+      "R1327",
+      "TP77",
+      "TP78",
+      "U72",
+      "U73",
+      "U74"
+     ],
+     "approx_region": [
+      0.11,
+      0.22,
+      0.86,
+      0.61
+     ]
+    }
+   ],
+   "refdes_pos": {
+    "C410": [
+     0.324,
+     0.324
+    ],
+    "C411": [
+     0.563,
+     0.489
+    ],
+    "C412": [
+     0.672,
+     0.484
+    ],
+    "C413": [
+     0.647,
+     0.484
+    ],
+    "C414": [
+     0.621,
+     0.484
+    ],
+    "C528": [
+     0.772,
+     0.359
+    ],
+    "D37": [
+     0.409,
+     0.452
+    ],
+    "J60": [
+     0.721,
+     0.347
+    ],
+    "L29": [
+     0.654,
+     0.395
+    ],
+    "R897": [
+     0.268,
+     0.329
+    ],
+    "R898": [
+     0.35,
+     0.435
+    ],
+    "R899": [
+     0.375,
+     0.435
+    ],
+    "R900": [
+     0.58,
+     0.43
+    ],
+    "R1327": [
+     0.773,
+     0.341
+    ],
+    "TP77": [
+     0.236,
+     0.352
+    ],
+    "TP78": [
+     0.236,
+     0.417
+    ],
+    "U72": [
+     0.507,
+     0.371
+    ],
+    "U73": [
+     0.294,
+     0.383
+    ],
+    "U74": [
+     0.699,
+     0.46
+    ]
+   },
+   "no_pdf_position": [],
+   "local_net_count": 15,
+   "global_nets": [
+    "LPUART12_RXD",
+    "LPUART12_TXD"
+   ],
+   "power_nets": [
+    "DBUG_5V",
+    "GND",
+    "SENSOR_3V3"
+   ],
+   "notes": ""
+  },
+  {
+   "index": 30,
+   "pdf_page": 30,
+   "name": "30_MISC",
+   "file": "sheets/30_MISC.kicad_sch",
+   "title": "MISC",
+   "builder": "A7",
+   "paper": "A3",
+   "text_only": false,
+   "part_count": 45,
+   "refdes": [
+    "C312",
+    "C464",
+    "C465",
+    "D31",
+    "D32",
+    "D33",
+    "D35",
+    "J51",
+    "J62",
+    "J70",
+    "Q19",
+    "Q20",
+    "Q21",
+    "Q23",
+    "R782",
+    "R783",
+    "R784",
+    "R785",
+    "R875",
+    "R876",
+    "R877",
+    "R878",
+    "R879",
+    "R880",
+    "R885",
+    "R886",
+    "R887",
+    "R891",
+    "R892",
+    "R893",
+    "R1026",
+    "R1027",
+    "R1028",
+    "R1029",
+    "R1030",
+    "R1031",
+    "R1032",
+    "R1033",
+    "R1034",
+    "R1035",
+    "R1036",
+    "R1038",
+    "R1039",
+    "R1040",
+    "U115"
+   ],
+   "multi_unit": {},
+   "blocks": [
+    {
+     "name": "Accelerometer",
+     "refdes": [
+      "C464",
+      "C465",
+      "R1026",
+      "R1027",
+      "R1028",
+      "R1029",
+      "R1030",
+      "R1031",
+      "R1032",
+      "R1033",
+      "R1034",
+      "R1035",
+      "R1036",
+      "R1038",
+      "R1039",
+      "R1040",
+      "U115"
+     ],
+     "approx_region": [
+      0.11,
+      0.09,
+      0.54,
+      0.4
+     ]
+    },
+    {
+     "name": "I2C connector extension",
+     "refdes": [
+      "C312",
+      "J51",
+      "R782",
+      "R783",
+      "R784",
+      "R785"
+     ],
+     "approx_region": [
+      0.55,
+      0.09,
+      0.87,
+      0.4
+     ]
+    },
+    {
+     "name": "User LED3-6",
+     "refdes": [
+      "D31",
+      "D32",
+      "D33",
+      "D35",
+      "Q19",
+      "Q20",
+      "Q21",
+      "Q23",
+      "R875",
+      "R876",
+      "R877",
+      "R878",
+      "R879",
+      "R880",
+      "R885",
+      "R886",
+      "R887",
+      "R891",
+      "R892",
+      "R893"
+     ],
+     "approx_region": [
+      0.11,
+      0.42,
+      0.87,
+      0.66
+     ]
+    },
+    {
+     "name": "Mikroe Click connectors",
+     "refdes": [
+      "J62",
+      "J70"
+     ],
+     "approx_region": [
+      0.11,
+      0.68,
+      0.64,
+      0.87
+     ]
+    }
+   ],
+   "refdes_pos": {
+    "C312": [
+     0.747,
+     0.206
+    ],
+    "C464": [
+     0.265,
+     0.211
+    ],
+    "C465": [
+     0.286,
+     0.211
+    ],
+    "D31": [
+     0.277,
+     0.507
+    ],
+    "D32": [
+     0.434,
+     0.507
+    ],
+    "D33": [
+     0.585,
+     0.507
+    ],
+    "D35": [
+     0.759,
+     0.507
+    ],
+    "J51": [
+     0.775,
+     0.235
+    ],
+    "J62": [
+     0.348,
+     0.75
+    ],
+    "J70": [
+     0.385,
+     0.75
+    ],
+    "Q19": [
+     0.273,
+     0.549
+    ],
+    "Q20": [
+     0.432,
+     0.549
+    ],
+    "Q21": [
+     0.583,
+     0.549
+    ],
+    "Q23": [
+     0.755,
+     0.549
+    ],
+    "R782": [
+     0.693,
+     0.217
+    ],
+    "R783": [
+     0.714,
+     0.217
+    ],
+    "R784": [
+     0.722,
+     0.246
+    ],
+    "R785": [
+     0.722,
+     0.252
+    ],
+    "R875": [
+     0.215,
+     0.545
+    ],
+    "R876": [
+     0.249,
+     0.561
+    ],
+    "R877": [
+     0.276,
+     0.478
+    ],
+    "R878": [
+     0.374,
+     0.545
+    ],
+    "R879": [
+     0.408,
+     0.561
+    ],
+    "R880": [
+     0.435,
+     0.478
+    ],
+    "R885": [
+     0.525,
+     0.545
+    ],
+    "R886": [
+     0.559,
+     0.561
+    ],
+    "R887": [
+     0.586,
+     0.478
+    ],
+    "R891": [
+     0.697,
+     0.545
+    ],
+    "R892": [
+     0.73,
+     0.561
+    ],
+    "R893": [
+     0.758,
+     0.478
+    ],
+    "R1026": [
+     0.455,
+     0.24
+    ],
+    "R1027": [
+     0.212,
+     0.264
+    ],
+    "R1028": [
+     0.216,
+     0.288
+    ],
+    "R1029": [
+     0.4,
+     0.347
+    ],
+    "R1030": [
+     0.4,
+     0.359
+    ],
+    "R1031": [
+     0.4,
+     0.276
+    ],
+    "R1032": [
+     0.4,
+     0.288
+    ],
+    "R1033": [
+     0.216,
+     0.3
+    ],
+    "R1034": [
+     0.237,
+     0.329
+    ],
+    "R1035": [
+     0.245,
+     0.252
+    ],
+    "R1036": [
+     0.216,
+     0.252
+    ],
+    "R1038": [
+     0.392,
+     0.246
+    ],
+    "R1039": [
+     0.455,
+     0.324
+    ],
+    "R1040": [
+     0.438,
+     0.324
+    ],
+    "U115": [
+     0.267,
+     0.27
+    ]
+   },
+   "no_pdf_position": [],
+   "local_net_count": 22,
+   "global_nets": [
+    "ECAT_ACT0",
+    "ECAT_ACT1",
+    "ECAT_SYNC0",
+    "ECAT_SYNC1",
+    "GPIO_AD_06",
+    "GPIO_AD_08",
+    "GPIO_AD_15",
+    "GPIO_AD_18",
+    "GPIO_AD_19",
+    "GPIO_AON_08",
+    "GPIO_AON_09",
+    "GPIO_SD_B1_00",
+    "GPIO_SD_B1_01",
+    "GPIO_SD_B1_02",
+    "GPIO_SD_B1_03",
+    "I3C2_SCL",
+    "I3C2_SDA",
+    "INT1_COMBO",
+    "INT2_COMBO",
+    "LPI2C2_SCL",
+    "LPI2C2_SDA",
+    "RST_TGTMCU_B"
+   ],
+   "power_nets": [
+    "5V_SYS",
+    "GND",
+    "SENSOR_3V3"
+   ],
+   "notes": ""
+  },
+  {
+   "index": 31,
+   "pdf_page": 31,
+   "name": "31_Use_Case_Description",
+   "file": "sheets/31_Use_Case_Description.kicad_sch",
+   "title": "USE CASE DESCRIPTION",
+   "builder": "A7",
+   "paper": "A3",
+   "text_only": true,
+   "part_count": 0,
+   "refdes": [],
+   "multi_unit": {},
+   "blocks": [],
+   "refdes_pos": {},
+   "no_pdf_position": [],
+   "local_net_count": 0,
+   "global_nets": [],
+   "power_nets": [],
+   "notes": "Use case description: tables of resistor/switch options for PHY use cases 1 and 2. Reproduce the table as text (no parts)."
+  }
+ ]
+}

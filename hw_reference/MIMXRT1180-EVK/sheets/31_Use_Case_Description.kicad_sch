@@ -1,0 +1,573 @@
+(kicad_sch
+	(version 20250610)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "e303c1d6-5fe9-547b-89d6-12075942f2f4")
+	(paper "A3")
+	(title_block
+		(title "USE CASE DESCRIPTION")
+		(date "2025-02-28")
+		(rev "C4")
+		(company "NXP")
+		(comment 1 "MIMXRT1180-EVK")
+		(comment 2 "SCH-50577, PDF: SPF-50577")
+		(comment 3 "PDF page 31 of 31")
+	)
+	(lib_symbols)
+	(text "USE CASE DESCRIPTION  (PDF page 31)"
+		(exclude_from_sim yes)
+		(at 30 22 0)
+		(effects
+			(font
+				(size 2.5 2.5)
+			)
+			(justify left top)
+		)
+		(uuid "a4c8cfc0-cbf0-5fcf-9c4c-ea5e54bce99c")
+	)
+	(polyline
+		(pts
+			(xy 54.69 35.84)
+			(xy 355.38 35.84)
+			(xy 355.38 207.67)
+			(xy 54.69 207.67)
+			(xy 54.69 35.84)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "927de8b5-c986-5caa-a053-d6b1c162a483")
+	)
+	(polyline
+		(pts
+			(xy 54.69 46.31)
+			(xy 355.38 46.31)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "89838cce-2a76-524d-ae27-d7915f1e6299")
+	)
+	(polyline
+		(pts
+			(xy 355.38 46.31)
+			(xy 355.38 46.31)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "df7564cb-fe53-52f4-80b8-f8255a3a3de5")
+	)
+	(polyline
+		(pts
+			(xy 75.92 55.25)
+			(xy 355.38 55.25)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "74706032-031a-57eb-ac33-938411a3b290")
+	)
+	(polyline
+		(pts
+			(xy 355.38 55.25)
+			(xy 355.38 55.25)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e0c43491-2ba5-5c49-b84e-2c209476137b")
+	)
+	(polyline
+		(pts
+			(xy 75.92 35.84)
+			(xy 75.92 207.67)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ab87058c-68d1-5fe2-abb3-575e092e62ff")
+	)
+	(polyline
+		(pts
+			(xy 75.92 207.67)
+			(xy 75.92 207.67)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "437f41be-f1be-518c-8dc1-fc5857c2190d")
+	)
+	(polyline
+		(pts
+			(xy 141.28 46.31)
+			(xy 141.28 207.67)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "22e9f89f-5f4b-5832-8890-992bbed50aeb")
+	)
+	(polyline
+		(pts
+			(xy 141.28 207.67)
+			(xy 141.28 207.67)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d726d603-9264-5c8c-858b-0a8b42f3ce6d")
+	)
+	(polyline
+		(pts
+			(xy 190.31 47.78)
+			(xy 190.31 209.15)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "c45ec8cd-138a-549c-976b-4168b7cbd62e")
+	)
+	(polyline
+		(pts
+			(xy 190.31 209.15)
+			(xy 190.31 209.15)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "41c4f00d-3b98-5e2e-854a-f72ab9427d67")
+	)
+	(polyline
+		(pts
+			(xy 54.69 103.08)
+			(xy 355.38 103.08)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "bcabfb90-8acc-5716-a147-18e3cf63f5cd")
+	)
+	(polyline
+		(pts
+			(xy 355.38 103.08)
+			(xy 355.38 103.08)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "15b4eb63-604f-5db2-abcd-7990355c88d8")
+	)
+	(polyline
+		(pts
+			(xy 242.61 46.31)
+			(xy 242.61 207.67)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "aecd325f-3495-568a-a82c-330c27bd3ef7")
+	)
+	(polyline
+		(pts
+			(xy 242.61 207.67)
+			(xy 242.61 207.67)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "46771c25-fc16-54b1-8856-33cbbe9fd821")
+	)
+	(polyline
+		(pts
+			(xy 293.3 46.31)
+			(xy 293.3 207.67)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "299b4392-0284-53c7-b310-156aa5265237")
+	)
+	(polyline
+		(pts
+			(xy 293.3 207.67)
+			(xy 293.3 207.67)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "322e1546-d73b-548d-949e-693ebfedd745")
+	)
+	(polyline
+		(pts
+			(xy 75.92 112.02)
+			(xy 355.38 112.02)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1a256b92-c418-5149-bc95-743811dd9aa5")
+	)
+	(polyline
+		(pts
+			(xy 355.38 112.02)
+			(xy 355.38 112.02)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "5e3c954c-5693-5717-b60c-887f79f7f41f")
+	)
+	(text "USE CASE1"
+		(exclude_from_sim yes)
+		(at 56.35 76.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "025ff595-ad66-5c60-95e0-2812f08e641a")
+	)
+	(text "Resistors and Switch Option List"
+		(exclude_from_sim yes)
+		(at 162.57 38.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "e3dd018e-5297-5895-b026-9a5265987171")
+	)
+	(text "USE CASE2"
+		(exclude_from_sim yes)
+		(at 56.35 146.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "174a1dd6-7801-5c5e-89fb-d366a8b50066")
+	)
+	(text "PHY0 RMII\nPHY1 RGMII\nPHY2 RGMII\nPHY3 RGMII\nPHY4 RMII"
+		(exclude_from_sim yes)
+		(at 100.43 49.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "12a6e348-047f-5dac-bea9-a05de91dee28")
+	)
+	(text "PHY1 RGMII\nPHY0 MII\nPHY2 RGMII\nPHY3 RGMII\nPHY4 MII"
+		(exclude_from_sim yes)
+		(at 98.82 106.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "0f477906-843c-5bad-81c2-56c6a128c898")
+	)
+	(text "Default setting\nDefault  setting\nDefault setting"
+		(exclude_from_sim yes)
+		(at 93.93 76.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "dcdf081b-3730-5a1e-9864-77efbdea6de8")
+	)
+	(text "U96, U97, U98, U99, U100 and U101"
+		(exclude_from_sim yes)
+		(at 80.86 170.35 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "d9eeae09-00e2-52a4-8ece-df74dcac8c5e")
+	)
+	(text "Switch to signal path B"
+		(exclude_from_sim yes)
+		(at 80.86 172.59 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "fc512787-3c2f-5d4f-a920-89879ce7a447")
+	)
+	(text "Populate R960, R1231, R1232, R1259,"
+		(exclude_from_sim yes)
+		(at 80.86 149.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "eb4b346b-ed02-50c3-af95-c2a7247c89a4")
+	)
+	(text "R1260, R1261, R1262, R1263, R1264,"
+		(exclude_from_sim yes)
+		(at 80.86 153.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "a81e1a11-eb1b-5e6e-8063-24624dfba7c4")
+	)
+	(text "R1265, R1266, R1267, R1268, R1269,"
+		(exclude_from_sim yes)
+		(at 80.86 158.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "2f569472-0f9f-56a9-baf5-0d2c8b648955")
+	)
+	(text "R1270, R1271, R1272, R1273, R1274"
+		(exclude_from_sim yes)
+		(at 80.86 162.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "f79b668f-9ab6-5c93-aebf-e3ce7300499f")
+	)
+	(text "DNP R959, R1229, R1230. R1122,"
+		(exclude_from_sim yes)
+		(at 80.86 133 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "b2b31604-f477-5efd-933a-3a8b1bcb777d")
+	)
+	(text "R1235, R1233, R1234, R1240, R1239,"
+		(exclude_from_sim yes)
+		(at 80.86 137.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "ca0079a5-5335-532f-a4e3-f50f816ea293")
+	)
+	(text "R1237, R1238, R405, R1236"
+		(exclude_from_sim yes)
+		(at 80.86 141.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "4b21ba34-c26e-5db9-bef3-81c87a7a112c")
+	)
+	(text "Populate R1297 R1298, R1299, R1300, R1302,"
+		(exclude_from_sim yes)
+		(at 294.91 149.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "dc7e6569-2101-5303-8388-26dbd554cb3c")
+	)
+	(text "R1301, R1303, R1304, R1305, R1307, R1306,"
+		(exclude_from_sim yes)
+		(at 294.91 153.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "06bbe7f6-b316-5b7b-9172-42e19ff06b58")
+	)
+	(text "R1308, R1310, R1309, R1311, R1312, R2116,"
+		(exclude_from_sim yes)
+		(at 294.91 158.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "abdfd2ee-6af0-55fb-94e0-47484d2b290a")
+	)
+	(text "R2117, R2120,R2121, R2124, R2125, R2128,"
+		(exclude_from_sim yes)
+		(at 294.91 162.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "a358aab2-1df0-59fd-838c-7467579cdce8")
+	)
+	(text "R2129, R2132, R2133, R1169"
+		(exclude_from_sim yes)
+		(at 294.91 167.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "79cc58a9-09c8-5e99-a89e-d9b409d42dcd")
+	)
+	(text "U103, U106 Switch to signal path B"
+		(exclude_from_sim yes)
+		(at 294.91 173.35 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "1a6830c5-d68a-5d1e-962b-d41a11be12da")
+	)
+	(text "DNP R1289, R1292, R1290, R1291,"
+		(exclude_from_sim yes)
+		(at 294.91 135.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "b34a6f78-d530-558e-85fa-6c638619d8e0")
+	)
+	(text "R1293, R1294, R1295, R1296, R1288, R1313"
+		(exclude_from_sim yes)
+		(at 294.91 140.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "92cfa4de-76dc-597e-b598-75f5b8fab979")
+	)
+	(text "Default  setting\nDefault  setting"
+		(exclude_from_sim yes)
+		(at 200.14 76.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "e9dcbb2d-bd8d-5ac6-9832-59703e000466")
+	)
+	(text "Default  setting\nDefault  setting\nDefault  setting"
+		(exclude_from_sim yes)
+		(at 149.45 146.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "b193c441-fc30-5007-a570-259bc4ddf5ee")
+	)
+	(embedded_fonts no)
+)
