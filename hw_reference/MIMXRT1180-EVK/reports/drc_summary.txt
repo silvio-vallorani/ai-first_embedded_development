@@ -1,0 +1,14 @@
+== violations: 576
+     199  warning  silk_overlap
+     199  warning  lib_footprint_mismatch
+      40  error    padstack_invalid
+      40  warning  padstack
+      37  warning  silk_over_copper
+      20  error    hole_clearance
+      19  warning  silk_edge_clearance
+       9  error    courtyards_overlap
+       5  warning  via_dangling
+       4  error    items_not_allowed
+       4  warning  nonmirrored_text_on_back_layer
+== unconnected_items: 0
+== schematic_parity: 0

@@ -1,0 +1,62 @@
+(kicad_sch
+	(version 20250610)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "4f2e3958-6090-5672-835a-1d4657ae6c4f")
+	(paper "A3")
+	(title_block
+		(title "Block Diagram")
+		(date "2025-02-28")
+		(rev "C4")
+		(company "NXP")
+		(comment 1 "MIMXRT1180-EVK")
+		(comment 2 "SCH-50577, PDF: SPF-50577")
+		(comment 3 "PDF page 2 of 31")
+	)
+	(lib_symbols)
+	(text "BLOCK DIAGRAM (text version)\nMIMXRT1189CVM8C (U6) with its peripherals; PDF page 2 is a drawing, interfaces are listed here."
+		(exclude_from_sim yes)
+		(at 30 28 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+			(justify left top)
+		)
+		(uuid "cb4c2332-db84-5b05-8519-8bba6f706c81")
+	)
+	(text "Interfaces shown on the PDF block diagram:\n  POWER\n  SEMC (SDRAM / HyperRAM)\n  FlexSPI (octal flash, flash daughter card)\n  SD0 / SDHC (SD card)\n  LPSPI / I2C\n  I2S, SPDIF, DMIC, SAI audio codec\n  I2C / INT / I3C, SINC\n  JTAG / MCU-Link\n  Arduino / FLEXIO\n  USB OTG1, USB OTG2\n  CANFD\n  MII / RMII, RGMII (5 Ethernet PHYs)\n  M.2 (SDIO / UART / I2S)\n  I/O, I2C / GPIO / I2S, CLK / DATA"
+		(exclude_from_sim yes)
+		(at 30 45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "48af30bd-3fe7-5b8a-ac42-fdf9262e75ed")
+	)
+	(text "Page 3  Main Power\n     - Input protection: barrel jack, reverse/over-voltage, 5V switch\n     - 5V to 3.3V DCDC for whole system\n     - Board mounting holes\n     - Ground TPs\nPage 4  Power Domain\n     - 3V3 LDO for BBSM\n     - 1V8 LDO and Flash VCC option\n     - NVCC_SD (SD3.0) LDO\n     - SD card power switch\n     - Buttons\n     - User LED1\n     - User LED2\nPage 5  MIMXRT1180 Part1\n     - RT1180 BBSM/SNVS supply, RTC crystal, 1.8V I/O ESD\n     - RT1180 AON/ADC/VREF analog supplies\n     - RT1180 DCDC / SoC supply\n     - RT1180 ground pins and 24MHz crystal\nPage 6  MIMXRT1180 Part2\n     - U6F GPIO_AON bank\n     - U6G GPIO_SD_B1 / FlexSPI bank\n     - U6H GPIO_AD bank\n     - U6I GPIO_B1/B2 banks\n     - Level shifters and option resistors\nPage 7  MIMXRT1180 Part3\n     - ENET0&ENET4 RMII multiplex\n     - ENET4 RGMII DC multiplex\n     - ENET2&ENET3 multiplex\n     - U6J GPIO_EMC (SEMC) bank\n     - U6K USB PHY and supplies\nPage 8  SD Card\n     - SD signal switches (SEL: COM to A/B port)\n     - SD card socket\nPage 9  FLEXSPI Flash\n     - Flash daughter card\n     - FlexSPI1_A (octal flash, muxes, TPs)\n     - FlexSPI1_B (muxes, QSPI flash)\nPage 10  LPSPI Flash\n     - LPSPI flash\nPage 11  SDRAM_opt/HyperRAM\n     - SDRAM\n     - Signal multiplex\n     - HyperRAM (64Mb)\nPage 12  DMIC\n     - Board DMIC\n     - 8CH-DMIC extension\nPage 13  SAI\n     - Speaker\n     - Audio codec and headphone\nPage 14  SPDIF\n     - SPDIF\nPage 15  PHY0_RMII/MII_ECAT0\n     - ESD protection\n     - 10/100Mbps Ethernet circuit (PHY0, RJ45)\n     - RMII interface (default)\n     - MII interface\n     - EEPROM\nPage 16  PHY1_RGMII\n     - X1 25MHz group\n     - U26 IP4292CZ10-TBR group\n     - J29 RJ-45 group\n     - U28 IP4292CZ10-TBR group\n     - U125 NTS0102 group\n     - U27 RTL8211FDI-CG group\n     - U416 74LVC1G07GW-Q100 group\n     - U410 74LVC1G07GW-Q100 group\nPage 17  PHY2_RGMII\n     - U106 TMUX136MRSER group\n     - U103 TMUX136MRSER group"
+		(exclude_from_sim yes)
+		(at 130 45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "3ef71a7f-d71a-5e94-900b-980a98ae1cf2")
+	)
+	(text "     - J72 HDR_1X3 group\n     - J65 HDR_1X3 group\n     - J30 RJ-45 group\n     - X2 25MHz group\n     - U29 RTL8211FDI-CG group\n     - U30 IP4292CZ10-TBR group\n     - U31 IP4292CZ10-TBR group\nPage 18  PHY3_RGMII\n     - U96 TMUX136MRSER group\n     - U97 TMUX136MRSER group\n     - J73 HDR_1X3 group\n     - J63 HDR_1X3 group\n     - U98 TMUX136MRSER group\n     - U99 TMUX136MRSER group\n     - J31 RJ-45 group\n     - U100 TMUX136MRSER group\n     - U101 TMUX136MRSER group\n     - X3 25MHz group\n     - U34 RTL8211FDI-CG group\n     - U32 IP4292CZ10-TBR group\n     - U33 IP4292CZ10-TBR group\nPage 19  PHY4_RMII/MII_ECAT1\n     - RMII interface (default)\n     - MII interface\n     - 10/100Mbps Ethernet circuit (PHY4, RJ45)\nPage 20  RGMII/MII/RMII DC\n     - ETH4 RGMII/MII/RMII daughter card connector\nPage 21  USB\n     - USB1 power\n     - USB OTG1\n     - USB2 power\n     - USB OTG2\nPage 22  CAN\n     - CAN1 bus\n     - CAN3 bus\nPage 23  M.2 SOCKET\n     - M.2 socket (Wi-Fi/BT module)\n     - I2C level shifter and M.2 option headers\n     - UART/PCM 1.8V-3.3V level translators\nPage 24  Boot\n     - External boot switch\n     - System reset logic\n     - ISP control for factory automation\nPage 25  MCU-Link\n     - MCU-Link power and USB\n     - MCU-Link micro USB\n     - MCU-Link supplies and status LEDs\n     - MCU-Link MCU and ISP enable\n     - Debug interface (buffers/switches)\n     - HW version straps\n     - Target UART/SWD level shift and misc\nPage 26  Interface/JTAG\n     - JTAG (SWD)\n     - FlexIO header\n     - Arduino & MC interface\nPage 27  Audio Extension\n     - Audio main connector\n     - Audio aux connector\nPage 28  SINC&I3C\n     - SINC ADC\n     - I3C gyro & accelerometer\nPage 29  Serial to USB\n     - Serial to USB\nPage 30  MISC\n     - Accelerometer\n     - I2C connector extension\n     - User LED3-6\n     - Mikroe Click connectors"
+		(exclude_from_sim yes)
+		(at 250 45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "7d0a1078-e20d-5e0a-90b0-db4cd9b62970")
+	)
+	(embedded_fonts no)
+)

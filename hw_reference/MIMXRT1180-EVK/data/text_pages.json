@@ -1,0 +1,554 @@
+{
+ "01_Cover": [
+  {
+   "text": "MIMXRT1180-EVK",
+   "x": 30,
+   "y": 28,
+   "size": 4
+  },
+  {
+   "text": "NXP Semiconductors  -  Microcontroller Product Group, 6501 William Cannon Drive West, Austin, TX 78735-8598\nDocument: SCH-50577, PDF: SPF-50577    Rev C4    Date 2025-02-28    Designer/Drawn by/Approved: Shawn Shi",
+   "x": 30,
+   "y": 38,
+   "size": 1.27
+  },
+  {
+   "text": "PAGE INDEX\n\nPage 1   Cover\nPage 2   Block Diagram\nPage 3   Main Power\nPage 4   Power Domain\nPage 5   MIMXRT1180 Part1\nPage 6   MIMXRT1180 Part2\nPage 7   MIMXRT1180 Part3\nPage 8   SD Card\nPage 9   FLEXSPI Flash\nPage 10  LPSPI Flash\nPage 11  SDRAM_opt/HyperRAM\nPage 12  DMIC\nPage 13  SAI\nPage 14  SPDIF\nPage 15  PHY0_RMII/MII_ECAT0\nPage 16  PHY1_RGMII\nPage 17  PHY2_RGMII\nPage 18  PHY3_RGMII\nPage 19  PHY4_RMII/MII_ECAT1\nPage 20  RGMII/MII/RMII DC\nPage 21  USB\nPage 22  CAN\nPage 23  M.2 SOCKET\nPage 24  Boot\nPage 25  MCU-Link\nPage 26  Interface/JTAG\nPage 27  Audio Extension\nPage 28  SINC&I3C\nPage 29  Serial to USB\nPage 30  MISC\nPage 31  USE CASE DESCRIPTION",
+   "x": 30,
+   "y": 55,
+   "size": 1.27
+  },
+  {
+   "text": "NOTES\n\n1. Unless otherwise specified:\n   All resistors are in ohms, 1/16 Watt, 0402\n   All capacitors are in uF, 0402\n   All voltages are DC\n   All polarized capacitors are aluminum electrolytic\n2. Interrupted lines coded with the same letter or letter combinations are electrically connected.\n3. Device type number is for reference only. The number varies with the manufacturer.\n4. Special signal usage:\n   _B denotes Active-Low signal\n   <> or [] denotes vectored signals\n5. Interpret diagram in accordance with American National Standards Institute specifications,\n   current revision, with the exception of logic block symbology.\n\nThis document contains information proprietary to NXP and shall not be used for engineering design,\nprocurement or manufacture in whole or in part without the express written permission of NXP Semiconductors.",
+   "x": 100,
+   "y": 55,
+   "size": 1.27
+  },
+  {
+   "text": "REVISION HISTORY  (Rev | Date | By Shawn Shi | Description; row order and C3/C2 split best-effort from the PDF)",
+   "x": 30,
+   "y": 134,
+   "size": 1.27
+  },
+  {
+   "text": "X1\n2021-07-06",
+   "x": 30,
+   "y": 140,
+   "size": 1.27
+  },
+  {
+   "text": "Draft version",
+   "x": 55,
+   "y": 140,
+   "size": 1.27
+  },
+  {
+   "text": "A\n2021-11-15",
+   "x": 30,
+   "y": 144.6,
+   "size": 1.27
+  },
+  {
+   "text": "Initial Release",
+   "x": 55,
+   "y": 144.6,
+   "size": 1.27
+  },
+  {
+   "text": "B\n2022-03-18",
+   "x": 30,
+   "y": 149.2,
+   "size": 1.27
+  },
+  {
+   "text": "1. Add one more GPIO interrupt button.\n2. Re-assign CANx_TX/CANx_RX to IOMUX without Boot mode config function.\n3. Consolidate MDC/MDIO of all 5 ethernet PHY using the same pinout.\n4. Add dedicated buffer for all system reset logic control.\n5. Replace audio codec chip WM8960 (to be EOL) with WM8962.\n6. Replace OCT Flash from MX25UM51345GXDI00 to MT35XU512ABA2G12-0AAT.",
+   "x": 55,
+   "y": 149.2,
+   "size": 1.27
+  },
+  {
+   "text": "C\n2023-03-17",
+   "x": 30,
+   "y": 164.29999999999998,
+   "size": 1.27
+  },
+  {
+   "text": "1. Changed HyperRAM from S27KL0642DPBHB020 to W957A8MFYA5K.\n2. Changed ADC VREF external option to VDD_1V8.\n3. Remove route of MCULINK TRG_RST to MCU JTAG_nTRST.\n4. Change ENET2&ENET3 signals to be enabled, so 5 ENET are available as default.\n5. Change HyperRAM to be enabled and disable SDRAM by default.\n6. Change ENET1_INT_B, ENET1_RST_B to 1V8 pullup.\n7. Enable the ISP Automatic Control using jumper setting instead of 0ohm resistors.\n8. Add jumper J105 for WIFI_WAKE_B_3V3 signal, default open.\n9. Populate R782, R783 and R778.",
+   "x": 55,
+   "y": 164.29999999999998,
+   "size": 1.27
+  },
+  {
+   "text": "C1\n2023-05-05",
+   "x": 30,
+   "y": 185.7,
+   "size": 1.27
+  },
+  {
+   "text": "1. Reserve 1pc RGMII/RMII connector for PHY daughter card extension.\n2. Reserve LPSPI option to enable new radio features/functionality.\n3. Replace EEprom with 24LC32A.",
+   "x": 55,
+   "y": 185.7,
+   "size": 1.27
+  },
+  {
+   "text": "C2\n2023-06-20",
+   "x": 30,
+   "y": 194.5,
+   "size": 1.27
+  },
+  {
+   "text": "1. Add level shifter for ENET1_INT_B/ENET3_INT_B, ENET1_RST_B/ENET3_RST_B.\n2. Correct PN from MIMXRT1189CVM8A to MIMXRT1189CVM8B.\n3. Assign SD1_VSELECT to GPIO_AD_34.\n4. Change DECAP over VDDA_1P8_IN to 1uF.",
+   "x": 55,
+   "y": 194.5,
+   "size": 1.27
+  },
+  {
+   "text": "C3\n2023-10-11",
+   "x": 30,
+   "y": 205.4,
+   "size": 1.27
+  },
+  {
+   "text": "No layout change\n1. Replace HyperRAM with W956A8MBYA5K.\n2. Replace SINC ADC with AMC1106M05DWV.\n3. DNP R142 for ECAT_LINK.\n4. Change JP7 default setting to OPEN.",
+   "x": 55,
+   "y": 205.4,
+   "size": 1.27
+  },
+  {
+   "text": "C4\n2025-02-28",
+   "x": 30,
+   "y": 218.4,
+   "size": 1.27
+  },
+  {
+   "text": "1. Change RT1180 silicon from MIMXRT1189CVM8B to MIMXRT1189CVM8C.\n2. Add notes on Page15 & Page19, No POE function supported.",
+   "x": 55,
+   "y": 218.4,
+   "size": 1.27
+  }
+ ],
+ "02_Block_Diagram": [
+  {
+   "text": "BLOCK DIAGRAM (text version)\nMIMXRT1189CVM8C (U6) with its peripherals; PDF page 2 is a drawing, interfaces are listed here.",
+   "x": 30,
+   "y": 28,
+   "size": 2
+  },
+  {
+   "text": "Interfaces shown on the PDF block diagram:\n  POWER\n  SEMC (SDRAM / HyperRAM)\n  FlexSPI (octal flash, flash daughter card)\n  SD0 / SDHC (SD card)\n  LPSPI / I2C\n  I2S, SPDIF, DMIC, SAI audio codec\n  I2C / INT / I3C, SINC\n  JTAG / MCU-Link\n  Arduino / FLEXIO\n  USB OTG1, USB OTG2\n  CANFD\n  MII / RMII, RGMII (5 Ethernet PHYs)\n  M.2 (SDIO / UART / I2S)\n  I/O, I2C / GPIO / I2S, CLK / DATA",
+   "x": 30,
+   "y": 45,
+   "size": 1.27
+  },
+  {
+   "text": "Page 3  Main Power\n     - Input protection: barrel jack, reverse/over-voltage, 5V switch\n     - 5V to 3.3V DCDC for whole system\n     - Board mounting holes\n     - Ground TPs\nPage 4  Power Domain\n     - 3V3 LDO for BBSM\n     - 1V8 LDO and Flash VCC option\n     - NVCC_SD (SD3.0) LDO\n     - SD card power switch\n     - Buttons\n     - User LED1\n     - User LED2\nPage 5  MIMXRT1180 Part1\n     - RT1180 BBSM/SNVS supply, RTC crystal, 1.8V I/O ESD\n     - RT1180 AON/ADC/VREF analog supplies\n     - RT1180 DCDC / SoC supply\n     - RT1180 ground pins and 24MHz crystal\nPage 6  MIMXRT1180 Part2\n     - U6F GPIO_AON bank\n     - U6G GPIO_SD_B1 / FlexSPI bank\n     - U6H GPIO_AD bank\n     - U6I GPIO_B1/B2 banks\n     - Level shifters and option resistors\nPage 7  MIMXRT1180 Part3\n     - ENET0&ENET4 RMII multiplex\n     - ENET4 RGMII DC multiplex\n     - ENET2&ENET3 multiplex\n     - U6J GPIO_EMC (SEMC) bank\n     - U6K USB PHY and supplies\nPage 8  SD Card\n     - SD signal switches (SEL: COM to A/B port)\n     - SD card socket\nPage 9  FLEXSPI Flash\n     - Flash daughter card\n     - FlexSPI1_A (octal flash, muxes, TPs)\n     - FlexSPI1_B (muxes, QSPI flash)\nPage 10  LPSPI Flash\n     - LPSPI flash\nPage 11  SDRAM_opt/HyperRAM\n     - SDRAM\n     - Signal multiplex\n     - HyperRAM (64Mb)\nPage 12  DMIC\n     - Board DMIC\n     - 8CH-DMIC extension\nPage 13  SAI\n     - Speaker\n     - Audio codec and headphone\nPage 14  SPDIF\n     - SPDIF\nPage 15  PHY0_RMII/MII_ECAT0\n     - ESD protection\n     - 10/100Mbps Ethernet circuit (PHY0, RJ45)\n     - RMII interface (default)\n     - MII interface\n     - EEPROM\nPage 16  PHY1_RGMII\n     - X1 25MHz group\n     - U26 IP4292CZ10-TBR group\n     - J29 RJ-45 group\n     - U28 IP4292CZ10-TBR group\n     - U125 NTS0102 group\n     - U27 RTL8211FDI-CG group\n     - U416 74LVC1G07GW-Q100 group\n     - U410 74LVC1G07GW-Q100 group\nPage 17  PHY2_RGMII\n     - U106 TMUX136MRSER group\n     - U103 TMUX136MRSER group",
+   "x": 130,
+   "y": 45,
+   "size": 1.27
+  },
+  {
+   "text": "     - J72 HDR_1X3 group\n     - J65 HDR_1X3 group\n     - J30 RJ-45 group\n     - X2 25MHz group\n     - U29 RTL8211FDI-CG group\n     - U30 IP4292CZ10-TBR group\n     - U31 IP4292CZ10-TBR group\nPage 18  PHY3_RGMII\n     - U96 TMUX136MRSER group\n     - U97 TMUX136MRSER group\n     - J73 HDR_1X3 group\n     - J63 HDR_1X3 group\n     - U98 TMUX136MRSER group\n     - U99 TMUX136MRSER group\n     - J31 RJ-45 group\n     - U100 TMUX136MRSER group\n     - U101 TMUX136MRSER group\n     - X3 25MHz group\n     - U34 RTL8211FDI-CG group\n     - U32 IP4292CZ10-TBR group\n     - U33 IP4292CZ10-TBR group\nPage 19  PHY4_RMII/MII_ECAT1\n     - RMII interface (default)\n     - MII interface\n     - 10/100Mbps Ethernet circuit (PHY4, RJ45)\nPage 20  RGMII/MII/RMII DC\n     - ETH4 RGMII/MII/RMII daughter card connector\nPage 21  USB\n     - USB1 power\n     - USB OTG1\n     - USB2 power\n     - USB OTG2\nPage 22  CAN\n     - CAN1 bus\n     - CAN3 bus\nPage 23  M.2 SOCKET\n     - M.2 socket (Wi-Fi/BT module)\n     - I2C level shifter and M.2 option headers\n     - UART/PCM 1.8V-3.3V level translators\nPage 24  Boot\n     - External boot switch\n     - System reset logic\n     - ISP control for factory automation\nPage 25  MCU-Link\n     - MCU-Link power and USB\n     - MCU-Link micro USB\n     - MCU-Link supplies and status LEDs\n     - MCU-Link MCU and ISP enable\n     - Debug interface (buffers/switches)\n     - HW version straps\n     - Target UART/SWD level shift and misc\nPage 26  Interface/JTAG\n     - JTAG (SWD)\n     - FlexIO header\n     - Arduino & MC interface\nPage 27  Audio Extension\n     - Audio main connector\n     - Audio aux connector\nPage 28  SINC&I3C\n     - SINC ADC\n     - I3C gyro & accelerometer\nPage 29  Serial to USB\n     - Serial to USB\nPage 30  MISC\n     - Accelerometer\n     - I2C connector extension\n     - User LED3-6\n     - Mikroe Click connectors",
+   "x": 250,
+   "y": 45,
+   "size": 1.27
+  }
+ ],
+ "31_Use_Case_Description": [
+  {
+   "text": "USE CASE DESCRIPTION  (PDF page 31)",
+   "x": 30,
+   "y": 22,
+   "size": 2.5
+  },
+  {
+   "poly": [
+    [
+     54.69,
+     35.84
+    ],
+    [
+     355.38,
+     35.84
+    ],
+    [
+     355.38,
+     207.67
+    ],
+    [
+     54.69,
+     207.67
+    ],
+    [
+     54.69,
+     35.84
+    ]
+   ]
+  },
+  {
+   "poly": [
+    [
+     54.69,
+     46.31
+    ],
+    [
+     355.38,
+     46.31
+    ]
+   ]
+  },
+  {
+   "poly": [
+    [
+     355.38,
+     46.31
+    ],
+    [
+     355.38,
+     46.31
+    ]
+   ]
+  },
+  {
+   "poly": [
+    [
+     75.92,
+     55.25
+    ],
+    [
+     355.38,
+     55.25
+    ]
+   ]
+  },
+  {
+   "poly": [
+    [
+     355.38,
+     55.25
+    ],
+    [
+     355.38,
+     55.25
+    ]
+   ]
+  },
+  {
+   "poly": [
+    [
+     75.92,
+     35.84
+    ],
+    [
+     75.92,
+     207.67
+    ]
+   ]
+  },
+  {
+   "poly": [
+    [
+     75.92,
+     207.67
+    ],
+    [
+     75.92,
+     207.67
+    ]
+   ]
+  },
+  {
+   "poly": [
+    [
+     141.28,
+     46.31
+    ],
+    [
+     141.28,
+     207.67
+    ]
+   ]
+  },
+  {
+   "poly": [
+    [
+     141.28,
+     207.67
+    ],
+    [
+     141.28,
+     207.67
+    ]
+   ]
+  },
+  {
+   "poly": [
+    [
+     190.31,
+     47.78
+    ],
+    [
+     190.31,
+     209.15
+    ]
+   ]
+  },
+  {
+   "poly": [
+    [
+     190.31,
+     209.15
+    ],
+    [
+     190.31,
+     209.15
+    ]
+   ]
+  },
+  {
+   "poly": [
+    [
+     54.69,
+     103.08
+    ],
+    [
+     355.38,
+     103.08
+    ]
+   ]
+  },
+  {
+   "poly": [
+    [
+     355.38,
+     103.08
+    ],
+    [
+     355.38,
+     103.08
+    ]
+   ]
+  },
+  {
+   "poly": [
+    [
+     242.61,
+     46.31
+    ],
+    [
+     242.61,
+     207.67
+    ]
+   ]
+  },
+  {
+   "poly": [
+    [
+     242.61,
+     207.67
+    ],
+    [
+     242.61,
+     207.67
+    ]
+   ]
+  },
+  {
+   "poly": [
+    [
+     293.3,
+     46.31
+    ],
+    [
+     293.3,
+     207.67
+    ]
+   ]
+  },
+  {
+   "poly": [
+    [
+     293.3,
+     207.67
+    ],
+    [
+     293.3,
+     207.67
+    ]
+   ]
+  },
+  {
+   "poly": [
+    [
+     75.92,
+     112.02
+    ],
+    [
+     355.38,
+     112.02
+    ]
+   ]
+  },
+  {
+   "poly": [
+    [
+     355.38,
+     112.02
+    ],
+    [
+     355.38,
+     112.02
+    ]
+   ]
+  },
+  {
+   "text": "USE CASE1",
+   "x": 56.35,
+   "y": 76.26,
+   "size": 1.27
+  },
+  {
+   "text": "Resistors and Switch Option List",
+   "x": 162.57,
+   "y": 38.91,
+   "size": 1.27
+  },
+  {
+   "text": "USE CASE2",
+   "x": 56.35,
+   "y": 146.45,
+   "size": 1.27
+  },
+  {
+   "text": "PHY0 RMII\nPHY1 RGMII\nPHY2 RGMII\nPHY3 RGMII\nPHY4 RMII",
+   "x": 100.43,
+   "y": 49.33,
+   "size": 1.27
+  },
+  {
+   "text": "PHY1 RGMII\nPHY0 MII\nPHY2 RGMII\nPHY3 RGMII\nPHY4 MII",
+   "x": 98.82,
+   "y": 106.15,
+   "size": 1.27
+  },
+  {
+   "text": "Default setting\nDefault  setting\nDefault setting",
+   "x": 93.93,
+   "y": 76.26,
+   "size": 1.27
+  },
+  {
+   "text": "U96, U97, U98, U99, U100 and U101",
+   "x": 80.86,
+   "y": 170.35,
+   "size": 1.27
+  },
+  {
+   "text": "Switch to signal path B",
+   "x": 80.86,
+   "y": 172.59,
+   "size": 1.27
+  },
+  {
+   "text": "Populate R960, R1231, R1232, R1259,",
+   "x": 80.86,
+   "y": 149.41,
+   "size": 1.27
+  },
+  {
+   "text": "R1260, R1261, R1262, R1263, R1264,",
+   "x": 80.86,
+   "y": 153.88,
+   "size": 1.27
+  },
+  {
+   "text": "R1265, R1266, R1267, R1268, R1269,",
+   "x": 80.86,
+   "y": 158.36,
+   "size": 1.27
+  },
+  {
+   "text": "R1270, R1271, R1272, R1273, R1274",
+   "x": 80.86,
+   "y": 162.83,
+   "size": 1.27
+  },
+  {
+   "text": "DNP R959, R1229, R1230. R1122,",
+   "x": 80.86,
+   "y": 133.0,
+   "size": 1.27
+  },
+  {
+   "text": "R1235, R1233, R1234, R1240, R1239,",
+   "x": 80.86,
+   "y": 137.47,
+   "size": 1.27
+  },
+  {
+   "text": "R1237, R1238, R405, R1236",
+   "x": 80.86,
+   "y": 141.94,
+   "size": 1.27
+  },
+  {
+   "text": "Populate R1297 R1298, R1299, R1300, R1302,",
+   "x": 294.91,
+   "y": 149.41,
+   "size": 1.27
+  },
+  {
+   "text": "R1301, R1303, R1304, R1305, R1307, R1306,",
+   "x": 294.91,
+   "y": 153.88,
+   "size": 1.27
+  },
+  {
+   "text": "R1308, R1310, R1309, R1311, R1312, R2116,",
+   "x": 294.91,
+   "y": 158.36,
+   "size": 1.27
+  },
+  {
+   "text": "R2117, R2120,R2121, R2124, R2125, R2128,",
+   "x": 294.91,
+   "y": 162.83,
+   "size": 1.27
+  },
+  {
+   "text": "R2129, R2132, R2133, R1169",
+   "x": 294.91,
+   "y": 167.3,
+   "size": 1.27
+  },
+  {
+   "text": "U103, U106 Switch to signal path B",
+   "x": 294.91,
+   "y": 173.35,
+   "size": 1.27
+  },
+  {
+   "text": "DNP R1289, R1292, R1290, R1291,",
+   "x": 294.91,
+   "y": 135.99,
+   "size": 1.27
+  },
+  {
+   "text": "R1293, R1294, R1295, R1296, R1288, R1313",
+   "x": 294.91,
+   "y": 140.47,
+   "size": 1.27
+  },
+  {
+   "text": "Default  setting\nDefault  setting",
+   "x": 200.14,
+   "y": 76.26,
+   "size": 1.27
+  },
+  {
+   "text": "Default  setting\nDefault  setting\nDefault  setting",
+   "x": 149.45,
+   "y": 146.45,
+   "size": 1.27
+  }
+ ]
+}

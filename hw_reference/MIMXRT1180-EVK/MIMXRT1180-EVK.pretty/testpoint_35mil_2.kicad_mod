@@ -1,0 +1,194 @@
+(footprint "testpoint_35mil_2"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -27.051 26.64333 180)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "0a52562d-2e56-469e-b442-e1af00327cee")
+		(effects
+			(font
+				(size 0.7874 0.5842)
+				(thickness 0.1524)
+			)
+			(justify left)
+		)
+	)
+	(property "Value" "testpoint_35mil_2"
+		(at 0 -0.1143 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7b29b4b5-b0a3-4480-a310-b3aa58685342")
+		(effects
+			(font
+				(size 0.254 0.2032)
+				(thickness 0.0254)
+			)
+			(justify left)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3584ae46-ddb2-4f38-94cd-d67985b7895f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "387df515-2260-465d-ab30-5f145e579f53")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Ref Des" "${REFERENCE}"
+		(at -0.0127 0 270)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "724b1d42-c333-438e-92f8-f29bdfd8edd3")
+		(effects
+			(font
+				(size 0.254 0.2032)
+				(thickness 0.0254)
+			)
+		)
+	)
+	(property "Device Type" "T POINT R_TESTPOINT_35MIL_IC_0."
+		(at 0 1.1557 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "545ebd6f-2870-4740-90ee-26c8465df69b")
+		(effects
+			(font
+				(size 0.254 0.2032)
+				(thickness 0.0254)
+			)
+			(justify left)
+		)
+	)
+	(property "Tolerance" "TOLERANCE"
+		(at 0 2.4257 0)
+		(unlocked yes)
+		(layer "Cmts.User")
+		(hide yes)
+		(uuid "6598a30e-e74c-42b1-a559-c63389609920")
+		(effects
+			(font
+				(size 0.254 0.2032)
+				(thickness 0.0254)
+			)
+			(justify left)
+		)
+	)
+	(property "User Part Number" "510-75618"
+		(at 0 3.6957 0)
+		(unlocked yes)
+		(layer "Cmts.User")
+		(hide yes)
+		(uuid "c05b6294-b291-4e89-bf75-8ad454737e8c")
+		(effects
+			(font
+				(size 0.254 0.2032)
+				(thickness 0.0254)
+			)
+			(justify left)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_poly
+		(pts
+			(arc
+				(start 0 0.4445)
+				(mid 0 -0.4445)
+				(end 0 0.4445)
+			)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "Cmts.User")
+		(uuid "4a57df61-9716-46d5-87c5-0e94cb9815cf")
+	)
+	(fp_poly
+		(pts
+			(arc
+				(start 0 0.6858)
+				(mid 0 -0.6858)
+				(end 0 0.6858)
+			)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "Cmts.User")
+		(uuid "da1a90fc-5775-4b36-91f5-4a681c8efba6")
+	)
+	(fp_poly
+		(pts
+			(arc
+				(start 0 0.4445)
+				(mid 0 -0.4445)
+				(end 0 0.4445)
+			)
+		)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "16bccc6b-1881-46ed-a657-0f008d28d091")
+	)
+	(fp_text user "TESTPOINT_35MIL"
+		(at -6.1214 -2.7178 0)
+		(unlocked yes)
+		(layer "User.37")
+		(uuid "ffeabc73-e50a-4411-8fe4-841cb166f4ad")
+		(effects
+			(font
+				(size 1.016 0.762)
+				(thickness 0.1524)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "PAD C035SXP"
+		(at -4.9784 4.6482 0)
+		(unlocked yes)
+		(layer "User.37")
+		(uuid "c6fff282-71f4-4453-8085-a17f6fcf9b35")
+		(effects
+			(font
+				(size 1.016 0.762)
+				(thickness 0.1524)
+			)
+			(justify left)
+		)
+	)
+	(pad "1" smd circle
+		(at 0 0)
+		(size 0.889 0.889)
+		(layers "F.Cu" "F.Mask")
+		(clearance 0.254)
+		(thermal_gap 0.254)
+		(uuid "960f40e1-0db7-418a-9c3e-ea457dfd35da")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,114 @@
+Importing '/home/svallorani/projects/k10-import/MIMXRT1180-EVK/../MIMXRT1180-EVK-DESIGNFILE-RevC4/Layout/LAY-50577_C4/LAY-50577_C4.brd' using Allegro format...
+16:32:16: Warning: Padstack C040-040N: Copper layer 0 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 0 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C040-040N: Copper layer 1 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 1 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C040-040N: Copper layer 2 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 2 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C040-040N: Copper layer 3 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 3 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C040-040N: Copper layer 4 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 4 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C040-040N: Copper layer 5 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 5 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C040-040N: Copper layer 0 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 0 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C040-040N: Copper layer 1 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 1 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C040-040N: Copper layer 2 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 2 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C040-040N: Copper layer 3 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 3 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C040-040N: Copper layer 4 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 4 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C040-040N: Copper layer 5 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 5 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C015-015N: Copper layer 0 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 0 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C015-015N: Copper layer 1 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 1 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C015-015N: Copper layer 2 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 2 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C015-015N: Copper layer 3 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 3 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C015-015N: Copper layer 4 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 4 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C015-015N: Copper layer 5 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 5 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack DONUT_064OD_040ID_SXP: unhandled copper pad shape type 25 on layer 0
+16:32:16: Warning: Padstack C015-015N: Copper layer 0 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 0 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C015-015N: Copper layer 1 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 1 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C015-015N: Copper layer 2 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 2 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C015-015N: Copper layer 3 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 3 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C015-015N: Copper layer 4 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 4 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C015-015N: Copper layer 5 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 5 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack DONUT_064OD_040ID_SXP: unhandled copper pad shape type 25 on layer 0
+16:32:16: Warning: Padstack C015-015N: Copper layer 0 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 0 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C015-015N: Copper layer 1 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 1 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C015-015N: Copper layer 2 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 2 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C015-015N: Copper layer 3 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 3 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C015-015N: Copper layer 4 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 4 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C015-015N: Copper layer 5 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 5 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack DONUT_064OD_040ID_SXP: unhandled copper pad shape type 25 on layer 0
+16:32:16: Warning: Padstack C015-015N: Copper layer 0 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 0 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C015-015N: Copper layer 1 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 1 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C015-015N: Copper layer 2 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 2 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C015-015N: Copper layer 3 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 3 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C015-015N: Copper layer 4 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 4 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C015-015N: Copper layer 5 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 5 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack DONUT_064OD_040ID_SXP: unhandled copper pad shape type 25 on layer 0
+16:32:16: Warning: Padstack C040-040N: Copper layer 0 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 0 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C040-040N: Copper layer 1 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 1 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C040-040N: Copper layer 2 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 2 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C040-040N: Copper layer 3 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 3 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C040-040N: Copper layer 4 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 4 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C040-040N: Copper layer 5 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 5 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C040-040N: Copper layer 0 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 0 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C040-040N: Copper layer 1 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 1 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C040-040N: Copper layer 2 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 2 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C040-040N: Copper layer 3 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 3 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C040-040N: Copper layer 4 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 4 has no pad component, but has thermal relief
+16:32:16: Warning: Padstack C040-040N: Copper layer 5 has no pad component, but has antipad
+16:32:16: Warning: Copper layer 5 has no pad component, but has thermal relief
+Successfully saved imported board to '/home/svallorani/projects/k10-import/MIMXRT1180-EVK/MIMXRT1180-EVK.kicad_pcb'
+Import Report
+=============
+
+Source file: LAY-50577_C4.brd
+Source format: Allegro
+Output file: MIMXRT1180-EVK.kicad_pcb
+
+Statistics:
+  Footprints: 2206
+  Tracks: 28305
+  Vias: 2622
+  Zones: 172
