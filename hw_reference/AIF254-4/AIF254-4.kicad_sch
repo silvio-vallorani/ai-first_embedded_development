@@ -1,0 +1,82 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "b841364e-05a7-4a6d-bf8b-48337c804c52")
+	(paper "A4")
+	(title_block
+		(title "Convertitore cella di carico EthercatP")
+		(date "2025-11-28")
+		(rev "3")
+		(company "AI-FIRST Embedded Development")
+		(comment 3 "Silvio Vallorani")
+		(comment 4 "Silvio Vallorani")
+		(comment 5 "Silvio Vallorani")
+		(comment 6 "Silvio Vallorani")
+	)
+	(lib_symbols)
+	(text "REVISION HISTORY:\nREV0 - FIRST RELEASE\nREV1 - FIXED FLASH 1 SIGNALS, SWDIO SIGNAL\nREV2 - FIXED I2C TEMPERATURE SIGNALS\n	   FIXED MCU RESET SIGNAL\n	   FIXED POWER LABELS ON ETHERCAT PORT\n	   ADDED POWER LABEL TO MCU BANK\nREV3 - CHANGED ADC, ADDED PGA, SET DCDC TO\n	   FORCED PWM, ADDED PROTECTION TO\n	   5.0V LDO AND 2.5V LDO, SET ANTIALIASING\n	   TO 2.2kHz, ADDED LOW-CAP SURGE TVS\nREV4 - CHANGED ADC CLOCK SOURCE"
+		(exclude_from_sim no)
+		(at 57.15 88.265 0)
+		(effects
+			(font
+				(size 3 3)
+				(color 132 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "35d036ca-a78e-403a-809e-da82bcf01c2a")
+	)
+	(sheet
+		(at 201.295 68.58)
+		(size 41.91 34.925)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e6cfd384-7354-4436-8069-2310728273ef")
+		(property "Sheetname" "Main"
+			(at 201.295 67.8684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Main.kicad_sch"
+			(at 201.295 104.0896 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "AIF254-4"
+				(path "/b841364e-05a7-4a6d-bf8b-48337c804c52"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)

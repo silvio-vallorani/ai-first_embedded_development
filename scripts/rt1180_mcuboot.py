@@ -5,8 +5,8 @@ Run with the project virtual environment, for example:
 
     .venv/Scripts/python scripts/rt1180_mcuboot.py build      (Windows)
     .venv/bin/python scripts/rt1180_mcuboot.py build          (Linux/macOS)
-    .venv/Scripts/python scripts/rt1180_mcuboot.py --board am254-4 build
-    .venv/Scripts/python scripts/rt1180_mcuboot.py --board am254-4 flash initial
+    .venv/Scripts/python scripts/rt1180_mcuboot.py --board aif254-4 build
+    .venv/Scripts/python scripts/rt1180_mcuboot.py --board aif254-4 flash initial
     .venv/Scripts/python scripts/rt1180_mcuboot.py check-release <image.bin>   (release guard, ADR-0011)
 
 --board selects the board under boards/ (default mimxrt1180_evk). The bootloader is the same for
@@ -221,7 +221,7 @@ def command_flash(args: argparse.Namespace) -> None:
 def main() -> None:
     global BOARD, OUTPUT_DIR
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument("--board", default=BOARD, help="board under boards/ (mimxrt1180_evk or am254-4)")
+    parser.add_argument("--board", default=BOARD, help="board under boards/ (mimxrt1180_evk or aif254-4)")
     sub = parser.add_subparsers(dest="command", required=True)
     sub.add_parser("build", help="build bootloader and signed v1/v2/v3 images").set_defaults(func=command_build)
     flash = sub.add_parser("flash", help="program one step of the update test through the SWD probe")

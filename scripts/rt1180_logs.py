@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Retrieve the persistent log files of the MIMXRT1189 boards (AM254-4, MIMXRT1180-EVK; ADR-0015).
+"""Retrieve the persistent log files of the MIMXRT1189 boards (AIF254-4, MIMXRT1180-EVK; ADR-0015).
 
     python scripts/rt1180_logs.py uart --port COM5      # running firmware, `logdump` command
     python scripts/rt1180_logs.py flash                 # debugger dump of the log region

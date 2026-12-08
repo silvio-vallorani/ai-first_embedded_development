@@ -1,8 +1,8 @@
 /*
- * AM254-4 pin configuration of the CM7 image.
+ * AIF254-4 pin configuration of the CM7 image.
  *
  * Replaces the EVK board-port pin_mux.c, which configures GPIO_AD_27 as the user LED:
- * on the AM254-4 GPIO_AD_27 is ADC_MCLK of the AD7767 (U11) and must not be touched here.
+ * on the AIF254-4 GPIO_AD_27 is ADC_MCLK of the AD7767 (U11) and must not be touched here.
  * The UART pins belong to the CM33 image (debug console) and are not configured by CM7.
  */
 
