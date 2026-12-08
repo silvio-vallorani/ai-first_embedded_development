@@ -50,7 +50,9 @@
     },
     "enabledMcpjsonServers": [
         "context7",
-        "jlink"
+        "jlink",
+        "kicad",
+        "nordic-mcp"
     ],
     "remoteControlAtStartup": true,
     "hooks": {
