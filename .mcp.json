@@ -17,6 +17,23 @@
         "JLINK_INTERFACE": "SWD",
         "JLINK_SPEED": "1000"
       }
+    },
+    "kicad": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "kicad-mcp-pro"
+      ],
+      "env": {
+        "KICAD_MCP_PROJECT_DIR": "docs/boards",
+        "KICAD_MCP_PROFILE": "schematic_authoring",
+        "KICAD_MCP_OPERATING_MODE": "write",
+        "KICAD_MCP_TRANSPORT": "stdio"
+      }
+    },
+    "nordic-mcp": {
+      "type": "http",
+      "url": "https://aidev.nordicsemi.com/mcp"
     }
   }
 }
