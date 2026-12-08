@@ -14,4 +14,19 @@ __pycache__/
 *.key
 *.p12
 *.pfx
+# KiCad: local settings, backups, autosaves, locks and caches.
 *.kicad_prl
+*.000
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.sch-bak
+*-backups/
+*-save.pro
+*-save.kicad_pcb
+_autosave-*
+\#auto_saved_files#
+*.lck
+fp-info-cache
+*~
