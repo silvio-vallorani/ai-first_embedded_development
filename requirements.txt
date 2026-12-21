@@ -1,6 +1,6 @@
 # Python tooling required by the pinned MCUXpresso SDK workflow.
 west==1.5.0
-PyYAML==6.0.4
+PyYAML==6.0.5
 # MCUboot imgtool 2.4.0 (shipped in the SDK, middleware/mcuboot_opensource/scripts) dependencies.
 cryptography==51.0.1
 intelhex==2.3.0
